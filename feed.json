@@ -7828,6 +7828,16 @@
    "pillar": "conversation",
    "hook": "story",
    "cta": "none"
+  },
+  {
+   "slug": "m-20261201-21-bagi-biaya-keluarga",
+   "for_date": "2026-12-01",
+   "v": 3,
+   "pillar": "education",
+   "hook": "list",
+   "cta": "none",
+   "topic_tag": "Acara Keluarga",
+   "text": "Kumpul keluarga besar akhir tahun: cara bagi biaya tanpa canggung (simpan):\n\n1. Satu orang pegang rekap\n2. Umumkan total dan per kepala sebelum acara, bukan sesudah\n3. Anak kecil dan lansia tidak dihitung\n4. Yang tidak bisa urunan, beri tugas: bawa kue, urus foto, atur parkir\n5. Kirim rekap nota ke grup H+1\n\nTemplate pesannya:\n\"Halo semua, total acara Rp___ untuk __ orang dewasa, jadi Rp___ per orang. Transfer ke ___ paling lambat tgl __. Yang mau bantu tenaga, kabari ya 🙏\""
   }
  ]
 }
