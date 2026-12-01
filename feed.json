@@ -7594,242 +7594,6 @@
    "addon": "TAMO muat 50-300 pax di 3 lantai, bebas bawa dekor dan vendor adat sendiri. Mau lihat langsung? Bisa survei setiap hari, atur jadwalnya lewat WA di link bio"
   },
   {
-   "slug": "m-20261202-06-reuni-keluarga-3jam",
-   "for_date": "2026-12-02",
-   "v": 3,
-   "pillar": "education",
-   "hook": "list",
-   "cta": "none",
-   "topic_tag": "Acara Keluarga",
-   "text": "Reuni keluarga sering cuma \"kumpul, makan, pulang\". Padahal 3 jam bisa begini:\n\n0:00 Datang, foto per keluarga di satu spot\n0:30 Makan\n1:15 Sambutan sesepuh, maksimal 10 menit\n1:30 Satu permainan lintas generasi\n2:15 Foto besar semua\n2:45 Bagi-bagi sisa makanan, lalu pulang\n\nKeluarga kalian biasanya paling lama di bagian mana?"
-  },
-  {
-   "slug": "vx-20261202-06-panitia-gathering",
-   "for_date": "2026-12-02",
-   "v": 3,
-   "pillar": "education",
-   "hook": "insider",
-   "cta": "none",
-   "topic_tag": "Dunia Kerja",
-   "text": "Panitia gathering kantor sering cuma HR sendirian. Padahal 6 peran ini bisa dibagi ke tiap divisi (simpan):\n\n1. Ketua: pegang rundown dan keputusan hari H.\n2. Registrasi dan konsumsi.\n3. Acara dan MC internal.\n4. Dokumentasi.\n5. Doorprize: catat pemberi dan pemenangnya.\n6. Logistik dan transport.\n\nRapat tiga kali cukup: rapat awal, rapat teknis seminggu sebelum, dan cek tempat sehari sebelum.",
-   "addon": "Keputusan di luar dua tempat itu dianggap belum ada."
-  },
-  {
-   "slug": "v5-20261202-521-pendamping-nenek-kakek",
-   "for_date": "2026-12-02",
-   "v": 3,
-   "topic_tag": "Wedding Threads",
-   "text": "Mendampingi kakek dan nenek di acara: 5 kebiasaan (simpan):\n\n1. Tunjuk satu cucu yang selalu dekat\n2. Atur kursi di dekat panggung\n3. Bawa obat dan kacamata mereka\n4. Bantu mengenali tamu yang datang\n5. Antar pulang sebelum terlalu malam\n\nPerhatian kecil membuat beliau merasa dihargai.",
-   "pillar": "education",
-   "hook": "list",
-   "cta": "none",
-   "addon": "Satu lagi: Tanyakan jam istirahat beliau ke orang tua."
-  },
-  {
-   "slug": "vx-20261203-06-proposal-gathering",
-   "for_date": "2026-12-03",
-   "v": 3,
-   "pillar": "education",
-   "hook": "list",
-   "cta": "none",
-   "topic_tag": "Dunia Kerja",
-   "text": "Proposal budget gathering kantor lebih cepat disetujui kalau urutannya begini (simpan):\n\n1. Tujuan acara dalam satu kalimat.\n2. Jumlah peserta dan dua pilihan tanggal.\n3. Biaya per peserta, bukan total saja.\n4. Tiga pos terbesar: tempat dan makan, acara, hadiah.\n5. Pos cadangan.\n6. Dua pilihan paket sebagai pembanding.\n\nTaruh biaya per orang di halaman pertama: itu angka yang paling cepat dicari.",
-   "addon": "Lampirkan foto atau video tempatnya. Proposal dengan gambar lebih mudah dibayangkan atasan."
-  },
-  {
-   "slug": "v5-20261203-42-cek-ruang-sebelum-acara",
-   "for_date": "2026-12-03",
-   "v": 3,
-   "topic_tag": "Wedding Threads",
-   "text": "Cek ruang sebelum acara: 5 hal yang diperiksa (simpan):\n\n1. Pendingin ruangan sudah menyala lebih awal\n2. Lampu dan stop kontak berfungsi\n3. Mikrofon dan speaker diuji\n4. Toilet bersih dan terisi perlengkapan\n5. Jalur masuk tamu jelas dan bebas halangan\n\nPemeriksaan sepuluh menit mencegah kejutan yang tidak perlu.",
-   "pillar": "education",
-   "hook": "list",
-   "cta": "none",
-   "addon": "Satu lagi: Bawa daftar ini saat survei dan gladi."
-  },
-  {
-   "slug": "v5-20261203-77-bagian-acara-favorit",
-   "for_date": "2026-12-03",
-   "v": 3,
-   "topic_tag": "Wedding Threads",
-   "text": "Kalau boleh memilih satu bagian dari acara pernikahan yang paling kamu tunggu, yang mana? Sungkeman, teh pai, atau foto keluarga? Ceritakan alasannya di komentar.",
-   "pillar": "conversation",
-   "hook": "contrarian",
-   "cta": "none",
-   "addon": "Satu lagi: Pilih bagian yang paling bermakna lalu beri waktu lebih."
-  },
-  {
-   "slug": "v5-20261203-78-undangan-cetak-atau-digital",
-   "for_date": "2026-12-03",
-   "v": 3,
-   "topic_tag": "Wedding Threads",
-   "text": "Undangan cetak atau digital untuk acara keluarga besar, mana yang kamu pilih dan kenapa? Tulis di komentar, siapa tahu jadi pertimbangan calon pengantin lain.",
-   "pillar": "conversation",
-   "hook": "contrarian",
-   "cta": "soft",
-   "addon": "Satu lagi: Kirim juga pengingat singkat seminggu sebelum acara."
-  },
-  {
-   "slug": "v5-20261204-20-kartu-terima-kasih-tamu",
-   "for_date": "2026-12-04",
-   "v": 3,
-   "topic_tag": "Wedding Threads",
-   "text": "Kartu terima kasih untuk tamu: 5 kalimat pendek yang terasa tulus (simpan):\n\n1. Terima kasih sudah meluangkan waktu hadir\n2. Kehadiranmu membuat hari kami lengkap\n3. Kami senang kamu ikut berbahagia\n4. Doamu sangat berarti bagi kami\n5. Sampai bertemu di cerita kami berikutnya\n\nKartu singkat yang ditulis tangan sering disimpan bertahun-tahun.",
-   "pillar": "education",
-   "hook": "list",
-   "cta": "none",
-   "addon": "Satu lagi: Tulis satu kalimat pribadi di setiap kartu bila waktu cukup."
-  },
-  {
-   "slug": "v5-20261204-21-latihan-senyum-foto-banyak",
-   "for_date": "2026-12-04",
-   "v": 3,
-   "topic_tag": "Wedding Threads",
-   "text": "Foto berjam-jam tanpa pipi pegal: 5 latihan kecil (simpan):\n\n1. Latihan senyum di depan cermin sambil berbicara\n2. Tarik napas dalam sebelum setiap foto\n3. Gerakkan bahu agar tidak kaku\n4. Minum air di sela sesi\n5. Percaya pada aba-aba satu fotografer saja\n\nSenyum yang rileks terlihat jauh lebih natural di foto.",
-   "pillar": "education",
-   "hook": "list",
-   "cta": "none",
-   "addon": "Satu lagi: Latihan lima menit sehari selama seminggu sebelum acara."
-  },
-  {
-   "slug": "v5-20261204-33-hidangan-wajib-acara-keluarga",
-   "for_date": "2026-12-04",
-   "v": 3,
-   "topic_tag": "Wedding Threads",
-   "text": "Hidangan apa yang selalu ada di setiap acara besar keluargamu sampai rasanya tidak lengkap tanpa itu? Sebut satu di komentar.",
-   "pillar": "conversation",
-   "hook": "contrarian",
-   "cta": "none",
-   "addon": "Satu lagi: Catat resep keluarga itu sebelum acara berikutnya."
-  },
-  {
-   "slug": "v5-20261204-34-menangis-di-acara-keluarga",
-   "for_date": "2026-12-04",
-   "v": 3,
-   "topic_tag": "Wedding Threads",
-   "text": "Kapan terakhir kali kamu menangis di acara keluarga, dan karena apa? Ceritakan di komentar kalau berkenan.",
-   "pillar": "conversation",
-   "hook": "contrarian",
-   "cta": "none",
-   "addon": "Satu lagi: Siapkan tisu kecil di tas pendamping untuk momen seperti ini."
-  },
-  {
-   "slug": "v5-20261205-20-sehari-setelah-lamaran",
-   "for_date": "2026-12-05",
-   "v": 3,
-   "topic_tag": "Wedding Threads",
-   "text": "Sehari setelah lamaran: 5 kabar yang segera disampaikan ke keluarga (simpan):\n\n1. Ucapan terima kasih ke tuan rumah\n2. Kesepakatan hari baik yang tadi dibahas\n3. Foto-foto acara ke grup keluarga besar\n4. Daftar hal yang masih perlu diputuskan\n5. Jadwal pertemuan berikutnya dua keluarga\n\nKabar yang cepat dan jelas menjaga semangat dua keluarga tetap hangat.",
-   "pillar": "education",
-   "hook": "list",
-   "cta": "none",
-   "addon": "Satu lagi: Tunjuk satu orang sebagai penghubung dua keluarga."
-  },
-  {
-   "slug": "v5-20261205-21-mengenalkan-calon-menantu",
-   "for_date": "2026-12-05",
-   "v": 3,
-   "topic_tag": "Wedding Threads",
-   "text": "Mengenalkan calon menantu ke keluarga besar: 5 urutan perkenalan (simpan):\n\n1. Orang tua dan saudara kandung lebih dulu\n2. Paman, bibi, dan kakek nenek\n3. Sepupu yang seumur\n4. Obrolan ringan sebelum makan bersama\n5. Foto bersama sebelum pulang\n\nPerkenalan yang bertahap membuat calon menantu merasa diterima, bukan diuji.",
-   "pillar": "education",
-   "hook": "list",
-   "cta": "none",
-   "addon": "Satu lagi: Beri tahu calon menantu nama panggilan tiap kerabat sebelum bertemu."
-  },
-  {
-   "slug": "v5-20261205-39-acara-bagus-tidak-bertanya",
-   "for_date": "2026-12-05",
-   "v": 3,
-   "topic_tag": "Wedding Threads",
-   "text": "Acara yang bagus bukan yang paling mewah, tapi yang tamunya tidak perlu bertanya 'habis ini apa?'",
-   "pillar": "conversation",
-   "hook": "contrarian",
-   "cta": "none"
-  },
-  {
-   "slug": "v5-20261206-20-seserahan-urutan-tampil",
-   "for_date": "2026-12-06",
-   "v": 3,
-   "topic_tag": "Wedding Threads",
-   "text": "Urutan membawa seserahan ke ruang acara: 5 hal supaya tidak berantakan (simpan):\n\n1. Nomori setiap kotak dari yang pertama masuk\n2. Satu pendamping tiap empat kotak\n3. Kotak berat dibawa pihak yang kuat\n4. Jalur masuk dikosongkan sebelum rombongan tiba\n5. Foto dilakukan setelah semua kotak tertata\n\nKotak yang tertata rapi membuat keluarga tuan rumah merasa dihargai.",
-   "pillar": "education",
-   "hook": "list",
-   "cta": "none",
-   "addon": "Satu lagi: Tempelkan daftar isi di sisi dalam tutup kotak supaya mudah dicek."
-  },
-  {
-   "slug": "v5-20261206-21-teh-pai-urutan-keluarga",
-   "for_date": "2026-12-06",
-   "v": 3,
-   "topic_tag": "Wedding Threads",
-   "text": "Urutan keluarga yang menerima teh pai: 5 hal yang ditanyakan dulu ke tetua (simpan):\n\n1. Siapa yang dituakan dari pihak ayah\n2. Siapa yang dituakan dari pihak ibu\n3. Apakah paman dan bibi ikut\n4. Pasangan yang hadir ikut dipanggil atau tidak\n5. Panggilan yang dipakai tiap anggota\n\nUrutan yang jelas mencegah ada yang merasa terlewat.",
-   "pillar": "education",
-   "hook": "list",
-   "cta": "none",
-   "addon": "Satu lagi: Tulis urutannya di kertas kecil untuk pembawa acara."
-  },
-  {
-   "slug": "v5-20261206-36-cerita-undangan-grup",
-   "for_date": "2026-12-06",
-   "v": 3,
-   "topic_tag": "Wedding Threads",
-   "text": "Undangan lewat grup chat itu praktis, tapi banyak keluarga masih menunggu kartu pribadi.\n\nKamu tim yang mana, dan kenapa?",
-   "pillar": "conversation",
-   "hook": "story",
-   "cta": "none"
-  },
-  {
-   "slug": "v5-20261206-37-cerita-pesta-kecil-besar",
-   "for_date": "2026-12-06",
-   "v": 3,
-   "topic_tag": "Wedding Threads",
-   "text": "Ada pasangan yang memilih acara kecil, ada yang ingin pesta besar bersama semua kenalan.\n\nKalau kamu yang memilih, kamu ke mana?",
-   "pillar": "conversation",
-   "hook": "insider",
-   "cta": "none"
-  },
-  {
-   "slug": "v5-20261207-20-siraman-yang-disiapkan",
-   "for_date": "2026-12-07",
-   "v": 3,
-   "topic_tag": "Wedding Threads",
-   "text": "Siraman: 5 hal yang disiapkan keluarga sehari sebelumnya (simpan):\n\n1. Air dan bunga setelah dicek ulang\n2. Daftar orang yang ikut menyiram\n3. Kain dan handuk cadangan\n4. Tempat ganti yang tertutup\n5. Pendamping untuk calon pengantin\n\nSiraman yang tenang membuat calon pengantin lebih siap besok.",
-   "pillar": "education",
-   "hook": "list",
-   "cta": "none",
-   "addon": "Satu lagi: Pastikan ada yang memegang urutan nama penyiram."
-  },
-  {
-   "slug": "v5-20261207-21-panggih-jelaskan-ke-tamu-muda",
-   "for_date": "2026-12-07",
-   "v": 3,
-   "topic_tag": "Wedding Threads",
-   "text": "Panggih adat Jawa: 5 hal yang sebaiknya dijelaskan ke tamu muda (simpan):\n\n1. Arti singkat tiap prosesi\n2. Urutan yang dilewati pengantin\n3. Kapan tamu boleh mengambil foto\n4. Siapa yang boleh mendekat\n5. Kenapa ada jeda hening\n\nTamu yang paham maknanya ikut menghormati prosesi.",
-   "pillar": "education",
-   "hook": "list",
-   "cta": "none",
-   "addon": "Satu lagi: Cetak penjelasan di satu kartu kecil di kursi tamu."
-  },
-  {
-   "slug": "v5-20261207-36-cerita-salah-tanggal-acara",
-   "for_date": "2026-12-07",
-   "v": 3,
-   "topic_tag": "Wedding Threads",
-   "text": "Salah tanggal atau salah gedung saat menghadiri acara pernah terjadi pada banyak orang.\n\nKamu pernah mengalaminya? Ceritakan apa yang kamu lakukan.",
-   "pillar": "conversation",
-   "hook": "insider",
-   "cta": "none"
-  },
-  {
-   "slug": "v5-20261207-38-cerita-tugas-pertama-panitia",
-   "for_date": "2026-12-07",
-   "v": 3,
-   "topic_tag": "Wedding Threads",
-   "text": "Banyak orang pertama kali ikut mengurus acara keluarga saat masih remaja.\n\nTugas apa yang pertama kali kamu pegang?",
-   "pillar": "conversation",
-   "hook": "story",
-   "cta": "none"
-  },
-  {
    "slug": "m-20261201-21-bagi-biaya-keluarga",
    "for_date": "2026-12-01",
    "v": 3,
@@ -7848,6 +7612,189 @@
    "cta": "none",
    "topic_tag": "Acara Keluarga",
    "text": "Undangan sering cuma menulis alamat. Padahal tamu lebih tenang kalau dikirimi pesan H-1 berisi 4 hal ini (simpan):\n\n1. Jam tiba yang disarankan, bukan jam mulai saja\n2. Titik peta (share lokasi), bukan nama gedung saja\n3. Tempat parkir dan pintu masuk yang dipakai\n4. Satu nomor panitia yang bisa dihubungi\n\nContoh pesan:\n\"Halo kak, besok acara mulai jam __. Sebaiknya tiba jam __. Lokasi: [share lokasi]. Parkir di __. Kalau bingung arah, hubungi __ (panitia).\""
+  },
+  {
+   "slug": "q-20261202-13-doorprize-urutan",
+   "for_date": "2026-12-02",
+   "v": 3,
+   "pillar": "education",
+   "hook": "contrarian",
+   "cta": "none",
+   "topic_tag": "Dunia Kerja",
+   "text": "Doorprize gathering kantor sering diundi di awal biar cepat. Padahal itu alasan separuh tim langsung pulang.\n\nUrutan yang bikin orang betah sampai akhir (simpan):\n1. Hadiah kecil diundi tiap 30 menit\n2. Hadiah menengah sesudah makan\n3. Hadiah utama paling akhir, sesudah foto bersama\n\nSatu aturan lagi: nama yang keluar wajib ada di ruangan. Nggak ada, undi ulang.\n\nKantor kalian biasanya hadiah utamanya apa?"
+  },
+  {
+   "slug": "m-20261202-06-reuni-keluarga-3jam",
+   "for_date": "2026-12-02",
+   "v": 3,
+   "pillar": "education",
+   "hook": "list",
+   "cta": "none",
+   "topic_tag": "Acara Keluarga",
+   "text": "Reuni keluarga sering cuma \"kumpul, makan, pulang\". Padahal 3 jam bisa begini:\n\n0:00 Datang, foto per keluarga di satu spot\n0:30 Makan\n1:15 Sambutan sesepuh, maksimal 10 menit\n1:30 Satu permainan lintas generasi\n2:15 Foto besar semua\n2:45 Bagi-bagi sisa makanan, lalu pulang\n\nKeluarga kalian biasanya paling lama di bagian mana?",
+   "guide": true,
+   "at": 17
+  },
+  {
+   "slug": "vx-20261203-06-proposal-gathering",
+   "for_date": "2026-12-03",
+   "v": 3,
+   "pillar": "education",
+   "hook": "list",
+   "cta": "none",
+   "topic_tag": "Dunia Kerja",
+   "text": "Proposal budget gathering kantor lebih cepat disetujui kalau urutannya begini (simpan):\n\n1. Tujuan acara dalam satu kalimat.\n2. Jumlah peserta dan dua pilihan tanggal.\n3. Biaya per peserta, bukan total saja.\n4. Tiga pos terbesar: tempat dan makan, acara, hadiah.\n5. Pos cadangan.\n6. Dua pilihan paket sebagai pembanding.\n\nTaruh biaya per orang di halaman pertama: itu angka yang paling cepat dicari.",
+   "addon": "Lampirkan foto atau video tempatnya. Proposal dengan gambar lebih mudah dibayangkan atasan."
+  },
+  {
+   "slug": "q-20261203-13-teh-pai-tanya-dulu",
+   "for_date": "2026-12-03",
+   "v": 3,
+   "pillar": "education",
+   "hook": "insider",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "text": "Teh pai sering dianggap gampang: tinggal tuang teh. Padahal yang bikin canggung justru salah panggil dan salah urutan.\n\nTanyakan 5 hal ini ke orang tua seminggu sebelumnya, jangan H-1 (simpan):\n1. Siapa yang duduk pertama dari tiap pihak\n2. Suami istri duduk berdua atau satu-satu\n3. Panggilan tiap orang: Ie, Ku, Pek, Kim, Sim\n4. Kerabat yang sudah tiada diwakili siapa\n5. Angpao diterima langsung atau ditaruh di nampan\n\nTulis jawabannya di satu kertas, kasih ke MC."
+  },
+  {
+   "slug": "q-20261203-17-ultah-anak-2jam",
+   "for_date": "2026-12-03",
+   "v": 3,
+   "pillar": "education",
+   "hook": "list",
+   "cta": "none",
+   "topic_tag": "Ulang Tahun",
+   "text": "Pesta ulang tahun anak dua jam, supaya anak betah dan orang tua tidak kecapekan:\n\n0:00 Kedatangan, disambut meja mewarnai, bukan duduk menunggu\n0:20 Hiburan utama: badut, sulap, atau games, maksimal 30 menit\n0:50 Santap bersama\n1:20 Tiup lilin, potong kue\n1:35 Foto per keluarga\n1:50 Goodie bag dibagikan saat pulang\n\nKenapa goodie bag terakhir? Jika dibagikan duluan, anak sibuk membuka bungkusan dan hiburannya kehilangan penonton.",
+   "guide": true,
+   "at": 17
+  },
+  {
+   "slug": "q-20261204-10-undangan-3-tahap",
+   "for_date": "2026-12-04",
+   "v": 3,
+   "pillar": "education",
+   "hook": "list",
+   "cta": "none",
+   "topic_tag": "Acara Keluarga",
+   "text": "Undangan di grup keluarga sering tenggelam dalam 10 menit. Kirim dalam 3 tahap ini (simpan):\n\n1. H-30: pesan singkat, tanggal dan jam saja\n2. H-14: undangan lengkap dan share lokasi\n3. H-2: pengingat dan jam tiba yang disarankan\n\nTemplate H-2, tinggal salin:\n\"Halo Om Tante, mengingatkan acara [nama] hari [hari] jam [__]. Mohon tiba jam [__] ya. Parkir di [__]. Sampai ketemu 🙏\"\n\nKeluarga kalian tim balas cepat atau tim baca doang?"
+  },
+  {
+   "slug": "q-20261204-13-foto-keluarga-terbalik",
+   "for_date": "2026-12-04",
+   "v": 3,
+   "pillar": "education",
+   "hook": "contrarian",
+   "cta": "none",
+   "topic_tag": "Persiapan Nikah",
+   "text": "Sesi foto keluarga sering dimulai dari pengantin dan orang tua. Padahal urutan tercepat justru kebalikannya:\n\n1. Rombongan terbesar dulu, selagi semua masih ada\n2. Kakek nenek dan sesepuh, biar cepat bisa istirahat\n3. Keluarga per cabang: pihak ayah, lalu pihak ibu\n4. Saudara kandung\n5. Orang tua dan pengantin terakhir, paling santai\n\nKuncinya: satu orang keluarga pegang daftar dan panggil nama. Fotografer nggak kenal Om dan Tante kalian."
+  },
+  {
+   "slug": "q-20261204-17-seri90-part2-anniversary-25",
+   "for_date": "2026-12-04",
+   "v": 3,
+   "pillar": "series",
+   "hook": "list",
+   "cta": "none",
+   "topic_tag": "Acara Keluarga",
+   "text": "Seri 90 menit, part 2: anniversary ke-25 papa mama (simpan)\n\n00-15 slideshow foto dari awal menikah sambil tamu berdatangan\n15-25 anak sulung membuka, cukup 2 menit\n25-35 papa mama bercerita: dulu ketemu di mana\n35-70 santap malam\n70-80 potong kue bersama anak cucu\n80-90 potret keluarga besar\n\nPart 3 Jumat depan: ulang tahun ke-60 papa atau mama.",
+   "guide": true,
+   "at": 17
+  },
+  {
+   "slug": "q-20261205-10-pesan-vendor-h1",
+   "for_date": "2026-12-05",
+   "v": 3,
+   "pillar": "education",
+   "hook": "list",
+   "cta": "none",
+   "topic_tag": "Persiapan Nikah",
+   "text": "Sehari sebelum acara, kirim pesan ini ke setiap vendor. Satu pesan mencegah banyak kejutan (simpan):\n\n\"Halo [nama vendor], konfirmasi untuk besok:\n• Acara: [nama acara]\n• Lokasi: [share lokasi], masuk lewat [pintu]\n• Loading: jam [__], acara mulai jam [__]\n• PIC di lokasi: [nama]\n• Pelunasan: [sudah / di lokasi]\nMohon balas OK ya 🙏\"\n\nVendor yang belum membalas sampai jam 8 malam, langsung telepon."
+  },
+  {
+   "slug": "q-20261205-13-prasmanan-antrean",
+   "for_date": "2026-12-05",
+   "v": 3,
+   "pillar": "education",
+   "hook": "contrarian",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "text": "Antrean prasmanan sering mengular karena mejanya cuma bisa diambil dari satu sisi. Padahal ada 4 cara memangkasnya (simpan):\n\n1. Buka meja dari dua sisi: satu antrean jadi dua\n2. Piring dan alat makan di awal, bukan di tengah\n3. Lauk favorit di ujung, biar orang nggak berhenti lama di depan\n4. Minuman di meja terpisah, jauh dari antrean makanan\n\nSatu lagi: sesepuh diantarkan piringnya, nggak ikut antre."
+  },
+  {
+   "slug": "q-20261205-17-arisan-tuan-rumah",
+   "for_date": "2026-12-05",
+   "v": 3,
+   "pillar": "education",
+   "hook": "list",
+   "cta": "none",
+   "topic_tag": "Acara Keluarga",
+   "text": "Giliran jadi tuan rumah arisan keluarga besar. Susunan 2 jam yang nggak molor:\n\n0:00 Kedatangan, minuman dan camilan sudah siap\n0:20 Kocok arisan di awal, selagi semua masih fokus\n0:35 Kabar keluarga: yang baru lahir, menikah, pindah rumah\n0:50 Makan\n1:30 Foto bersama\n1:45 Bungkus makanan untuk dibawa pulang\n\nKenapa kocok di awal? Kalau di akhir, semua menunggu dan acaranya terasa lama.",
+   "guide": true,
+   "at": 17
+  },
+  {
+   "slug": "q-20261206-10-rsvp-balas-angka",
+   "for_date": "2026-12-06",
+   "v": 3,
+   "pillar": "education",
+   "hook": "list",
+   "cta": "none",
+   "topic_tag": "Acara Keluarga",
+   "text": "\"Mohon konfirmasi kehadiran\" jarang dibalas. Ganti dengan pesan yang cukup dijawab satu angka (simpan):\n\n\"Halo [nama], kami mau siapkan kursi dan makanan yang pas. Balas angka saja ya:\n1 = hadir sendiri\n2 = hadir berdua\n3 = sekeluarga, sebutkan jumlahnya\n0 = berhalangan\nTerima kasih 🙏\"\n\nKirim H-10. Ingatkan sekali di H-5, khusus yang belum membalas."
+  },
+  {
+   "slug": "q-20261206-13-rundown-3-kolom",
+   "for_date": "2026-12-06",
+   "v": 3,
+   "pillar": "education",
+   "hook": "contrarian",
+   "cta": "none",
+   "topic_tag": "Persiapan Nikah",
+   "text": "Rundown sering cuma berisi jam dan nama sesi. Padahal yang bikin acara molor justru perpindahan antar sesi.\n\nTambahkan 3 kolom ini (simpan):\n1. Siapa yang memanggil orang untuk sesi berikutnya\n2. Di mana mereka standby 10 menit sebelumnya\n3. Lagu atau aba-aba tanda mulai\n\nContoh: \"19.30 potong kue. Dipanggil: Tante Lia. Standby: samping panggung 19.20. Aba-aba: lagu ulang tahun.\"\n\nEnam perpindahan yang masing-masing molor 5 menit, sudah setengah jam hilang."
+  },
+  {
+   "slug": "q-20261206-17-sweet-seventeen-3jam",
+   "for_date": "2026-12-06",
+   "v": 3,
+   "pillar": "education",
+   "hook": "list",
+   "cta": "none",
+   "topic_tag": "Ulang Tahun",
+   "text": "Sweet seventeen 3 jam yang nggak garing:\n\n0:00 Kedatangan, photobooth langsung buka\n0:30 Pembukaan MC, video perjalanan 17 tahun\n0:45 Makan\n1:30 Games antar meja, maksimal 2\n2:00 17 lilin untuk orang-orang terdekat, masing-masing 1 kalimat\n2:30 Potong kue, dansa bebas\n3:00 Penutup\n\nBagian yang paling sering molor: 17 lilin. Batasi 1 kalimat per orang, dan MC yang pegang mic.",
+   "guide": true,
+   "at": 17
+  },
+  {
+   "slug": "q-20261207-10-denah-meja-5-aturan",
+   "for_date": "2026-12-07",
+   "v": 3,
+   "pillar": "education",
+   "hook": "contrarian",
+   "cta": "none",
+   "topic_tag": "Persiapan Nikah",
+   "text": "Denah meja keluarga sering disusun asal penuh. Padahal 5 aturan ini mencegah drama (simpan):\n\n1. Sesepuh dekat panggung dan dekat toilet\n2. Keluarga dengan anak kecil dekat pintu keluar\n3. Kerabat yang sedang tidak akur, beda meja dan beda sisi\n4. Tamu yang datang sendiri, duduk dengan yang seumur\n5. Rekan kantor dikelompokkan per kantor\n\nKirim draf denah ke orang tua dulu. Mereka yang tahu siapa tidak bisa duduk dengan siapa."
+  },
+  {
+   "slug": "q-20261207-13-mc-keluarga-2-minggu",
+   "for_date": "2026-12-07",
+   "v": 3,
+   "pillar": "education",
+   "hook": "contrarian",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "text": "MC dari keluarga sering baru diminta H-3. Padahal dia butuh 2 minggu untuk 4 hal ini (simpan):\n\n1. Daftar sesepuh dan panggilannya: Opa, Engkong, Pakde, Ie\n2. Cara melafalkan nama yang sulit, dicek langsung ke orangnya\n3. Rundown final, bukan draf\n4. Siapa yang boleh dan tidak boleh dipanggil ke depan\n\nSalah sebut nama sesepuh di depan tamu itu yang paling lama diingat keluarga."
+  },
+  {
+   "slug": "q-20261207-17-syukuran-wisuda-90",
+   "for_date": "2026-12-07",
+   "v": 3,
+   "pillar": "education",
+   "hook": "list",
+   "cta": "none",
+   "topic_tag": "Acara Keluarga",
+   "text": "Syukuran wisuda di rumah atau di resto, 90 menit cukup:\n\n0:00 Kedatangan, foto dengan toga di satu spot\n0:15 Doa dan sambutan singkat orang tua\n0:25 Wisudawan bicara 3 menit: terima kasih ke siapa saja\n0:30 Makan\n1:10 Foto keluarga besar\n1:25 Bagi kue atau bingkisan\n\nBagian yang paling diingat biasanya 3 menit dari wisudawan. Minta dia siapkan, jangan dadakan.",
+   "guide": true,
+   "at": 17
   }
  ]
 }
