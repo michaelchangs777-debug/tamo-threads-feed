@@ -7838,6 +7838,16 @@
    "cta": "none",
    "topic_tag": "Acara Keluarga",
    "text": "Kumpul keluarga besar akhir tahun: cara bagi biaya tanpa canggung (simpan):\n\n1. Satu orang pegang rekap\n2. Umumkan total dan per kepala sebelum acara, bukan sesudah\n3. Anak kecil dan lansia tidak dihitung\n4. Yang tidak bisa urunan, beri tugas: bawa kue, urus foto, atur parkir\n5. Kirim rekap nota ke grup H+1\n\nTemplate pesannya:\n\"Halo semua, total acara Rp___ untuk __ orang dewasa, jadi Rp___ per orang. Transfer ke ___ paling lambat tgl __. Yang mau bantu tenaga, kabari ya 🙏\""
+  },
+  {
+   "slug": "v2-20261202-1-pesan-arah-tamu",
+   "for_date": "2026-12-02",
+   "v": 3,
+   "pillar": "education",
+   "hook": "list",
+   "cta": "none",
+   "topic_tag": "Acara Keluarga",
+   "text": "Undangan sering cuma menulis alamat. Padahal tamu lebih tenang kalau dikirimi pesan H-1 berisi 4 hal ini (simpan):\n\n1. Jam tiba yang disarankan, bukan jam mulai saja\n2. Titik peta (share lokasi), bukan nama gedung saja\n3. Tempat parkir dan pintu masuk yang dipakai\n4. Satu nomor panitia yang bisa dihubungi\n\nContoh pesan:\n\"Halo kak, besok acara mulai jam __. Sebaiknya tiba jam __. Lokasi: [share lokasi]. Parkir di __. Kalau bingung arah, hubungi __ (panitia).\""
   }
  ]
 }
