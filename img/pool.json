@@ -270,6 +270,41 @@
    "event": "other",
    "desc": "Guests in blue kebaya dance with host, phones filming",
    "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O26_s03.jpg"
+  },
+  {
+   "key": "N06_3",
+   "event": "akad",
+   "desc": "Groom kisses bride's hand after akad, jasmine and lace",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N06_3.jpg",
+   "fixed": "ChatGPT 5 Dec"
+  },
+  {
+   "key": "W9_3",
+   "event": "birthday",
+   "desc": "Dad kisses baby held by mom, JACOB backdrop",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W9_3.jpg",
+   "fixed": "ChatGPT 5 Dec"
+  },
+  {
+   "key": "W19_6",
+   "event": "sangjit",
+   "desc": "Two families pose at 囍 pagoda backdrop",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W19_6.jpg",
+   "fixed": "ChatGPT 5 Dec"
+  },
+  {
+   "key": "W20_1",
+   "event": "wedding",
+   "desc": "Guests in kebaya and hijab find round tables",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W20_1.jpg",
+   "fixed": "ChatGPT 5 Dec"
+  },
+  {
+   "key": "W20_3",
+   "event": "wedding",
+   "desc": "Couple seated at ceremony table, guests watching",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W20_3.jpg",
+   "fixed": "ChatGPT 5 Dec"
   }
  ]
 }
