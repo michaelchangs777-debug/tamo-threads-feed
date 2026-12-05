@@ -1,0 +1,275 @@
+{
+ "note": "Photo pool for Threads posts (owner 5 Dec 2026: every post carries an image). Approved, face-locked venue photos. Pick one whose event matches the post; never reuse a key within 10 days (check feed.json image fields).",
+ "photos": [
+  {
+   "key": "E01_s05",
+   "event": "wedding",
+   "desc": "Couple beside tall tiered wedding cake, bouquet",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/E01_s05.jpg"
+  },
+  {
+   "key": "M13_1",
+   "event": "wedding",
+   "desc": "Bride pours champagne tower, family in green watching",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/M13_1.jpg"
+  },
+  {
+   "key": "N07_1",
+   "event": "wedding",
+   "desc": "Parents walk in past reception tables, guests watching",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N07_1.jpg"
+  },
+  {
+   "key": "N07_2",
+   "event": "wedding",
+   "desc": "Couple grand entrance through fog between guest tables",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N07_2.jpg"
+  },
+  {
+   "key": "N07_3",
+   "event": "wedding",
+   "desc": "Family raises glasses on stage, gold confetti falling",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N07_3.jpg"
+  },
+  {
+   "key": "N16_2",
+   "event": "wedding",
+   "desc": "Couple first dance in fog at floral stage",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N16_2.jpg"
+  },
+  {
+   "key": "TCA_2",
+   "event": "wedding",
+   "desc": "Couple walks aisle between seated guests under skylight",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TCA_2.jpg"
+  },
+  {
+   "key": "TCF_1",
+   "event": "family",
+   "desc": "Guests dining at long candlelit tables, warm hall",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TCF_1.jpg"
+  },
+  {
+   "key": "G08_4",
+   "event": "other",
+   "desc": "Bride in gold headdress with family in traditional dress",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/G08_4.jpg"
+  },
+  {
+   "key": "A13_1",
+   "event": "akad",
+   "desc": "Akad couple in white laughing, holding marriage books",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/A13_1.jpg"
+  },
+  {
+   "key": "A13_5",
+   "event": "akad",
+   "desc": "Akad couple in white, bride resting on groom",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/A13_5.jpg"
+  },
+  {
+   "key": "IVO_1",
+   "event": "akad",
+   "desc": "Akad couple standing at white floral backdrop",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/IVO_1.jpg"
+  },
+  {
+   "key": "IVO_2",
+   "event": "akad",
+   "desc": "Akad couple arm in arm, smiling at each other",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/IVO_2.jpg"
+  },
+  {
+   "key": "IVO_3",
+   "event": "akad",
+   "desc": "Bride in lace veil smiles beside groom in peci",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/IVO_3.jpg"
+  },
+  {
+   "key": "G08_1",
+   "event": "akad",
+   "desc": "Smiling bride in crown veil, groom in peci foreground",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/G08_1.jpg"
+  },
+  {
+   "key": "M18_2",
+   "event": "akad",
+   "desc": "Javanese couple in white on floral stage",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/M18_2.jpg"
+  },
+  {
+   "key": "LM1",
+   "event": "lamaran",
+   "desc": "Lamaran couple in kebaya and batik walking in",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/LM1.jpg"
+  },
+  {
+   "key": "TCC_1",
+   "event": "lamaran",
+   "desc": "Two families seated facing gift trays at pink backdrop",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TCC_1.jpg"
+  },
+  {
+   "key": "W10_2",
+   "event": "sangjit",
+   "desc": "Bride greets groom's family at red-gold sangjit backdrop",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W10_2.jpg"
+  },
+  {
+   "key": "W10_3",
+   "event": "sangjit",
+   "desc": "Groom presents to bride's parents, sangjit trays beside",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W10_3.jpg"
+  },
+  {
+   "key": "W19_5",
+   "event": "sangjit",
+   "desc": "Families mingle at 囍 backdrop, bride in teal gown",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W19_5.jpg"
+  },
+  {
+   "key": "N18_3",
+   "event": "sangjit",
+   "desc": "Couple face to face among teal lotus decor",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N18_3.jpg"
+  },
+  {
+   "key": "N18_4",
+   "event": "sangjit",
+   "desc": "Couple nose to nose, teal sangjit gown",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N18_4.jpg"
+  },
+  {
+   "key": "N04_1",
+   "event": "teh-pai",
+   "desc": "Bride walked in by an older man and a woman in red",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N04_1.jpg"
+  },
+  {
+   "key": "N04_2",
+   "event": "teh-pai",
+   "desc": "Families with bride in embroidered train, orange backdrop",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N04_2.jpg"
+  },
+  {
+   "key": "N04_3",
+   "event": "teh-pai",
+   "desc": "Mother fastens bride's embroidered gown, families around",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N04_3.jpg"
+  },
+  {
+   "key": "N04_4",
+   "event": "teh-pai",
+   "desc": "Two families pose with bride, 囍 orange backdrop",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N04_4.jpg"
+  },
+  {
+   "key": "TEA_1",
+   "event": "teh-pai",
+   "desc": "Families in qipao and suits at orange 囍 backdrop",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TEA_1.jpg"
+  },
+  {
+   "key": "TEA_3",
+   "event": "teh-pai",
+   "desc": "Families gathered by tea table, orange mountain backdrop",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TEA_3.jpg"
+  },
+  {
+   "key": "LM3",
+   "event": "family",
+   "desc": "Older women in green kebaya seated together, smiling",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/LM3.jpg"
+  },
+  {
+   "key": "TCC_2",
+   "event": "family",
+   "desc": "Family group in batik and kebaya, white hall",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TCC_2.jpg"
+  },
+  {
+   "key": "N01_2",
+   "event": "other",
+   "desc": "Couple in black at red floral backdrop",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N01_2.jpg"
+  },
+  {
+   "key": "CLEA_2",
+   "event": "birthday",
+   "desc": "Parents with toddler and son cutting first-birthday cake",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/CLEA_2.jpg"
+  },
+  {
+   "key": "BDAD1",
+   "event": "birthday",
+   "desc": "Kids chase bubbles with parents at birthday party",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/BDAD1.jpg"
+  },
+  {
+   "key": "N09_1",
+   "event": "birthday",
+   "desc": "Dad and two boys clapping at rubber duck party",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N09_1.jpg"
+  },
+  {
+   "key": "N09_4",
+   "event": "birthday",
+   "desc": "Family in matching denim at yellow party arch",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N09_4.jpg"
+  },
+  {
+   "key": "O11_s02",
+   "event": "birthday",
+   "desc": "Parents with baby and daughter at caterpillar cake",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O11_s02.jpg"
+  },
+  {
+   "key": "O11_s03",
+   "event": "birthday",
+   "desc": "Mother holds baby in bubble show, costumed host",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O11_s03.jpg"
+  },
+  {
+   "key": "W9_1",
+   "event": "birthday",
+   "desc": "Parents with two girls in princess dresses, castle",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W9_1.jpg"
+  },
+  {
+   "key": "W9_4",
+   "event": "birthday",
+   "desc": "Smiling parents holding baby boy, blue backdrop",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W9_4.jpg"
+  },
+  {
+   "key": "O24_s02",
+   "event": "birthday",
+   "desc": "Mother holds baby son at blue toile backdrop",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O24_s02.jpg"
+  },
+  {
+   "key": "O07_s02",
+   "event": "corporate",
+   "desc": "Four women walk through brand exhibition, smiling",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O07_s02.jpg"
+  },
+  {
+   "key": "WW_s01",
+   "event": "corporate",
+   "desc": "Speaker with mic talks to seated workshop group",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/WW_s01.jpg"
+  },
+  {
+   "key": "WW_s06",
+   "event": "corporate",
+   "desc": "Workshop group photo, rows sitting and standing",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/WW_s06.jpg"
+  },
+  {
+   "key": "O26_s03",
+   "event": "other",
+   "desc": "Guests in blue kebaya dance with host, phones filming",
+   "url": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O26_s03.jpg"
+  }
+ ]
+}
