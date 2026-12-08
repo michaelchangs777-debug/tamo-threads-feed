@@ -7895,6 +7895,43 @@
    "guide": true,
    "at": 17,
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W20_1.jpg"
+  },
+  {
+   "slug": "v2-20261210-1-telepon-sesepuh-dulu",
+   "text": "Opa, oma, dan sesepuh sering tahu kabar nikahan dari grup keluarga, bukan dari yang punya hajat. Padahal dikabari langsung itu soal rasa dihormati. Telepon dulu 3 minggu sebelum undangan disebar (simpan):\n\n\"Halo Opa/Oma [nama], [nama pengantin] mau mengabari: kami akan menikah hari [__]. Kami ingin Opa/Oma tahu paling dulu. Undangannya menyusul, kami antar sendiri ya. Kira-kira kapan Opa/Oma ada di rumah?\"\n\nLalu antar undangannya langsung.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "contrarian",
+   "cta": "none",
+   "topic_tag": "Persiapan Nikah",
+   "for_date": "2026-12-10",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/LM3.jpg",
+   "addon": "Catat siapa saja yang sudah ditelepon di satu daftar bersama. Kalau orang tua juga menelepon sesepuh dari sisi mereka, nggak ada yang ditelepon dua kali atau terlewat."
+  },
+  {
+   "slug": "v2-20261210-2-daftar-seserahan-pihak-wanita",
+   "text": "Pihak pria menyiapkan nampan seserahan berminggu-minggu, sementara keluarga pihak wanita sering baru tahu jumlahnya saat rombongan tiba. Kirim daftar ini seminggu sebelumnya (simpan):\n\n\"Halo Ie/Tante [nama], untuk lamaran hari [__], kami membawa [__] nampan dengan [__] orang pembawa, tiba jam [__]. Mohon disiapkan satu meja panjang di dekat pintu masuk. Kalau ada pantangan atau tambahan, kabari kami ya.\"\n\nSatu meja kosong di dekat pintu mencegah nampan menumpuk di tangan.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "list",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-10",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/LM1.jpg"
+  },
+  {
+   "slug": "v2-20261210-3-kuota-tamu-dua-keluarga",
+   "text": "Daftar tamu dua keluarga sering macet, misalnya satu pihak membawa 300 nama dan pihak lain 80. Kirim pesan ini ke kedua orang tua sebelum ada yang mulai menulis nama (simpan):\n\n\"Bapak Ibu, tamu undangan kami batasi [__] orang: [__] dari keluarga pria, [__] dari keluarga wanita, [__] teman pengantin. Mohon kirim nama, hubungan, jumlah orang, dan nomor HP paling lambat [tanggal]. Kalau melebihi kuota, kami minta dipilih yang paling dekat dulu.\"\n\nTetapkan tanggal batasnya, bukan hanya jumlahnya.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "list",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-10",
+   "guide": true,
+   "at": 17,
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W19_5.jpg",
+   "addon": "Sisakan 5-10% kuota cadangan untuk nama yang baru muncul seminggu sebelum acara."
   }
  ]
 }
