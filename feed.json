@@ -7946,17 +7946,6 @@
    "addon": "Kirim juga foto tiap sesepuh yang masuk daftar. Fotografer jadi bisa mengenali wajah dari jauh tanpa perlu bertanya di tengah acara."
   },
   {
-   "slug": "v2-20261211-2-kotak-makan-pengantin",
-   "text": "Pengantin sering baru bisa makan setelah acara selesai, lalu lemas saat sesi foto keluarga. Kirim pesan ini ke satu sepupu atau sahabat (simpan):\n\n\"Tolong pegang makanan pengantin hari-H. Jam [__] antar nasi dan air ke ruang ganti. Pastikan habis dimakan sebelum foto keluarga jam [__]. Ini tugas kamu saja, kabari aku kalau ada kendala.\"\n\nTulis jam antarnya, bukan cuma \"nanti\".",
-   "v": 3,
-   "pillar": "education",
-   "hook": "story",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-11",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W20_3.jpg"
-  },
-  {
    "slug": "v2-20261211-3-bunga-dekor-dibawa-pulang",
    "text": "Rangkaian bunga dan frame foto dekor biasanya ikut dibongkar begitu acara selesai, padahal keluarga sering ingin membawanya pulang. Kirim pesan ini ke vendor dekor seminggu sebelumnya (simpan):\n\n\"Halo kak [nama], setelah acara kami mau ambil: [rangkaian meja / frame / backdrop kecil]. Mohon dipisahkan dan diberi nama [pemilik]. Orang yang menerima: [nama, no. HP]. Mulai bongkar jam [__] ya.\"\n\nTulis siapa penerimanya, bukan hanya barangnya.",
    "v": 3,
