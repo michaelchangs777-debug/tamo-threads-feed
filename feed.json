@@ -7932,6 +7932,43 @@
    "at": 17,
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W19_5.jpg",
    "addon": "Sisakan 5-10% kuota cadangan untuk nama yang baru muncul seminggu sebelum acara."
+  },
+  {
+   "slug": "v2-20261211-1-shot-list-fotografer",
+   "text": "Fotografer tahu cara memotret, tapi tidak tahu siapa oma kamu. Kirim pesan ini ke fotografer seminggu sebelumnya (simpan):\n\n\"Halo kak [nama], ini daftar orang dan momen yang wajib terekam:\n• Oma/Opa [nama], duduk di [posisi]\n• Om [nama] dari [kota], baru tiba jam [__]\n• Momen: orang tua menyematkan cincin / menuang teh / [__]\nSaudara kami [nama, no. HP] siap menunjuk orangnya.\"\n\nSatu nama penunjuk lebih berguna daripada 20 nama di daftar.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "insider",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-11",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N07_1.jpg",
+   "addon": "Kirim juga foto tiap sesepuh yang masuk daftar. Fotografer jadi bisa mengenali wajah dari jauh tanpa perlu bertanya di tengah acara."
+  },
+  {
+   "slug": "v2-20261211-2-kotak-makan-pengantin",
+   "text": "Pengantin sering baru bisa makan setelah acara selesai, lalu lemas saat sesi foto keluarga. Kirim pesan ini ke satu sepupu atau sahabat (simpan):\n\n\"Tolong pegang makanan pengantin hari-H. Jam [__] antar nasi dan air ke ruang ganti. Pastikan habis dimakan sebelum foto keluarga jam [__]. Ini tugas kamu saja, kabari aku kalau ada kendala.\"\n\nTulis jam antarnya, bukan cuma \"nanti\".",
+   "v": 3,
+   "pillar": "education",
+   "hook": "story",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-11",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W20_3.jpg"
+  },
+  {
+   "slug": "v2-20261211-3-bunga-dekor-dibawa-pulang",
+   "text": "Rangkaian bunga dan frame foto dekor biasanya ikut dibongkar begitu acara selesai, padahal keluarga sering ingin membawanya pulang. Kirim pesan ini ke vendor dekor seminggu sebelumnya (simpan):\n\n\"Halo kak [nama], setelah acara kami mau ambil: [rangkaian meja / frame / backdrop kecil]. Mohon dipisahkan dan diberi nama [pemilik]. Orang yang menerima: [nama, no. HP]. Mulai bongkar jam [__] ya.\"\n\nTulis siapa penerimanya, bukan hanya barangnya.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "story",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-11",
+   "guide": true,
+   "at": 17,
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/E01_s05.jpg",
+   "addon": "Tanyakan juga jam mulai bongkar dan siapa saja yang boleh masuk ke area dekor. Tulis jawabannya di grup panitia biar semua keluarga tahu."
   }
  ]
 }
