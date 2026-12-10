@@ -8440,6 +8440,86 @@
     "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N18_4.jpg"
    ],
    "addon": "Beri nomor kecil di bawah tiap nampan sesuai urutan masuk. Kerabat yang membawa tinggal mengikuti nomor, tanpa perlu diatur ulang di depan pintu."
+  },
+  {
+   "slug": "v2-20261211-2-vendor-makanan-titik-bongkar",
+   "text": "Vendor makanan datang tepat waktu, tapi bingung harus bongkar di pintu mana dan siapa yang menandatangani terima. Kirim pesan ini ke mereka H-3 (simpan):\n\n\"Halo kak [nama], untuk hari [tanggal]: tiba jam [__], bongkar di [pintu/lift], hubungi [nama, no. HP] begitu sampai. Penerima barang dan penanda tangan: [nama]. Jam makanan mulai disajikan: [__].\"\n\nSatu nama penerima mencegah makanan menunggu di lorong.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "insider",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-11",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W20_3.jpg",
+   "addon": "Tanyakan juga jam peralatan makan diambil kembali. Kalau tidak ditulis, sering baru ditanyakan saat tamu terakhir pulang."
+  },
+  {
+   "slug": "v2-20261211-4-urutan-teh-pai-ke-mc",
+   "text": "Saat teh pai, MC sering tidak tahu siapa yang dipanggil lebih dulu, lalu menebak dari wajah. Kirim urutan ini ke MC sehari sebelumnya (simpan):\n\n\"1. [sebutan, nama]: kakek/nenek\n2. [sebutan, nama]: orang tua\n3. [sebutan, nama]: paman/bibi tertua\n...dan seterusnya, ejaan nama: [__]\"\n\nUrutan mengikuti adat keluarga masing-masing, jadi tanyakan dulu ke orang tua. Cetak satu lembar untuk MC dan satu untuk pendamping.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "list",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-11",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N04_4.jpg"
+  },
+  {
+   "slug": "v2-20261211-5-satu-nomor-darurat-vendor",
+   "text": "Hari-H, vendor telat dan semua anggota keluarga menelepon bersamaan. Padahal vendor jadi bingung harus menjawab siapa. Kirim pesan ini ke grup panitia H-2 (simpan):\n\n\"Mulai H-1 sampai selesai acara, urusan vendor hanya lewat [nama, no. HP]. Kalau ada yang telat atau berubah, kabari dia, jangan telepon langsung ke vendor.\"\n\nSatu penghubung, satu jawaban, nggak ada instruksi yang bertabrakan.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "story",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-11",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/M13_1.jpg",
+   "addon": "Kirim juga daftar nomor vendor ke penghubung itu, lengkap dengan jam tiba tiap vendor. Dia jadi bisa mengecek siapa yang belum datang tanpa bertanya satu-satu."
+  },
+  {
+   "slug": "v2-20261211-6-pemegang-cincin-mahar",
+   "text": "Cincin, mahar, dan seserahan kecil sering dititip \"ke siapa saja yang lagi dekat\". Lalu pas dibutuhkan, tidak ada yang tahu siapa pemegangnya. Kirim pesan ini ke satu orang H-1 (simpan):\n\n\"Kak [nama], tolong pegang [cincin / mahar / kotak kecil] dari jam [__]. Serahkan ke [nama pengantin/MC] di [momen]. Jangan taruh di tas yang dititip ke ruang rias.\"\n\nTulis momen penyerahannya, bukan cuma barangnya.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "insider",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-11",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N16_2.jpg"
+  },
+  {
+   "slug": "v2-20261212-4-jadwal-orang-tua-gantian-duduk",
+   "text": "Orang tua pengantin berdiri berjam-jam menyalami tamu, dan baru mengaku pegal saat acara selesai. Susun jadwal gantian ini (simpan):\n\n1. Tentukan satu orang pengganti berdiri, misalnya kakak atau adik pengantin\n2. Tulis jam gantian di kartu kecil untuk MC\n3. Siapkan dua kursi di belakang pelaminan\n4. Minum dan tisu dititip ke pendamping orang tua\n5. Jeda sebentar sebelum sesi foto keluarga\n\nKalau orang tuanya sendiri yang bilang nggak apa-apa, tetap jadwalkan.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "list",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-12",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N07_3.jpg"
+  },
+  {
+   "slug": "v2-20261212-5-pesan-ortu-anak-pembawa-bunga",
+   "text": "Anak kecil pembawa bunga sering sudah rewel sebelum jalan masuk, karena datang bareng semua orang dewasa dan belum makan. Kirim pesan ini ke orang tuanya H-3 (simpan):\n\n\"Halo [nama], ini jadwal [nama anak]: tiba jam [__], makan dulu, ganti baju jam [__], latihan jalan jam [__]. Mohon salah satu dari Bapak/Ibu mendampingi sampai giliran masuk.\"\n\nTulis siapa yang mendampingi, supaya anak nggak dioper-oper.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "story",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-12",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W20_3.jpg",
+   "addon": "Latih sekali dengan musik yang sama di hari-H sebelum tamu masuk. Anak yang sudah tahu jalannya jauh lebih tenang saat pintu dibuka."
+  },
+  {
+   "slug": "v2-20261212-6-tanda-mobil-keluarga-inti",
+   "text": "Mobil keluarga inti sering terjebak di antrean parkir tamu, padahal harus tiba lebih dulu untuk foto. Kirim pesan ini ke tiap mobil keluarga inti H-2 (simpan):\n\n\"Mobil kita tiba jam [__], sebelum tamu. Pasang tanda [pita/stiker warna __] di kaca depan. Hubungi [nama, no. HP] kalau sudah dekat, dia bukakan jalur masuk.\"\n\nTanda warna yang sama di semua mobil memudahkan petugas parkir mengenalinya.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "insider",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-12",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N07_2.jpg"
   }
  ]
 }
