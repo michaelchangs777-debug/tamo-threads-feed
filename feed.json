@@ -8219,7 +8219,7 @@
    "hook": "list",
    "cta": "none",
    "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-18",
+   "for_date": "2026-12-20",
    "guide": true,
    "at": 17,
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/M13_1.jpg",
@@ -8402,6 +8402,44 @@
    "at": 17,
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O26_s03.jpg",
    "addon": "Siapkan satu foto resmi pertama yang boleh dibagikan, kirim ke grup begitu pengantin masuk. Keluarga yang ingin mengunggah jadi punya foto yang bagus, bukan foto buram dari belakang."
+  },
+  {
+   "slug": "flag-20261218-lamaran-6-peran",
+   "text": "Lamaran jarang kacau karena acaranya. Biasanya karena nggak ada yang ditunjuk. Enam peran ini isi namanya seminggu sebelum hari-H (simpan):\n\n• Penyambut di pintu: kenal wajah rombongan pria\n• Pembicara tiap pihak: sudah hafal kalimat jawaban\n• Pemegang cincin: simpan di saku, bukan di tas\n• Penerima nampan: tahu meja mana yang dikosongkan\n• Pengatur foto: memanggil tiap grup ke depan\n• Penjaga waktu: kasih kode ke MC kalau molor\n\nSatu orang, satu peran.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "list",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-18",
+   "guide": true,
+   "at": 17,
+   "images": [
+    "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/LM1.jpg",
+    "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TCC_1.jpg",
+    "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/LM3.jpg",
+    "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TCC_2.jpg"
+   ],
+   "addon": "Kirim daftar enam nama ini ke grup keluarga H-3, lengkap dengan nomor HP. Kalau satu berhalangan, penggantinya sudah jelas sebelum hari-H."
+  },
+  {
+   "slug": "flag-20261225-nampan-sangjit",
+   "text": "Nampan sangjit sering jadi drama kecil: ada yang ketinggalan di mobil, ada yang dibalas terlalu banyak. Pegangan sederhananya (simpan):\n\n• Foto tiap nampan di rumah, kirim ke grup pihak pria\n• Hitung ulang di parkiran sebelum masuk\n• Bawa masuk berurutan, satu kerabat satu nampan\n• Pihak wanita siapkan meja kosong dan satu penerima\n• Isi yang dibalas disepakati dua ibu sebelumnya, mengikuti adat keluarga\n\nFoto nampan itu juga bukti kalau ada yang tertukar.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "list",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-25",
+   "guide": true,
+   "at": 17,
+   "images": [
+    "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W10_3.jpg",
+    "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W10_2.jpg",
+    "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W19_5.jpg",
+    "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N18_4.jpg"
+   ],
+   "addon": "Beri nomor kecil di bawah tiap nampan sesuai urutan masuk. Kerabat yang membawa tinggal mengikuti nomor, tanpa perlu diatur ulang di depan pintu."
   }
  ]
 }
