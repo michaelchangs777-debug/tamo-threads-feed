@@ -1,8 +1,8 @@
 {
  "config": {
-  "per_day": 4,
+  "per_day": 6,
   "paused": false,
-  "min_gap_h": 3,
+  "min_gap_h": 2,
   "topic_tags": {
    "default": "surabaya"
   },
