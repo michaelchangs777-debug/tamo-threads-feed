@@ -8520,6 +8520,29 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-12",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N07_2.jpg"
+  },
+  {
+   "slug": "v2-20261213-4-jam-kumpul-foto-per-cabang",
+   "text": "Foto keluarga besar molor karena semua dipanggil di jam yang sama, lalu setengahnya masih di parkiran. Kirim pesan ini ke tiap cabang keluarga H-3 (simpan):\n\n\"Halo [nama], untuk foto keluarga besar: cabang [__] kumpul jam [__] di [titik]. Pakai [warna]. Kalau ada yang berhalangan, kabari [nama, no. HP] sebelum H-1.\"\n\nBeri tiap cabang jam berbeda, selisih 10 menit, supaya foto berjalan satu kelompok demi satu kelompok.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "insider",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-13",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N09_4.jpg",
+   "addon": "Tunjuk satu kepala cabang yang menghitung anggotanya sudah lengkap atau belum, sebelum fotografer memanggil."
+  },
+  {
+   "slug": "v2-20261213-6-pesan-saudara-bawa-balita",
+   "text": "Balita yang ikut resepsi biasanya mulai rewel di jam kedua, tepat saat orang tuanya harus masuk foto. Kirim pesan ini ke saudara yang membawa balita (simpan):\n\n\"Halo [nama], kalau [nama anak] mulai rewel, silakan keluar lewat pintu [__], ada tempat duduk di [titik]. Foto keluarga jam [__], mohon kembali 10 menit sebelumnya. [Nama] bantu menjaga selama foto.\"\n\nTunjuk satu pengganti, supaya orang tuanya tetap bisa ikut berfoto.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "insider",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-13",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/CLEA_2.jpg"
   }
  ]
 }
