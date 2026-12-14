@@ -8543,6 +8543,75 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-13",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/CLEA_2.jpg"
+  },
+  {
+   "slug": "v2-20261215-4-rsvp-h7-belum-jawab",
+   "text": "Undangan sudah disebar, tapi separuh tamu belum menjawab, dan jumlah porsi dihitung dari tebakan. Kirim pesan ini ke yang belum konfirmasi, H-7 (simpan):\n\n\"Halo [nama], kami tunggu kehadiran [nama] di acara [hari, tanggal]. Boleh kabari hadir atau tidak, dan berapa orang, sebelum [tanggal]? Terima kasih ya.\"\n\nMinta jumlah orangnya sekalian, bukan cuma hadir atau tidak.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "insider",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-15",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TCA_2.jpg",
+   "addon": "Pisahkan daftar jadi tiga: sudah hadir, belum menjawab, tidak hadir. Hubungi yang belum menjawab sekali lagi di H-4, lalu kirim angka final ke vendor makanan."
+  },
+  {
+   "slug": "v2-20261215-5-briefing-penerima-tamu-dua-pihak",
+   "text": "Buku tamu dijaga dua orang dari pihak berbeda, dan tamu yang datang bareng malah diminta isi dua kali. Kirim pesan ini ke para penerima tamu H-2 (simpan):\n\n\"Tamu undangan pihak [pria/wanita] ke meja kiri, pihak [wanita/pria] ke meja kanan. Kalau tamunya tidak yakin, isi di meja mana pun, nanti kami gabungkan.\"\n\nTunjuk satu orang yang berdiri di antara dua meja untuk mengarahkan tamu yang bingung.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "list",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-15",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W20_1.jpg"
+  },
+  {
+   "slug": "v2-20261215-6-kursi-dekat-pintu-sesepuh",
+   "text": "Opa dan oma sering dapat kursi paling depan, padahal jalan ke sana jauh dan ramai. Kirim pesan ini ke petugas penerima tamu (simpan):\n\n\"Opa/Oma [nama] datang jam [__]. Antar ke meja [__], dekat [pintu/jalur masuk]. Tanyakan dulu nyaman atau tidak di situ, kalau tidak, pindahkan. Tawarkan minum begitu duduk.\"\n\nJangan menebak sendiri. Sesepuh jarang minta pindah kalau tidak ditanya.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "story",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-15",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/LM3.jpg",
+   "addon": "Siapkan satu cucu atau keponakan yang bertugas menemani sesepuh dari duduk sampai foto keluarga selesai."
+  },
+  {
+   "slug": "v2-20261216-4-konfirmasi-jumlah-rombongan-lamaran",
+   "text": "Rombongan lamaran sering lebih banyak dari yang dikabarkan, dan tuan rumah baru tahu saat mobilnya parkir. Kirim pesan ini ke keluarga pihak pria H-5 (simpan):\n\n\"Halo [nama], untuk lamaran [hari, tanggal], mohon kabari jumlah anggota rombongan final dan jam tiba paling lambat [tanggal]. Kalau ada tambahan sesudahnya, kabari lewat [nama, no. HP].\"\n\nSatu nomor kontak untuk perubahan jumlah. Jangan dua.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "insider",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-16",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/LM1.jpg"
+  },
+  {
+   "slug": "v2-20261216-5-penyambut-relasi-orang-tua",
+   "text": "Relasi Papa dan Mama sering datang tanpa kenal siapa pun, lalu berdiri di pinggir sampai pamit. Kirim pesan ini ke satu saudara yang pandai ngobrol (simpan):\n\n\"Tolong sambut tamu Papa/Mama yang datang sendiri. Daftar nama: [__]. Antar mereka ke meja [__], kenalkan ke Papa/Mama, lalu temani sampai makan.\"\n\nTulis namanya di daftar kecil, supaya penyambut tidak menebak siapa tamu orang tua.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "other",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-16",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W19_5.jpg",
+   "addon": "Beri tahu orang tua dulu siapa penyambutnya, supaya mereka bisa melambai atau menghampiri kalau relasinya datang."
+  },
+  {
+   "slug": "v2-20261216-6-jeda-hidangan-ke-mc",
+   "text": "Hidangan dibuka saat tamu masih berdiri antre foto, dan pengantin tidak sempat makan sama sekali. Kirim pesan ini ke MC dan vendor makanan H-3 (simpan):\n\n\"Hidangan dibuka jam [__], setelah [sesi foto/sambutan]. MC umumkan lima menit sebelumnya. Meja pengantin dan keluarga inti dapat piring pertama, [nama] yang mengantar.\"\n\nTulis jam pasti, bukan 'sesudah sambutan', supaya MC dan vendor memegang angka yang sama.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "insider",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-16",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TCF_1.jpg"
   }
  ]
 }
