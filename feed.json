@@ -8612,6 +8612,29 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-16",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TCF_1.jpg"
+  },
+  {
+   "slug": "v2-20261217-4-ejaan-nama-gelar-ke-mc",
+   "text": "MC bisa fasih sekali, tapi salah satu huruf di nama Opa atau gelar sarjana Om, dan satu ruangan langsung tahu. Kirim lembar ini ke MC H-3 (simpan):\n\n\"Mohon dicek ejaan dan cara baca:\n• Orang tua pengantin: [nama lengkap, panggilan]\n• Sesepuh yang disapa: [nama, gelar, hubungan]\n• Nama yang sering salah dibaca: [tulis cara bacanya]\"\n\nMinta MC membaca balik lewat voice note.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "insider",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-17",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/M18_1.jpg",
+   "addon": "Nama yang punya dua ejaan, misalnya satu di KTP dan satu dipakai keluarga, tulis dua-duanya. MC tinggal pilih yang dipakai di undangan."
+  },
+  {
+   "slug": "v2-20261217-5-swatch-seragam-keluarga",
+   "text": "Seragam keluarga sering sama di grup chat, tapi beda warna di hari-H. Foto layar tiap ponsel menampilkan kain dengan warna lain. Kirim pesan ini H-30 (simpan):\n\n\"Seragam keluarga [nama pihak]: kain diambil di [nama penjahit/toko] mulai [tanggal]. Jangan cocokkan dari foto di chat. Lihat potongan kain langsung, lalu kabari ukuran ke [nama] paling lambat [tanggal].\"\n\nSatu orang pegang kain. Satu orang catat ukuran.",
+   "v": 3,
+   "pillar": "education",
+   "hook": "list",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-17",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/PRO_a.jpg"
   }
  ]
 }
