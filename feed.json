@@ -8767,6 +8767,193 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-18",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/ENG_1.jpg"
+  },
+  {
+   "slug": "t-20261218-1-faq-weekday",
+   "text": "Acara nggak harus di akhir pekan. Pertanyaan dari chat: hari biasa bisa?\n\nBisa. Weekday di TAMO masih banyak tanggal kosong, dan acara weekday lebih hemat.\n\nKalau kalian, keluarga besarnya gampang izin kerja di hari biasa atau susah?",
+   "v": 4,
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-18",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W16P3.jpg"
+  },
+  {
+   "slug": "t-20261219-1-lamaran-di-rumah-atau-venue",
+   "text": "Lamaran: di rumah keluarga, atau di ruang sewaan?\n\nRumah: akrab, tapi tuan rumah capek menyiapkan semuanya sendiri.\nRuang sewaan: tuan rumah ikut duduk tenang, tapi suasana lebih formal.\n\nWaktu itu kalian pilih yang mana, dan apa alasannya?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-19",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/ENG_F.jpg"
+  },
+  {
+   "slug": "t-20261219-2-mc-keluarga-atau-profesional",
+   "text": "MC acara: kerabat dekat, atau MC profesional?\n\nKerabat: kenal semua sesepuh dan nama keluarga, tapi bisa gugup dan lupa urutan.\nProfesional: urutan acara jalan mulus dan terbiasa pegang mikrofon, tapi perlu dikenalkan dulu ke keluarga.\n\nKalian pilih yang mana, atau pernah gabungan dua-duanya?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-19",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/M14_1x.jpg"
+  },
+  {
+   "slug": "t-20261219-3-faq-kapasitas",
+   "text": "Pertanyaan yang sering masuk ke chat kami: \"muat berapa tamu?\"\n\nSeluruh gedung 50-300 pax di 3 lantai. Hall besar lantai 1-2 biasanya 100-250 tamu, hall lantai 3 yang lebih kecil 50-100 tamu.\n\nDaftar tamu kalian sekarang kira-kira sudah di angka berapa?",
+   "v": 4,
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-19",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N07_4.jpg"
+  },
+  {
+   "slug": "t-20261219-4-kunci-harga-tanggal-dan-keuangan",
+   "text": "Resepsi mau Maret, Mei, atau akhir tahun depan? Tentukan dulu bulannya bareng orang tua.\n\nSatu info soal TAMO: DP 40% mengunci tanggal dan harga. Tanya-tanya lewat WA di link bio.\n\nBulan apa yang sedang kalian incar?",
+   "v": 4,
+   "concept": "kunci_harga",
+   "hook": "pertanyaan",
+   "cta": "soft",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-19",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/A13_3.jpg"
+  },
+  {
+   "slug": "t-20261219-5-pesan-ke-tetangga-lamaran-di-rumah",
+   "text": "Lamaran di rumah sering bikin tetangga kaget: mobil rombongan menutup jalan, tuan rumah baru minta maaf sesudahnya. Kirim pesan ini ke pak RT atau tetangga sebelah, tiga hari sebelumnya (simpan):\n\n\"Selamat siang Pak/Bu [nama], hari [hari, tanggal] jam [__] ada lamaran di rumah kami. Sekitar [__] mobil akan parkir di [lokasi]. Mohon maaf kalau agak ramai, kalau ada yang terganggu kami siap geser.\"\n\nJalan sempit? Tanya sekalian jam truk sampah biasanya lewat.",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-19",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O17_s01.jpg"
+  },
+  {
+   "slug": "t-20261220-1-sangjit-lamaran-digabung-atau-dipisah",
+   "text": "Dua rangkaian adat, satu hari penuh atau dua akhir pekan?\n\nSatu hari: keluarga dari luar kota cukup datang sekali, tapi harinya padat.\nDua akhir pekan: tiap prosesi lebih tenang, tapi keluarga perlu meluangkan dua jadwal.\n\nKeluarga kalian condong ke mana, dan kenapa?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-20",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/M14_2.jpg"
+  },
+  {
+   "slug": "t-20261220-2-gladi-resik-atau-briefing",
+   "text": "Latihan jalan masuk rombongan keluarga sebelum hari-H, atau langsung di hari-H saja?\n\nLatihan: posisi berdiri dan urutan sudah hafal, tapi menyita satu waktu lagi dari keluarga.\nLangsung: hemat waktu, tapi salah posisi baru ketahuan saat tamu sudah menonton.\n\nWaktu itu kalian pilih yang mana, dan kenapa?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-20",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N11_4.jpg"
+  },
+  {
+   "slug": "t-20261220-3-faq-photoshoot-per-jam",
+   "text": "Pertanyaan yang sering masuk ke chat kami: bisa foto prewed atau foto keluarga di TAMO tanpa sewa seharian?\n\nBisa. Photoshoot dan prewed bisa sewa per jam, dan rooftop berkanopi kaca juga bisa jadi lokasi foto.\n\nKalau foto prewed, kalian lebih suka suasana rooftop atau di dalam ruangan?",
+   "v": 4,
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-20",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O17_s03.jpg"
+  },
+  {
+   "slug": "t-20261220-4-kunci-harga-dua-angka",
+   "text": "Angka 40 dan angka 10, dua-duanya soal sewa TAMO.\n\n40 = persen DP untuk mengunci tanggal dan harga.\n10 = persen kenaikan harga per 1 Januari 2027.\n\nMana yang bikin kalian lebih berhitung, tanggal atau budget?",
+   "v": 4,
+   "concept": "kunci_harga",
+   "hook": "angka",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-20",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W16P2.jpg"
+  },
+  {
+   "slug": "t-20261220-5-pesan-tutup-daftar-tamu-tambahan",
+   "text": "Om dan tante sering menambah tamu di menit terakhir: \"boleh ya bawa teman?\" Padahal kursi dan porsi sudah dihitung. Kirim pesan ini ke keluarga besar dua minggu sebelumnya (simpan):\n\n\"Halo keluarga, daftar tamu kami tutup tanggal [__]. Kalau mau menambah nama, kabari sebelum tanggal itu dengan nama lengkap dan jumlah orang. Sesudahnya kami belum bisa janji ada kursi, mohon dimaklumi ya.\"\n\nTulis tanggal tutupnya, jangan cuma \"secepatnya\".",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-20",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N01_4.jpg"
+  },
+  {
+   "slug": "t-20261220-6-pesan-jam-gantian-makan-panitia",
+   "text": "Panitia keluarga biasanya yang terakhir makan, bahkan sering nggak sempat. Kirim pesan ini ke koordinator panitia H-3 (simpan):\n\n\"Halo [nama], supaya panitia nggak lemas di tengah acara: jam [__] gantian makan, dua orang dulu, dua orang jaga. Tolong tulis nama yang jaga di tiap sesi, dan minta vendor makanan menyisihkan porsi panitia di meja belakang.\"\n\nTanya jam gantiannya sebelum acara, bukan saat sudah pegal.",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-20",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/PRO_d.jpg"
+  },
+  {
+   "slug": "t-20261221-1-prewed-satu-lokasi-atau-banyak",
+   "text": "Foto prewed: satu lokasi saja, atau pindah ke beberapa lokasi dalam sehari?\n\nSatu lokasi: tenang dan nggak buru-buru, tapi latar fotonya itu-itu saja.\nBeberapa lokasi: variasi foto lebih kaya, tapi capek dan harus kejar waktu.\n\nKalian dulu pilih yang mana?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-21",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/ENG_2.jpg"
+  },
+  {
+   "slug": "t-20261221-2-tamu-duduk-atau-berkeliling",
+   "text": "Tamu resepsi: dapat kursi sendiri di meja, atau bebas berdiri dan berkeliling?\n\nDuduk di meja: sesepuh nyaman dan jumlah tamu mudah dihitung, tapi ruang perlu lebih luas.\nBebas berkeliling: suasananya lebih cair, tapi tamu sepuh gampang pegal.\n\nKeluarga kalian pilih yang mana?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-21",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/FX_O25.jpg"
+  },
+  {
+   "slug": "t-20261221-3-faq-rooftop",
+   "text": "Ada yang tanya lewat chat: atap gedung TAMO bisa dipakai apa?\n\nAtapnya berkanopi kaca, bisa untuk akad, resepsi, dan photoshoot.\n\nKalau boleh memilih satu momen untuk dirayakan di atas sana, momen yang mana?",
+   "v": 4,
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-21",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N06_2.jpg"
+  },
+  {
+   "slug": "t-20261221-4-kunci-harga-sudah-ketemu-tanggal",
+   "text": "Sudah ada tanggal incaran tapi gedungnya masih dicari? Lihat langsung TAMO bisa setiap hari, janjian lewat WA di link bio.\n\nKeputusan tempat di keluarga kalian biasanya mandek di bagian mana?\n\nOh ya: DP 40% mengunci tanggal dan harga.",
+   "v": 4,
+   "concept": "kunci_harga",
+   "hook": "pertanyaan",
+   "cta": "soft",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-21",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O28_s01.jpg"
+  },
+  {
+   "slug": "t-20261221-5-pesan-balasan-boleh-bawa-pasangan",
+   "text": "Tamu sering bertanya \"boleh bawa pasangan?\" lewat chat pribadi, dan jawaban tiap orang jadi beda-beda. Sepakati satu jawaban, lalu kirim ini kalau ada yang tanya (simpan):\n\n\"Terima kasih sudah mau datang! Undangan ini untuk [nama] saja / [nama] dan satu pendamping, karena kursi kami terbatas. Mohon konfirmasi ya sebelum [tanggal].\"\n\nSatu kalimat yang sama untuk semua, biar nggak ada yang merasa dibedakan.",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-21",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N01_3.jpg"
   }
  ]
 }
