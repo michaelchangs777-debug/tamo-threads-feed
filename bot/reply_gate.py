@@ -121,8 +121,11 @@ def claim_problems(text, strict=True):
     return bad
 
 
-def check(reply):
+def check(reply, today=None):
+    import datetime
     bad = claim_problems(reply)
+    if (today or datetime.date.today().isoformat()) >= "2027-01-01" and re.search(r"\d+([.,]\d+)?\s*(juta|jt|rb|ribu)|\brp\s*\d", reply, re.I):
+        bad.append("no price numbers from 1 Jan 2027 (owner 16 Dec): say 'pricelist lengkap lewat WA di link bio'")
     if len(reply) > 300: bad.append(f"{len(reply)} chars > 300")
     bad += [f"never-list '{m.group(0)}'" for n in NEVER for m in [re.search(n, reply, re.I)] if m]
     # No links at all (owner 2026-10-25: Threads hides replies that carry a link). The CTA is "WA di link bio".
@@ -158,6 +161,7 @@ def recent_stranger_replies(days=14):
 
 
 def test():
+    assert check("Mulai 12 juta untuk wedding kak", today="2027-01-02") and not check("Mulai 12 juta untuk wedding kak", today="2026-12-20")
     assert too_similar("TAMO di Citraland Surabaya Barat muat 50-300 pax, cek WA", ["Halo, TAMO di Citraland Surabaya Barat muat 200 orang"])
     assert too_similar("Buat lamaran kecil, pilih ruang yang hangat. Mau cek tanggal? WA di link bio",
                        ["Buat wedding outdoor, siapkan rencana hujan dulu. TAMO ada rooftop berkanopi kaca, WA di link bio"]) == []
