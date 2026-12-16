@@ -8758,11 +8758,11 @@
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N16_3.jpg"
   },
   {
-   "slug": "t-20261218-5-kunci-harga-sudah-pilih-tanggal",
-   "text": "Dua keluarga sudah sepakat bulannya, tapi pembayaran pertama ditunda sampai tahun baru?\n\nPerlu tahu: harga TAMO naik 10% mulai 1 Januari 2027. DP 40% mengunci tanggal dan harga, jadi DP sebelum akhir tahun tetap di harga sekarang.\n\nTanggal kalian sudah final, atau baru bulannya?",
+   "slug": "t-20261218-5-seserahan-diantar-atau-dibawa",
+   "text": "Seserahan: dibawa rombongan saat lamaran, atau diantar duluan sehari sebelumnya?\n\nDibawa rombongan: momennya lengkap dan terasa sakral, tapi barang rawan rusak di jalan dan barisan jadi panjang.\nDiantar duluan: tata letaknya rapi sebelum tamu datang, tapi momen serah terimanya berkurang.\n\nKeluarga kalian dulu pakai cara yang mana?",
    "v": 4,
-   "concept": "kunci_harga",
-   "hook": "pertanyaan",
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
    "cta": "none",
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-18",
