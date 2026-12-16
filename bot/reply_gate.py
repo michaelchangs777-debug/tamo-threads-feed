@@ -103,6 +103,7 @@ def claim_problems(text, strict=True):
         if re.search(r"\b(500|1000)\+", sentence) and not re.search(r"acara|event", sentence, re.I): bad.append("1000+ without acara")
     if strict:  # replies: no number at all outside the fact sheet
         for n in re.findall(r"\b\d+\b", text):
+            if n in {"10", "40"} and re.search(rf"\b{n}\s*%", text): continue  # price_lock (owner 16 Dec): naik 10%, DP 40%
             if n not in {"12", "5", "1", "200", "500", "1000", "50", "300", "3", "100", "250"} and not re.search(rf"\b{n}\b\s*(juta|jt)", text):
                 bad.append(f"number {n} is not on the fact sheet")
                 break
