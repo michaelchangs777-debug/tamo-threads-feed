@@ -7,7 +7,17 @@
    "default": "surabaya"
   },
   "evening": 0,
-  "link_every": 0
+  "link_every": 0,
+  "test": {
+   "per_day": 7,
+   "start": "2026-12-16",
+   "end": "2027-01-15",
+   "min_gap_min": 75,
+   "last_post": "21:30",
+   "paused": true,
+   "replies": false,
+   "note": "Bulk test (owner 16 Dec): the GitHub Actions bot posts from this queue at 7 spread times 07:00-21:00 WIB and answers comments. config.per_day 0 = the old Vercel poster is off."
+  }
  },
  "queue": [
   {
