@@ -8657,6 +8657,116 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-16",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N16_1.jpg"
+  },
+  {
+   "slug": "t-20261217-1-angpao-kotak-atau-qr",
+   "text": "Angpao di nikahan: kotak amplop atau QR transfer?\n\nKotak amplop: terasa lebih sopan buat tamu sepuh, tapi perlu orang yang dipercaya untuk menjaga dan menghitung.\nQR transfer: praktis dan tercatat, tapi sebagian tamu merasa kurang pantas.\n\nKalau kalian, pakai yang mana, atau dua-duanya?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-17",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O15_s04.jpg"
+  },
+  {
+   "slug": "t-20261217-2-faq-sound-system",
+   "text": "Pertanyaan yang sering masuk ke chat kami: ada sound system-nya?\n\nAda, dan bisa dipakai tamu, termasuk untuk karaoke. Tips: kumpulkan daftar lagu wajib keluarga dari jauh hari, biar MC tinggal panggil.\n\nDi acara kalian nanti, ada sesi nyanyi bareng keluarga?",
+   "v": 4,
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-17",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/E01_s01.jpg"
+  },
+  {
+   "slug": "t-20261217-3-souvenir-barang-atau-makanan",
+   "text": "Souvenir nikahan: barang yang awet, atau makanan yang langsung habis?\n\nBarang: jadi kenang-kenangan, tapi sering berakhir di laci.\nMakanan: pasti terpakai, tapi harus dipesan sedekat mungkin dengan hari-H.\n\nKalian dulu pilih yang mana?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-17",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N06_1.jpg"
+  },
+  {
+   "slug": "t-20261217-4-kunci-harga-naik-januari",
+   "text": "Harga sewa TAMO naik 10% mulai 1 Januari 2027.\n\nKalau tanggal acara kalian sudah kebayang, DP 40% sebelum akhir tahun mengunci tanggal dan harganya di harga sekarang.\n\nAcaranya rencana bulan apa? Cek tanggalnya lewat WA di link bio.",
+   "v": 4,
+   "concept": "kunci_harga",
+   "hook": "angka",
+   "cta": "soft",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-17",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/A13_2.jpg"
+  },
+  {
+   "slug": "t-20261217-5-faq-bawa-vendor-sendiri",
+   "text": "Pertanyaan yang sering masuk ke chat kami: dekorasinya harus dari venue?\n\nTidak harus. Dekorator langganan keluarga, MUA, fotografer, semuanya boleh ikut. Yang mau serba praktis juga bisa ambil paket all-in (EO, dekor, lighting, katering).\n\nKalau kalian, ada vendor yang sudah pasti dipakai?",
+   "v": 4,
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-17",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O28_s03.jpg"
+  },
+  {
+   "slug": "t-20261218-1-foto-keluarga-sebelum-atau-sesudah-makan",
+   "text": "Sesi foto keluarga besar: sebelum makan, atau sesudah makan?\n\nSebelum: semua masih rapi dan lengkap, tapi tamu menunggu hidangan dibuka.\nSesudah: tamu sudah kenyang dan santai, tapi sebagian keluarga keburu pulang.\n\nKeluarga kalian biasanya pilih yang mana?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-18",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N11_2.jpg"
+  },
+  {
+   "slug": "t-20261218-2-faq-survei",
+   "text": "Pertanyaan yang sering masuk ke chat kami: boleh datang lihat ruangannya dulu?\n\nBoleh, setiap hari, asal bikin janji dulu lewat WA di link bio. Paling enak datang bareng orang tua, biar nggak perlu survei dua kali.\n\nKalian biasanya survei venue bawa siapa?",
+   "v": 4,
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "cta": "soft",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-18",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/G08_2.jpg"
+  },
+  {
+   "slug": "t-20261218-3-dress-code-tamu-ditentukan-atau-bebas",
+   "text": "Dress code untuk tamu: ditentukan warnanya, atau dibebaskan?\n\nDitentukan: foto jadi seragam dan cantik, tapi ada tamu yang repot cari baju.\nDibebaskan: tamu nyaman, tapi foto bisa ramai warna.\n\nKalian dulu pilih yang mana?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-18",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O25_s02.jpg"
+  },
+  {
+   "slug": "t-20261218-4-faq-parkir",
+   "text": "Pertanyaan yang sering masuk ke chat kami: parkirnya cukup?\n\nParkir TAMO muat 100+ mobil, dengan valet gratis. Hall-nya full AC, jadi acara siang tetap adem.\n\nBuat kalian, yang paling menentukan waktu pilih venue apa: parkir, lokasi, atau kapasitas?",
+   "v": 4,
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-18",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N16_3.jpg"
+  },
+  {
+   "slug": "t-20261218-5-kunci-harga-sudah-pilih-tanggal",
+   "text": "Dua keluarga sudah sepakat bulannya, tapi pembayaran pertama ditunda sampai tahun baru?\n\nPerlu tahu: harga TAMO naik 10% mulai 1 Januari 2027. DP 40% mengunci tanggal dan harga, jadi DP sebelum akhir tahun tetap di harga sekarang.\n\nTanggal kalian sudah final, atau baru bulannya?",
+   "v": 4,
+   "concept": "kunci_harga",
+   "hook": "pertanyaan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-18",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/ENG_1.jpg"
   }
  ]
 }
