@@ -1,6 +1,7 @@
 """TAMO Threads bulk test bot, 16 Dec 2026 - 15 Jan 2027 (owner brief 16 Dec). Runs on GitHub Actions only, never on the laptop.
 
     python bot/bot.py tick       post when a slot is due (07:00-21:00 WIB, spread), then flag comments unanswered after 75 min
+    python bot/bot.py auto       what the hourly heartbeat push runs: tick, plus score after 21:00 and the summary on Monday
     python bot/bot.py score      nightly: metrics of every test post; on every 5th test day re-rank concepts/hooks -> test/weights.json
     python bot/bot.py summary    weekly results -> test/summary_latest.md (the private repo turns it into an email)
     python bot/bot.py probe      read-only check of the Threads API, the comment reader and insights
@@ -267,6 +268,15 @@ def main(cmd):
                 st["fails"] += 1; st["last_error"] = f"{now():%Y-%m-%d %H:%M} {x}"[:400]; log(f"post: FAILED: {str(x)[:200]}")
                 if st["fails"] >= 2: alerts.append(f"Posting failed {st['fails']} runs in a row: {st['last_error']}")
             watch_step(feed, st, alerts)
+        elif cmd == "auto":  # push-triggered by the hourly Claude comment pass heartbeat (GitHub's own cron never fired, 16 Dec)
+            try: post_step(feed, st, alerts)
+            except Exception as x:
+                st["fails"] += 1; st["last_error"] = f"{now():%Y-%m-%d %H:%M} {x}"[:400]; log(f"post: FAILED: {str(x)[:200]}")
+                if st["fails"] >= 2: alerts.append(f"Posting failed {st['fails']} runs in a row: {st['last_error']}")
+            watch_step(feed, st, alerts)
+            t = now()
+            if t.hour >= 21 and st.get("scored") != t.date().isoformat(): score_step(feed, st, alerts); st["scored"] = t.date().isoformat()
+            if t.weekday() == 0 and t.hour >= 7 and st.get("summarised") != t.date().isoformat(): summary_step(feed, st, alerts); st["summarised"] = t.date().isoformat()
         elif cmd == "score": score_step(feed, st, alerts)
         elif cmd == "summary": summary_step(feed, st, alerts)
         elif cmd == "probe":  # read-only check of every dependency: Threads API, conversations, insights, the reply model
