@@ -47,13 +47,21 @@
    "concept": "kontrol",
    "hook": "masalah",
    "first": "Opa atau oma yang diantar ke acara sering diturunkan di parkiran, lalu menunggu sendirian."
+  },
+  "v2-20261217-2-lamaran-duduk-berbaur": {
+   "id": "18043958063890659",
+   "at": "2026-12-17 19:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhDI-sEkWB3",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "Lamaran sering diatur dua keluarga duduk berhadapan dari awal sampai pulang. Padahal sesud"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-17 18:06 auto",
+ "last_run": "2026-12-17 19:07 auto",
  "late": {},
  "scored": "2026-12-16",
  "alerts": [
