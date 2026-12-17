@@ -7,13 +7,21 @@
    "concept": null,
    "hook": "insider",
    "first": "Undangan sudah disebar, tapi separuh tamu belum menjawab, dan jumlah porsi dihitung dari t"
+  },
+  "v2-20261216-4-konfirmasi-jumlah-rombongan-lamaran": {
+   "id": "18006943725010207",
+   "at": "2026-12-17 07:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhB2k8SkZ8a",
+   "concept": null,
+   "hook": "insider",
+   "first": "Rombongan lamaran sering lebih banyak dari yang dikabarkan, dan tuan rumah baru tahu saat "
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-17 05:59 tick",
+ "last_run": "2026-12-17 07:07 auto",
  "late": {},
  "scored": "2026-12-16",
  "alerts": [
