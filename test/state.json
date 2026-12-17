@@ -39,13 +39,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Undangan cetak atau cukup digital?"
+  },
+  "v2-20261217-1-pesan-pendamping-opa": {
+   "id": "18167399116495636",
+   "at": "2026-12-17 17:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhC7Ox2FZuE",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "Opa atau oma yang diantar ke acara sering diturunkan di parkiran, lalu menunggu sendirian."
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-17 16:07 auto",
+ "last_run": "2026-12-17 17:06 auto",
  "late": {},
  "scored": "2026-12-16",
  "alerts": [
