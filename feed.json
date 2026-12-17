@@ -8954,6 +8954,83 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-21",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N01_3.jpg"
+  },
+  {
+   "slug": "t-20261222-1-sambutan-wakil-atau-gantian",
+   "text": "Sambutan di acara: satu wakil bicara untuk semua, atau orang tua masing-masing maju?\n\nSatu wakil: ringkas, rundown tetap rapat, tapi ada yang merasa tidak terwakili.\nMasing-masing: semua sempat menyampaikan isi hati, tapi durasinya bertambah.\n\nKalian dulu pilih yang mana, dan kenapa?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-22",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/E01_s02.jpg"
+  },
+  {
+   "slug": "t-20261222-2-prasmanan-atau-diantar-ke-meja",
+   "text": "Hidangan resepsi: prasmanan, atau diantar ke meja?\n\nPrasmanan: porsi bisa disesuaikan selera masing-masing dan boleh nambah, tapi barisan di meja saji sering mengular saat jam makan tiba.\nDiantar ke meja: opa dan oma tinggal duduk menunggu, tapi butuh pelayan cukup banyak serta urutan sajian yang pas.\n\nKalian dulu pilih yang mana, dan kenapa?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-22",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/E01_s03.jpg"
+  },
+  {
+   "slug": "t-20261222-3-faq-paket-all-in",
+   "text": "Pertanyaan yang sering masuk ke chat kami: sewa venue saja, atau ada paketnya?\n\nSemuanya ada. Bisa venue saja, bisa paket venue + katering, atau paket all-in (EO, dekor, lighting, katering) yang tinggal datang. Harga paket ditanyakan lewat WA di link bio.\n\nBuat kalian, lebih tenang urus sendiri vendornya atau satu pintu saja?",
+   "v": 4,
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-22",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W9_5.jpg"
+  },
+  {
+   "slug": "t-20261222-4-faq-valet-mobil-rombongan",
+   "text": "Ada yang tanya di chat: rombongan keluarga datang pakai banyak mobil, bingung parkirnya?\n\nParkir TAMO muat 100+ mobil, dengan valet gratis, jadi opa dan oma bisa turun langsung di depan.\n\nDi keluarga kalian, berapa mobil kira-kira yang berangkat bareng ke acara?",
+   "v": 4,
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-22",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/IVO_4.jpg"
+  },
+  {
+   "slug": "t-20261222-5-kunci-harga-daftar-akhir-tahun",
+   "text": "Tiga hal yang bisa diselesaikan sebelum tahun berganti:\n1. Pilih satu hari yang cocok untuk kedua orang tua\n2. Tulis perkiraan jumlah tamu undangan\n3. Atur jadwal survei ke tempat yang diincar\n\nInfo dari kami: DP 40% mengunci tanggal dan harga. Harga naik 10% mulai 1 Januari 2027.\n\nDari ketiganya, nomor berapa yang paling alot di rombongan keluarga besar?",
+   "v": 4,
+   "concept": "kunci_harga",
+   "hook": "daftar",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-22",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/M14_4.jpg"
+  },
+  {
+   "slug": "t-20261222-6-pesan-alergi-pantangan-makan",
+   "text": "Tamu sepuh sering punya pantangan makan, tapi baru ketahuan setelah hidangan keluar. Kirim pesan ini ke tamu dan keluarga inti seminggu sebelumnya (simpan):\n\n\"Halo [nama], kami ingin memastikan hidangan aman buat [nama/Opa/Oma]. Ada pantangan atau alergi yang perlu kami kabari ke vendor makanan? Balas paling lambat [tanggal] ya.\"\n\nTeruskan jawabannya ke vendor makanan, satu daftar.",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-22",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/E01_s04.jpg"
+  },
+  {
+   "slug": "t-20261222-7-pesan-durasi-lagu-sepupu",
+   "text": "Sepupu atau sahabat yang diminta nyanyi di acara sering tidak tahu berapa lama waktunya, lalu lagunya jadi tiga. Kirim pesan ini ke mereka dua minggu sebelumnya (simpan):\n\n\"Kak [nama], makasih sudah mau tampil! Jatahnya satu lagu, sekitar [__] menit, di jam [__]. Mohon kirim judul lagu dan format musiknya paling lambat [tanggal].\"",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-22",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O05_s01.jpg"
   }
  ]
 }
