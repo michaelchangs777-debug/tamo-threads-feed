@@ -9031,6 +9031,61 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-22",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O05_s01.jpg"
+  },
+  {
+   "slug": "t-20261223-1-lamaran-keluarga-inti-atau-kerabat",
+   "text": "Lamaran: yang diundang keluarga inti saja, atau seluruh kerabat?\n\nKeluarga inti: suasana intim dan obrolannya enak, tapi ada kerabat yang merasa terlewat.\nSeluruh kerabat: semua ikut bahagia, tapi daftar tamu dan hidangan jadi jauh lebih panjang.\n\nWaktu lamaran dulu, kalian pilih yang mana, dan kenapa?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-23",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N11_3.jpg"
+  },
+  {
+   "slug": "t-20261223-2-resepsi-jam-siang-atau-malam",
+   "text": "Resepsi mulai jam berapa? Dua pilihan yang paling sering dibahas keluarga: siang atau malam.\n\nSiang: opa, oma, dan anak kecil masih segar, tapi rekan kerja lebih sulit menyesuaikan jadwal.\nMalam: teman gampang hadir, tapi tamu sepuh gampang lelah.\n\nKeluarga kalian dulu memutuskan yang mana, dan kenapa?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-23",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N13_4.jpg"
+  },
+  {
+   "slug": "t-20261223-3-faq-sewa-mulai-berapa",
+   "text": "Pertanyaan yang sering masuk ke chat kami: \"sewanya mulai berapa?\"\n\nWedding, lamaran, dan ulang tahun mulai 12 juta. Pricelist lengkapnya lewat WA di link bio.\n\nBudget venue di rencana kalian kira-kira sudah dibahas bareng orang tua belum?",
+   "v": 4,
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "cta": "soft",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-23",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O25_s03.jpg"
+  },
+  {
+   "slug": "t-20261223-4-seragam-keluarga-sama-atau-senada",
+   "text": "Seragam keluarga: kain yang sama persis, atau cukup warna senada?\n\nSama persis: foto terlihat kompak, tapi ukuran dan potongan tiap orang harus disesuaikan satu per satu.\nSenada: tiap orang bebas memilih yang nyaman, tapi foto bisa terlihat kurang seragam.\n\nKeluarga kalian dulu pilih yang mana?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-23",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O27_s04.jpg"
+  },
+  {
+   "slug": "t-20261223-5-kunci-harga-tanggal-dua-keluarga",
+   "text": "Urusan tanggal sering lebih rumit daripada urusan gedung: dua keluarga, dua jadwal.\n\nTanya dua pilihan tanggal ke tiap pihak, lalu cari yang cocok untuk keduanya. Satu info dari kami: DP 40% mengunci tanggal dan harga. Cek lewat WA di link bio.\n\nKeluarga kalian lebih susah sepakat soal harinya atau bulannya?",
+   "v": 4,
+   "concept": "kunci_harga",
+   "hook": "masalah",
+   "cta": "soft",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-23",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/PRO_c.jpg"
   }
  ]
 }
