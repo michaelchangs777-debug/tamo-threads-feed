@@ -63,13 +63,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Angpao di nikahan: kotak amplop atau QR transfer?"
+  },
+  "t-20261217-2-faq-sound-system": {
+   "id": "17995527905915691",
+   "at": "2026-12-18 07:07",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhEbaJ1GdSr",
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "first": "Pertanyaan yang sering masuk ke chat kami: ada sound system-nya?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-18 03:28 tick",
+ "last_run": "2026-12-18 07:07 auto",
  "late": {},
  "scored": "2026-12-17",
  "alerts": [
