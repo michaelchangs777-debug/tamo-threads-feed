@@ -71,13 +71,21 @@
    "concept": "faq_wa",
    "hook": "pertanyaan",
    "first": "Pertanyaan yang sering masuk ke chat kami: ada sound system-nya?"
+  },
+  "t-20261217-3-souvenir-barang-atau-makanan": {
+   "id": "18120533435118700",
+   "at": "2026-12-18 09:41",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhEtHCNjddh",
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "first": "Souvenir nikahan: barang yang awet, atau makanan yang langsung habis?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-18 09:06 auto",
+ "last_run": "2026-12-18 09:42 tick",
  "late": {},
  "scored": "2026-12-17",
  "alerts": [
