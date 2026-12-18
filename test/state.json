@@ -79,13 +79,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Souvenir nikahan: barang yang awet, atau makanan yang langsung habis?"
+  },
+  "t-20261217-4-kunci-harga-naik-januari": {
+   "id": "18147388741734129",
+   "at": "2026-12-18 12:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhE9smslpnV",
+   "concept": "kunci_harga",
+   "hook": "angka",
+   "first": "Harga sewa TAMO naik 10% mulai 1 Januari 2027."
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-18 11:06 auto",
+ "last_run": "2026-12-18 12:07 auto",
  "late": {},
  "scored": "2026-12-17",
  "alerts": [
