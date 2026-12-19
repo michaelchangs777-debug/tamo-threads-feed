@@ -30,8 +30,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 62,
-  "measured": "2026-12-19 21:07"
+  "age_h": 67,
+  "measured": "2026-12-20 01:53"
  },
  "v2-20261216-5-penyambut-relasi-orang-tua": {
   "id": "17933475216432352",
@@ -47,8 +47,8 @@
   "quotes": 0,
   "shares": 1,
   "others": 0,
-  "age_h": 59,
-  "measured": "2026-12-19 21:07"
+  "age_h": 64,
+  "measured": "2026-12-20 01:53"
  },
  "v2-20261216-6-jeda-hidangan-ke-mc": {
   "id": "18030741563922360",
@@ -64,8 +64,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 57,
-  "measured": "2026-12-19 21:07"
+  "age_h": 62,
+  "measured": "2026-12-20 01:53"
  },
  "t-20261216-1-undangan-cetak-atau-digital": {
   "id": "18032635766872731",
@@ -81,8 +81,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 55,
-  "measured": "2026-12-19 21:07"
+  "age_h": 60,
+  "measured": "2026-12-20 01:53"
  },
  "v2-20261217-1-pesan-pendamping-opa": {
   "id": "18167399116495636",
@@ -98,8 +98,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 52,
-  "measured": "2026-12-19 21:07"
+  "age_h": 57,
+  "measured": "2026-12-20 01:53"
  },
  "v2-20261217-2-lamaran-duduk-berbaur": {
   "id": "18043958063890659",
@@ -115,8 +115,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 50,
-  "measured": "2026-12-19 21:07"
+  "age_h": 55,
+  "measured": "2026-12-20 01:53"
  },
  "t-20261217-1-angpao-kotak-atau-qr": {
   "id": "18018515483761360",
@@ -132,8 +132,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 48,
-  "measured": "2026-12-19 21:07"
+  "age_h": 53,
+  "measured": "2026-12-20 01:53"
  },
  "t-20261217-2-faq-sound-system": {
   "id": "17995527905915691",
@@ -149,8 +149,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 38,
-  "measured": "2026-12-19 21:07"
+  "age_h": 43,
+  "measured": "2026-12-20 01:53"
  },
  "t-20261217-3-souvenir-barang-atau-makanan": {
   "id": "18120533435118700",
@@ -166,8 +166,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 35,
-  "measured": "2026-12-19 21:07"
+  "age_h": 40,
+  "measured": "2026-12-20 01:53"
  },
  "t-20261217-4-kunci-harga-naik-januari": {
   "id": "18147388741734129",
@@ -183,8 +183,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 33,
-  "measured": "2026-12-19 21:07"
+  "age_h": 38,
+  "measured": "2026-12-20 01:53"
  },
  "t-20261217-5-faq-bawa-vendor-sendiri": {
   "id": "18160282393515223",
@@ -200,8 +200,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 29,
-  "measured": "2026-12-19 21:07"
+  "age_h": 34,
+  "measured": "2026-12-20 01:53"
  },
  "v2-20261217-4-ejaan-nama-gelar-ke-mc": {
   "id": "18064602887581114",
@@ -217,7 +217,41 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
+  "age_h": 19,
+  "measured": "2026-12-20 01:53"
+ },
+ "t-20261218-1-foto-keluarga-sebelum-atau-sesudah-makan": {
+  "id": "17901646740684100",
+  "at": "2026-12-19 10:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhHUv_CDk9L",
+  "concept": "dua_pilihan",
+  "hook": "pilihan",
+  "first": "Sesi foto keluarga besar: sebelum makan, atau sesudah makan?",
+  "views": 21,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 16,
+  "measured": "2026-12-20 01:53"
+ },
+ "t-20261218-2-faq-survei": {
+  "id": "18007004568010317",
+  "at": "2026-12-19 11:58",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhHhkcyjR0O",
+  "concept": "faq_wa",
+  "hook": "pertanyaan",
+  "first": "Pertanyaan yang sering masuk ke chat kami: boleh datang lihat ruangannya dulu?",
+  "views": 25,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
   "age_h": 14,
-  "measured": "2026-12-19 21:07"
+  "measured": "2026-12-20 01:53"
  }
 }
