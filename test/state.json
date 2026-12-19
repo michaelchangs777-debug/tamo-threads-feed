@@ -135,13 +135,21 @@
    "concept": "faq_wa",
    "hook": "pertanyaan",
    "first": "Pertanyaan yang sering masuk ke chat kami: parkirnya cukup?"
+  },
+  "t-20261218-5-seserahan-diantar-atau-dibawa": {
+   "id": "18380884216211245",
+   "at": "2026-12-19 19:07",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhISmkPHBjN",
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "first": "Seserahan: dibawa rombongan saat lamaran, atau diantar duluan sehari sebelumnya?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-19 18:06 auto",
+ "last_run": "2026-12-19 19:07 auto",
  "late": {},
  "scored": "2026-12-18",
  "alerts": [
