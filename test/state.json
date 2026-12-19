@@ -111,13 +111,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Sesi foto keluarga besar: sebelum makan, atau sesudah makan?"
+  },
+  "t-20261218-2-faq-survei": {
+   "id": "18007004568010317",
+   "at": "2026-12-19 11:58",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhHhkcyjR0O",
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "first": "Pertanyaan yang sering masuk ke chat kami: boleh datang lihat ruangannya dulu?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-19 11:06 auto",
+ "last_run": "2026-12-19 11:59 tick",
  "late": {},
  "scored": "2026-12-18",
  "alerts": [
