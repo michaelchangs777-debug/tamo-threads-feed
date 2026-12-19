@@ -143,15 +143,23 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Seserahan: dibawa rombongan saat lamaran, atau diantar duluan sehari sebelumnya?"
+  },
+  "t-20261218-1-faq-weekday": {
+   "id": "18123086431772248",
+   "at": "2026-12-19 21:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhIgTJOFNGx",
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "first": "Acara nggak harus di akhir pekan. Pertanyaan dari chat: hari biasa bisa?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-19 20:07 auto",
+ "last_run": "2026-12-19 21:07 auto",
  "late": {},
- "scored": "2026-12-18",
+ "scored": "2026-12-19",
  "alerts": [
   "2026-12-16 21:07 Queue low: 6/7 posts written for 2026-12-18. The nightly writer may be down."
  ]
