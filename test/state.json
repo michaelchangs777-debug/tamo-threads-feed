@@ -107,9 +107,9 @@
  },
  "replied": {},
  "skipped": {},
- "fails": 0,
- "last_error": "",
- "last_run": "2026-12-19 09:07 auto",
+ "fails": 1,
+ "last_error": "2026-12-19 09:37 t-20261218-1-foto-keluarga-sebelum-atau-sesudah-makan: HTTP 400 on 28727881030168983/threads_publish: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17972923386236119 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"AtPDn2WIRiWxhjgod7v",
+ "last_run": "2026-12-19 09:37 tick",
  "late": {},
  "scored": "2026-12-18",
  "alerts": [
