@@ -95,13 +95,21 @@
    "concept": "faq_wa",
    "hook": "pertanyaan",
    "first": "Pertanyaan yang sering masuk ke chat kami: dekorasinya harus dari venue?"
+  },
+  "v2-20261217-4-ejaan-nama-gelar-ke-mc": {
+   "id": "18064602887581114",
+   "at": "2026-12-19 07:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhHAJo3EXyM",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "MC bisa fasih sekali, tapi salah satu huruf di nama Opa atau gelar sarjana Om, dan satu ru"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-19 03:27 tick",
+ "last_run": "2026-12-19 07:06 auto",
  "late": {},
  "scored": "2026-12-18",
  "alerts": [
