@@ -127,13 +127,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Dress code untuk tamu: ditentukan warnanya, atau dibebaskan?"
+  },
+  "t-20261218-4-faq-parkir": {
+   "id": "17868521958692493",
+   "at": "2026-12-19 17:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhIE0JcoCy1",
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "first": "Pertanyaan yang sering masuk ke chat kami: parkirnya cukup?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-19 16:06 auto",
+ "last_run": "2026-12-19 17:06 auto",
  "late": {},
  "scored": "2026-12-18",
  "alerts": [
