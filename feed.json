@@ -9075,6 +9075,72 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-23",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O27_s04.jpg"
+  },
+  {
+   "slug": "t-20261223-5-kunci-harga-siapa-pegang-tanggal",
+   "text": "Persiapan hampir beres, tinggal satu hal: hari pastinya. Kedua keluarga sering saling menunggu dan akhirnya tidak ada yang mengetok palu, padahal kalender sepupu, tante, dan opa harus dicocokkan, belum lagi cuti kantor masing-masing.\n\nBuat yang sudah sepakat: DP 40% mengunci tanggal dan harga. Harga naik 10% mulai 1 Januari 2027.\n\nSiapa di keluargamu yang paling sering mengetok palu duluan, atau malah paling lama menjawab?",
+   "v": 4,
+   "concept": "kunci_harga",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-23",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N16_4.jpg"
+  },
+  {
+   "slug": "t-20261224-1-hiburan-band-atau-playlist",
+   "text": "Hiburan resepsi: band live, atau playlist yang disiapkan?\n\nBand live: suasana lebih hidup, tapi butuh soundcheck dan jeda istirahat pemain.\nPlaylist: lebih fleksibel dan gampang diatur, tapi perlu satu orang yang pegang kontrolnya.\n\nKeluarga kalian pilih yang mana, dan kenapa?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-24",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O25_s05.jpg"
+  },
+  {
+   "slug": "t-20261224-2-pelaminan-duduk-atau-keliling",
+   "text": "Pengantin selama resepsi: duduk di pelaminan menunggu salaman, atau turun menyapa tamu per meja?\n\nPelaminan: hemat tenaga dan antrean jelas, tapi ngobrolnya singkat.\nKeliling: lebih akrab, tapi kaki pegal dan acara bisa molor.\n\nKalian pilih yang mana?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-24",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N13_3x.jpg"
+  },
+  {
+   "slug": "t-20261224-3-faq-ac-acara-siang",
+   "text": "Chat masuk: \"resepsinya jam 12 siang, tamu nggak kegerahan?\"\n\nJawabannya: hall TAMO full AC. Di hall besar lantai 1-2, acara siang pun tetap adem, termasuk untuk tamu yang berkebaya atau berjas lengkap.\n\nCocoknya resepsi keluargamu mulai jam berapa, dan kenapa?",
+   "v": 4,
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-24",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/PRO_Q.jpg"
+  },
+  {
+   "slug": "t-20261224-4-faq-lokasi-luar-kota",
+   "text": "Chat masuk: \"alamat TAMO persisnya di mana?\"\n\nKami di Citraland, Surabaya Barat, kawasan Lidah. Penasaran dengan ruangannya? Survei bisa setiap hari, janjian lewat WA di link bio.\n\nTips umum: kirim pin lokasi ke grup keluarga seminggu sebelumnya, supaya sopir dan rombongan tidak tersesat.\n\nKeluarga besar kalian kebanyakan tinggal di Surabaya, atau harus naik pesawat dan kereta?",
+   "v": 4,
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "cta": "soft",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-24",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O28_s02.jpg"
+  },
+  {
+   "slug": "t-20261224-5-kunci-harga-pesan-grup-keluarga",
+   "text": "Salin pesan ini ke grup keluarga sebelum tahun berganti:\n\n\"Bu, Pak, kita kunci tanggalnya dulu ya. Setelah itu baru bagi tugas.\"\n\nDari kami: DP 40% mengunci tanggal dan harga. Tanya lewat WA di link bio.\n\nGrup keluarga kalian biasanya paling ramai bahas apa?",
+   "v": 4,
+   "concept": "kunci_harga",
+   "hook": "pesan",
+   "cta": "soft",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-24",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/VAL02B.jpg"
   }
  ]
 }
