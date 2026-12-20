@@ -167,13 +167,21 @@
    "concept": "kontrol",
    "hook": "masalah",
    "first": "Seragam keluarga sering sama di grup chat, tapi beda warna di hari-H. Foto layar tiap pons"
+  },
+  "t-20261219-1-lamaran-di-rumah-atau-venue": {
+   "id": "18142373548731238",
+   "at": "2026-12-20 11:49",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhKFTUtFf-H",
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "first": "Lamaran: di rumah keluarga, atau di ruang sewaan?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-20 11:07 auto",
+ "last_run": "2026-12-20 11:49 tick",
  "late": {},
  "scored": "2026-12-19",
  "alerts": [
