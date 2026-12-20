@@ -9141,6 +9141,72 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-24",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/VAL02B.jpg"
+  },
+  {
+   "slug": "t-20261225-1-anak-kecil-ikut-resepsi",
+   "text": "Anak kecil di resepsi: ikut semua keluarga, atau acara khusus dewasa?\n\nIkut semua: keluarga besar lengkap dan orang tua tidak perlu mencari pengasuh, tapi suasana lebih ramai dan ada yang rewel.\nKhusus dewasa: tamu lebih tenang menikmati acara, tapi sebagian keluarga jadi tidak bisa datang.\n\nKeluarga kalian condong ke mana, dan kenapa?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-25",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N07_3.jpg"
+  },
+  {
+   "slug": "t-20261225-2-buku-tamu-tulis-atau-qr",
+   "text": "Buku tamu: ditulis tangan di meja, atau isi lewat QR di ponsel?\n\nTulis tangan: tamu sepuh tidak bingung dan bukunya jadi kenang-kenangan, tapi antrean lambat saat tamu datang berbarengan.\nQR: cepat dan datanya rapi, tapi opa dan oma sering perlu dibantu.\n\nKalian dulu pilih yang mana?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-25",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N07_1.jpg"
+  },
+  {
+   "slug": "t-20261225-3-dekor-pelaminan-adat-atau-modern",
+   "text": "Dekor pelaminan: adat lengkap, atau modern minimalis?\n\nAdat lengkap: kaya makna dan orang tua senang, tapi elemennya banyak dan pasangnya butuh waktu lebih lama.\nModern minimalis: rapi dan foto terlihat bersih, tapi sebagian sesepuh merasa kurang lengkap.\n\nKeluarga kalian pilih yang mana, dan kenapa?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-25",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/E01_s06.jpg"
+  },
+  {
+   "slug": "t-20261225-4-daftar-tamu-dekat-atau-relasi",
+   "text": "Daftar tamu: undang yang dekat saja, atau semua relasi orang tua juga?\n\nYang dekat saja: suasana hangat dan biaya terkendali, tapi orang tua bisa merasa ada relasi yang terlewat.\nSemua relasi: orang tua tenang karena nggak ada yang tersinggung, tapi daftar bisa melebar jauh dari rencana awal.\n\nDaftar akhir keluarga kalian condong ke yang mana, dan siapa yang paling menentukan?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-25",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N18_1.jpg"
+  },
+  {
+   "slug": "t-20261225-5-susunan-duduk-keluarga-inti",
+   "text": "Meja keluarga inti saat resepsi: dikumpulkan satu meja panjang, atau dipisah per pihak keluarga?\n\nSatu meja: foto dan obrolan kompak, tapi duduknya padat dan tamu sepuh sulit bergerak.\nPer pihak: tiap keluarga nyaman dengan kerabatnya sendiri, tapi pengantin harus bolak-balik menyapa.\n\nKeluarga kalian condong ke yang mana?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-25",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/G08_1.jpg"
+  },
+  {
+   "slug": "t-20261225-6-kunci-harga-libur-keluarga-lengkap",
+   "text": "Opa dan oma biasanya yang paling sulit diajak memilih hari, karena ada kontrol rutin, arisan, atau jemputan yang harus diatur anak-anaknya. Tanyakan sekarang, saat semua kumpul di rumah, dan catat jawabannya di grup.\n\nDP 40% di TAMO mengunci tanggal dan harga. WA di link bio ya.\n\nHari apa dalam seminggu yang paling aman untuk opa dan oma di keluarga kalian?",
+   "v": 4,
+   "concept": "kunci_harga",
+   "hook": "masalah",
+   "cta": "soft",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-25",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/E01_s05.jpg"
   }
  ]
 }
