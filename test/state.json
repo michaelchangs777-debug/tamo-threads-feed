@@ -159,13 +159,21 @@
    "concept": "kontrol",
    "hook": "masalah",
    "first": "Sopir mobil pengantin sering cuma dikirimi alamat, sisanya menebak. Kirim pesan ini ke sop"
+  },
+  "v2-20261217-5-swatch-seragam-keluarga": {
+   "id": "18026082644729083",
+   "at": "2026-12-20 09:20",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhJ0Qr2EWKe",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "Seragam keluarga sering sama di grup chat, tapi beda warna di hari-H. Foto layar tiap pons"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-20 09:07 auto",
+ "last_run": "2026-12-20 09:20 tick",
  "late": {},
  "scored": "2026-12-19",
  "alerts": [
