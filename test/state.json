@@ -191,13 +191,21 @@
    "concept": "faq_wa",
    "hook": "pertanyaan",
    "first": "Pertanyaan yang sering masuk ke chat kami: \"muat berapa tamu?\""
+  },
+  "t-20261219-4-kunci-harga-tanggal-dan-keuangan": {
+   "id": "17958924804305384",
+   "at": "2026-12-20 19:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhK3UzYlsfx",
+   "concept": "kunci_harga",
+   "hook": "pertanyaan",
+   "first": "Resepsi mau Maret, Mei, atau akhir tahun depan? Tentukan dulu bulannya bareng orang tua."
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-20 18:07 auto",
+ "last_run": "2026-12-20 19:06 auto",
  "late": {},
  "scored": "2026-12-19",
  "alerts": [
