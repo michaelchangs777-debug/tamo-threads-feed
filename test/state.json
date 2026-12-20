@@ -151,13 +151,21 @@
    "concept": "faq_wa",
    "hook": "pertanyaan",
    "first": "Acara nggak harus di akhir pekan. Pertanyaan dari chat: hari biasa bisa?"
+  },
+  "v2-20261218-1-pesan-sopir-mobil-pengantin": {
+   "id": "18659828938041677",
+   "at": "2026-12-20 07:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhJk8ZDpA3z",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "Sopir mobil pengantin sering cuma dikirimi alamat, sisanya menebak. Kirim pesan ini ke sop"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-20 05:55 tick",
+ "last_run": "2026-12-20 07:06 auto",
  "late": {},
  "scored": "2026-12-19",
  "alerts": [
