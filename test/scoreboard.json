@@ -30,8 +30,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 67,
-  "measured": "2026-12-20 01:53"
+  "age_h": 86,
+  "measured": "2026-12-20 21:06"
  },
  "v2-20261216-5-penyambut-relasi-orang-tua": {
   "id": "17933475216432352",
@@ -47,8 +47,8 @@
   "quotes": 0,
   "shares": 1,
   "others": 0,
-  "age_h": 64,
-  "measured": "2026-12-20 01:53"
+  "age_h": 83,
+  "measured": "2026-12-20 21:06"
  },
  "v2-20261216-6-jeda-hidangan-ke-mc": {
   "id": "18030741563922360",
@@ -64,8 +64,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 62,
-  "measured": "2026-12-20 01:53"
+  "age_h": 81,
+  "measured": "2026-12-20 21:06"
  },
  "t-20261216-1-undangan-cetak-atau-digital": {
   "id": "18032635766872731",
@@ -81,8 +81,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 60,
-  "measured": "2026-12-20 01:53"
+  "age_h": 79,
+  "measured": "2026-12-20 21:06"
  },
  "v2-20261217-1-pesan-pendamping-opa": {
   "id": "18167399116495636",
@@ -98,8 +98,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 57,
-  "measured": "2026-12-20 01:53"
+  "age_h": 76,
+  "measured": "2026-12-20 21:06"
  },
  "v2-20261217-2-lamaran-duduk-berbaur": {
   "id": "18043958063890659",
@@ -115,8 +115,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 55,
-  "measured": "2026-12-20 01:53"
+  "age_h": 74,
+  "measured": "2026-12-20 21:06"
  },
  "t-20261217-1-angpao-kotak-atau-qr": {
   "id": "18018515483761360",
@@ -132,8 +132,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 53,
-  "measured": "2026-12-20 01:53"
+  "age_h": 72,
+  "measured": "2026-12-20 21:06"
  },
  "t-20261217-2-faq-sound-system": {
   "id": "17995527905915691",
@@ -149,8 +149,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 43,
-  "measured": "2026-12-20 01:53"
+  "age_h": 62,
+  "measured": "2026-12-20 21:06"
  },
  "t-20261217-3-souvenir-barang-atau-makanan": {
   "id": "18120533435118700",
@@ -166,8 +166,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 40,
-  "measured": "2026-12-20 01:53"
+  "age_h": 59,
+  "measured": "2026-12-20 21:06"
  },
  "t-20261217-4-kunci-harga-naik-januari": {
   "id": "18147388741734129",
@@ -183,8 +183,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 38,
-  "measured": "2026-12-20 01:53"
+  "age_h": 57,
+  "measured": "2026-12-20 21:06"
  },
  "t-20261217-5-faq-bawa-vendor-sendiri": {
   "id": "18160282393515223",
@@ -200,8 +200,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 34,
-  "measured": "2026-12-20 01:53"
+  "age_h": 53,
+  "measured": "2026-12-20 21:06"
  },
  "v2-20261217-4-ejaan-nama-gelar-ke-mc": {
   "id": "18064602887581114",
@@ -210,15 +210,15 @@
   "concept": "kontrol",
   "hook": "masalah",
   "first": "MC bisa fasih sekali, tapi salah satu huruf di nama Opa atau gelar sarjana Om, dan satu ru",
-  "views": 22,
+  "views": 24,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 19,
-  "measured": "2026-12-20 01:53"
+  "age_h": 38,
+  "measured": "2026-12-20 21:06"
  },
  "t-20261218-1-foto-keluarga-sebelum-atau-sesudah-makan": {
   "id": "17901646740684100",
@@ -227,15 +227,15 @@
   "concept": "dua_pilihan",
   "hook": "pilihan",
   "first": "Sesi foto keluarga besar: sebelum makan, atau sesudah makan?",
-  "views": 21,
+  "views": 22,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 16,
-  "measured": "2026-12-20 01:53"
+  "age_h": 35,
+  "measured": "2026-12-20 21:06"
  },
  "t-20261218-2-faq-survei": {
   "id": "18007004568010317",
@@ -244,7 +244,92 @@
   "concept": "faq_wa",
   "hook": "pertanyaan",
   "first": "Pertanyaan yang sering masuk ke chat kami: boleh datang lihat ruangannya dulu?",
-  "views": 25,
+  "views": 29,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 33,
+  "measured": "2026-12-20 21:06"
+ },
+ "t-20261218-3-dress-code-tamu-ditentukan-atau-bebas": {
+  "id": "18436096537156659",
+  "at": "2026-12-19 14:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhHwNYbG9q1",
+  "concept": "dua_pilihan",
+  "hook": "pilihan",
+  "first": "Dress code untuk tamu: ditentukan warnanya, atau dibebaskan?",
+  "views": 28,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 31,
+  "measured": "2026-12-20 21:06"
+ },
+ "t-20261218-4-faq-parkir": {
+  "id": "17868521958692493",
+  "at": "2026-12-19 17:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhIE0JcoCy1",
+  "concept": "faq_wa",
+  "hook": "pertanyaan",
+  "first": "Pertanyaan yang sering masuk ke chat kami: parkirnya cukup?",
+  "views": 23,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 28,
+  "measured": "2026-12-20 21:06"
+ },
+ "t-20261218-5-seserahan-diantar-atau-dibawa": {
+  "id": "18380884216211245",
+  "at": "2026-12-19 19:07",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhISmkPHBjN",
+  "concept": "dua_pilihan",
+  "hook": "pilihan",
+  "first": "Seserahan: dibawa rombongan saat lamaran, atau diantar duluan sehari sebelumnya?",
+  "views": 22,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 26,
+  "measured": "2026-12-20 21:06"
+ },
+ "t-20261218-1-faq-weekday": {
+  "id": "18123086431772248",
+  "at": "2026-12-19 21:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhIgTJOFNGx",
+  "concept": "faq_wa",
+  "hook": "pertanyaan",
+  "first": "Acara nggak harus di akhir pekan. Pertanyaan dari chat: hari biasa bisa?",
+  "views": 6,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 24,
+  "measured": "2026-12-20 21:06"
+ },
+ "v2-20261218-1-pesan-sopir-mobil-pengantin": {
+  "id": "18659828938041677",
+  "at": "2026-12-20 07:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhJk8ZDpA3z",
+  "concept": "kontrol",
+  "hook": "masalah",
+  "first": "Sopir mobil pengantin sering cuma dikirimi alamat, sisanya menebak. Kirim pesan ini ke sop",
+  "views": 292,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
@@ -252,6 +337,6 @@
   "shares": 0,
   "others": 0,
   "age_h": 14,
-  "measured": "2026-12-20 01:53"
+  "measured": "2026-12-20 21:06"
  }
 }
