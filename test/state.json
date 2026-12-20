@@ -183,13 +183,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "MC acara: kerabat dekat, atau MC profesional?"
+  },
+  "t-20261219-3-faq-kapasitas": {
+   "id": "18097042565210406",
+   "at": "2026-12-20 17:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhKpnccFZs6",
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "first": "Pertanyaan yang sering masuk ke chat kami: \"muat berapa tamu?\""
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-20 16:06 auto",
+ "last_run": "2026-12-20 17:07 auto",
  "late": {},
  "scored": "2026-12-19",
  "alerts": [
