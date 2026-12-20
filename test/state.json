@@ -175,13 +175,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Lamaran: di rumah keluarga, atau di ruang sewaan?"
+  },
+  "t-20261219-2-mc-keluarga-atau-profesional": {
+   "id": "18125146781064716",
+   "at": "2026-12-20 14:07",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhKVDfJm67s",
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "first": "MC acara: kerabat dekat, atau MC profesional?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-20 13:07 auto",
+ "last_run": "2026-12-20 14:07 auto",
  "late": {},
  "scored": "2026-12-19",
  "alerts": [
