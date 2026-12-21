@@ -200,8 +200,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 69,
-  "measured": "2026-12-21 12:42"
+  "age_h": 77,
+  "measured": "2026-12-21 21:06"
  },
  "v2-20261217-4-ejaan-nama-gelar-ke-mc": {
   "id": "18064602887581114",
@@ -217,8 +217,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 54,
-  "measured": "2026-12-21 12:42"
+  "age_h": 62,
+  "measured": "2026-12-21 21:06"
  },
  "t-20261218-1-foto-keluarga-sebelum-atau-sesudah-makan": {
   "id": "17901646740684100",
@@ -234,8 +234,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 51,
-  "measured": "2026-12-21 12:42"
+  "age_h": 59,
+  "measured": "2026-12-21 21:06"
  },
  "t-20261218-2-faq-survei": {
   "id": "18007004568010317",
@@ -251,8 +251,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 49,
-  "measured": "2026-12-21 12:42"
+  "age_h": 57,
+  "measured": "2026-12-21 21:06"
  },
  "t-20261218-3-dress-code-tamu-ditentukan-atau-bebas": {
   "id": "18436096537156659",
@@ -268,8 +268,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 47,
-  "measured": "2026-12-21 12:42"
+  "age_h": 55,
+  "measured": "2026-12-21 21:06"
  },
  "t-20261218-4-faq-parkir": {
   "id": "17868521958692493",
@@ -278,15 +278,15 @@
   "concept": "faq_wa",
   "hook": "pertanyaan",
   "first": "Pertanyaan yang sering masuk ke chat kami: parkirnya cukup?",
-  "views": 23,
+  "views": 24,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 44,
-  "measured": "2026-12-21 12:42"
+  "age_h": 52,
+  "measured": "2026-12-21 21:06"
  },
  "t-20261218-5-seserahan-diantar-atau-dibawa": {
   "id": "18380884216211245",
@@ -302,8 +302,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 42,
-  "measured": "2026-12-21 12:42"
+  "age_h": 50,
+  "measured": "2026-12-21 21:06"
  },
  "t-20261218-1-faq-weekday": {
   "id": "18123086431772248",
@@ -319,8 +319,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 40,
-  "measured": "2026-12-21 12:42"
+  "age_h": 48,
+  "measured": "2026-12-21 21:06"
  },
  "v2-20261218-1-pesan-sopir-mobil-pengantin": {
   "id": "18659828938041677",
@@ -329,15 +329,15 @@
   "concept": "kontrol",
   "hook": "masalah",
   "first": "Sopir mobil pengantin sering cuma dikirimi alamat, sisanya menebak. Kirim pesan ini ke sop",
-  "views": 313,
+  "views": 314,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 30,
-  "measured": "2026-12-21 12:42"
+  "age_h": 38,
+  "measured": "2026-12-21 21:06"
  },
  "v2-20261217-5-swatch-seragam-keluarga": {
   "id": "18026082644729083",
@@ -353,8 +353,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 27,
-  "measured": "2026-12-21 12:42"
+  "age_h": 36,
+  "measured": "2026-12-21 21:06"
  },
  "t-20261219-1-lamaran-di-rumah-atau-venue": {
   "id": "18142373548731238",
@@ -363,15 +363,15 @@
   "concept": "dua_pilihan",
   "hook": "pilihan",
   "first": "Lamaran: di rumah keluarga, atau di ruang sewaan?",
-  "views": 14,
+  "views": 15,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 25,
-  "measured": "2026-12-21 12:42"
+  "age_h": 33,
+  "measured": "2026-12-21 21:06"
  },
  "t-20261219-2-mc-keluarga-atau-profesional": {
   "id": "18125146781064716",
@@ -380,15 +380,15 @@
   "concept": "dua_pilihan",
   "hook": "pilihan",
   "first": "MC acara: kerabat dekat, atau MC profesional?",
-  "views": 26,
+  "views": 27,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 23,
-  "measured": "2026-12-21 12:42"
+  "age_h": 31,
+  "measured": "2026-12-21 21:06"
  },
  "t-20261219-3-faq-kapasitas": {
   "id": "18097042565210406",
@@ -397,15 +397,15 @@
   "concept": "faq_wa",
   "hook": "pertanyaan",
   "first": "Pertanyaan yang sering masuk ke chat kami: \"muat berapa tamu?\"",
-  "views": 147,
+  "views": 153,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 20,
-  "measured": "2026-12-21 12:42"
+  "age_h": 28,
+  "measured": "2026-12-21 21:06"
  },
  "t-20261219-4-kunci-harga-tanggal-dan-keuangan": {
   "id": "17958924804305384",
@@ -421,7 +421,24 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 18,
-  "measured": "2026-12-21 12:42"
+  "age_h": 26,
+  "measured": "2026-12-21 21:06"
+ },
+ "v2-20261218-2-ngunduh-mantu": {
+  "id": "17885425668543586",
+  "at": "2026-12-21 07:07",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhMJzxxkanB",
+  "concept": "kontrol",
+  "hook": "masalah",
+  "first": "Ngunduh mantu sering dianggap resepsi kedua yang tinggal mengulang. Padahal tuan rumahnya ",
+  "views": 101,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 14,
+  "measured": "2026-12-21 21:06"
  }
 }

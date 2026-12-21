@@ -253,9 +253,9 @@
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-21 20:29 tick",
+ "last_run": "2026-12-21 21:06 auto",
  "late": {},
- "scored": "2026-12-20",
+ "scored": "2026-12-21",
  "alerts": [
   "2026-12-16 21:07 Queue low: 6/7 posts written for 2026-12-18. The nightly writer may be down."
  ],
