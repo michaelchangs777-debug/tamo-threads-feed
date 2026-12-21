@@ -231,13 +231,21 @@
    "concept": "faq_wa",
    "hook": "pertanyaan",
    "first": "Pertanyaan yang sering masuk ke chat kami: bisa foto prewed atau foto keluarga di TAMO tan"
+  },
+  "t-20261220-4-kunci-harga-dua-angka": {
+   "id": "18356061262286083",
+   "at": "2026-12-21 17:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhNOboVG4cE",
+   "concept": "kunci_harga",
+   "hook": "angka",
+   "first": "Angka 40 dan angka 10, dua-duanya soal sewa TAMO."
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-21 16:07 auto",
+ "last_run": "2026-12-21 17:07 auto",
  "late": {},
  "scored": "2026-12-20",
  "alerts": [
