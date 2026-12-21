@@ -9207,6 +9207,72 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-25",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/E01_s05.jpg"
+  },
+  {
+   "slug": "t-20261226-1-tukar-cincin-terbuka-atau-privat",
+   "text": "Tukar cincin: di depan semua tamu, atau privat bersama keluarga inti saja?\n\nDi depan tamu: momen jadi kenangan bersama, tapi gugup dan banyak mata yang menonton.\nPrivat: tenang dan lebih khidmat, tapi tamu lain hanya mendengar ceritanya.\n\nKalian pilih yang mana, dan kenapa?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-26",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N18_2.jpg"
+  },
+  {
+   "slug": "t-20261226-2-undangan-sesepuh-datang-atau-telepon",
+   "text": "Mengundang Opa dan Oma: datang langsung membawa undangan, atau cukup lewat telepon dan pesan?\n\nDatang langsung: terasa hormat dan hangat, tapi butuh waktu dan perjalanan, apalagi kalau rumahnya jauh.\nTelepon dan pesan: praktis dan cepat, tapi sebagian sesepuh lebih senang dikunjungi.\n\nDi keluarga kalian, kebiasaannya yang mana?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-26",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W16P1.jpg"
+  },
+  {
+   "slug": "t-20261226-3-dokumentasi-foto-saja-atau-video",
+   "text": "Dokumentasi: foto saja, atau ditambah video?\n\nFoto saja: hemat, dan album gampang dibuka kapan saja.\nDitambah video: gerak, suara, dan wejangan orang tua ikut tersimpan, tapi anggarannya naik.\n\nKalau harus pilih satu, kalian ambil yang mana?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-26",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O15_s05.jpg"
+  },
+  {
+   "slug": "t-20261226-4-ganti-busana-dua-kali-atau-satu",
+   "text": "Busana pengantin: ganti dua kali di tengah acara, atau cukup satu setelan sampai selesai?\n\nGanti dua kali: foto lebih beragam, tapi ada jeda 20-30 menit saat tamu menunggu.\nSatu setelan: alur mulus dan pengantin lebih santai, tapi variasi foto berkurang.\n\nKalian condong ke mana, dan kenapa?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-26",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N06_4.jpg"
+  },
+  {
+   "slug": "t-20261226-5-pesan-perkenalan-dua-keluarga",
+   "text": "Dua keluarga yang belum pernah bertemu sering canggung di lamaran, dan pembicaraan baru mengalir setelah setengah acara. Kirim pesan ini ke orang tua kedua pihak seminggu sebelumnya (simpan):\n\n\"Pak/Bu [nama], ini nomor [nama pihak lain]. Boleh saling menyapa dulu? Biar waktu bertemu nanti sudah terasa akrab.\"",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-26",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W10_4.jpg"
+  },
+  {
+   "slug": "t-20261226-6-kunci-harga-bendahara-acara",
+   "text": "Budget resepsi sering berantakan karena angka tersebar di chat tiga orang. Satu lembar cukup: semua pos biaya, siapa membayar apa, serta batas waktunya. Kirim ke Papa dan Mama sebelum Desember habis.\n\nDP 40% di TAMO mengunci tanggal dan harga. WA di link bio ya.\n\nPos biaya apa yang paling sering terlewat di daftar kalian?",
+   "v": 4,
+   "concept": "kunci_harga",
+   "hook": "masalah",
+   "cta": "soft",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-26",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/PRO_c.jpg"
   }
  ]
 }
