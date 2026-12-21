@@ -223,13 +223,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Latihan jalan masuk rombongan keluarga sebelum hari-H, atau langsung di hari-H saja?"
+  },
+  "t-20261220-3-faq-photoshoot-per-jam": {
+   "id": "18394835377230416",
+   "at": "2026-12-21 14:07",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhM52ayHIcd",
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "first": "Pertanyaan yang sering masuk ke chat kami: bisa foto prewed atau foto keluarga di TAMO tan"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-21 13:06 auto",
+ "last_run": "2026-12-21 14:07 auto",
  "late": {},
  "scored": "2026-12-20",
  "alerts": [
