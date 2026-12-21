@@ -207,13 +207,21 @@
    "concept": "kontrol",
    "hook": "masalah",
    "first": "Ngunduh mantu sering dianggap resepsi kedua yang tinggal mengulang. Padahal tuan rumahnya "
+  },
+  "t-20261220-1-sangjit-lamaran-digabung-atau-dipisah": {
+   "id": "18123810044469518",
+   "at": "2026-12-21 09:38",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhMbD1FEeCE",
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "first": "Dua rangkaian adat, satu hari penuh atau dua akhir pekan?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-21 09:07 auto",
+ "last_run": "2026-12-21 09:38 tick",
  "late": {},
  "scored": "2026-12-20",
  "alerts": [
