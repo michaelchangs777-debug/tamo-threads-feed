@@ -239,13 +239,21 @@
    "concept": "kunci_harga",
    "hook": "angka",
    "first": "Angka 40 dan angka 10, dua-duanya soal sewa TAMO."
+  },
+  "t-20261220-5-pesan-tutup-daftar-tamu-tambahan": {
+   "id": "18152519638573468",
+   "at": "2026-12-21 19:07",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhNcPHckan9",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "Om dan tante sering menambah tamu di menit terakhir: \"boleh ya bawa teman?\" Padahal kursi "
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-21 18:06 auto",
+ "last_run": "2026-12-21 19:07 auto",
  "late": {},
  "scored": "2026-12-20",
  "alerts": [
