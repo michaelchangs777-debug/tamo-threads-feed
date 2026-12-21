@@ -1,12 +1,12 @@
 # TAMO Threads test, week to 21 Dec 2026
 
-Posts: 26 (target 49). Views on measured posts: 3983. Replies from people: 0 (0.0 per 1,000 views).
+Posts: 28 (target 49). Views on measured posts: 3998. Replies from people: 0 (0.0 per 1,000 views).
 Comments that waited over 75 min for a reply: 0
 
 Top 3 (replies per view):
 - 0 replies / 2553 views (None, other): Relasi Papa dan Mama sering datang tanpa kenal siapa pun, lalu berdiri https://www.threads.com/@tamo.venue/post/DhCLL09jukm
 - 0 replies / 323 views (None, insider): Hidangan dibuka saat tamu masih berdiri antre foto, dan pengantin tida https://www.threads.com/@tamo.venue/post/DhCY7arjkGN
-- 0 replies / 310 views (kontrol, masalah): Sopir mobil pengantin sering cuma dikirimi alamat, sisanya menebak. Ki https://www.threads.com/@tamo.venue/post/DhJk8ZDpA3z
+- 0 replies / 313 views (kontrol, masalah): Sopir mobil pengantin sering cuma dikirimi alamat, sisanya menebak. Ki https://www.threads.com/@tamo.venue/post/DhJk8ZDpA3z
 
 Worst 3:
 - 0 replies / 39 views (kontrol, masalah): Seragam keluarga sering sama di grup chat, tapi beda warna di hari-H.  https://www.threads.com/@tamo.venue/post/DhJ0Qr2EWKe
