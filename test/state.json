@@ -215,13 +215,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Dua rangkaian adat, satu hari penuh atau dua akhir pekan?"
+  },
+  "t-20261220-2-gladi-resik-atau-briefing": {
+   "id": "18124284313972768",
+   "at": "2026-12-21 12:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhMsE2fDfel",
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "first": "Latihan jalan masuk rombongan keluarga sebelum hari-H, atau langsung di hari-H saja?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-21 11:06 auto",
+ "last_run": "2026-12-21 12:06 auto",
  "late": {},
  "scored": "2026-12-20",
  "alerts": [
