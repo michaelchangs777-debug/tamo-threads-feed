@@ -9273,6 +9273,72 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-26",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/PRO_c.jpg"
+  },
+  {
+   "slug": "t-20261227-1-bunga-meja-segar-atau-buatan",
+   "text": "Bunga meja: bunga segar, atau bunga buatan yang awet?\n\nSegar: wangi dan terlihat hidup di foto, tapi harus dipesan mendekati hari-H dan layu kalau acaranya panjang.\nBuatan: aman dari jauh hari dan tahan seharian, tapi sebagian orang tua merasa kurang hidup.\n\nKalian dulu pilih yang mana, dan kenapa?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-27",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O05_s02.jpg"
+  },
+  {
+   "slug": "t-20261227-2-pesan-bus-rombongan-luar-kota",
+   "text": "Rombongan keluarga dari luar kota sering sampai lebih awal atau nyasar, lalu panitia sibuk menelepon satu per satu. Kirim pesan ini ke koordinator rombongan H-3 (simpan):\n\n\"Om/Tante [nama], titik jemput [lokasi] jam [__]. Tiba di lokasi acara kira-kira jam [__]. Satu nomor panitia untuk dihubungi: [nama, nomor]. Mohon kabari jumlah orang paling lambat [tanggal].\"\n\nSatu nomor saja, biar tidak ada tiga jawaban berbeda.",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-27",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N04_4.jpg"
+  },
+  {
+   "slug": "t-20261227-3-foto-pengantin-sebelum-atau-sesudah-resepsi",
+   "text": "Sesi foto pengantin berdua: sebelum resepsi dimulai, atau sesudahnya?\n\nSebelum: riasan masih segar dan belum ada tamu yang menunggu, tapi harus bangun dan siap lebih pagi.\nSesudah: tamu sudah selesai disapa dan suasana lebih santai, tapi riasan dan tenaga sudah terpakai seharian.\n\nWaktu itu kalian ambil foto kapan?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-27",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W17_2.jpg"
+  },
+  {
+   "slug": "t-20261227-4-berangkat-rombongan-atau-sendiri",
+   "text": "Menuju lokasi acara: berangkat bareng satu rombongan, atau datang sendiri-sendiri?\n\nSatu rombongan: tiba serempak dan tidak ada yang nyasar, tapi harus menunggu yang paling lama bersiap.\nSendiri-sendiri: jam berangkat fleksibel, tapi ada yang telat dan baris keluarga tidak lengkap saat foto.\n\nDi keluargamu biasanya yang mana?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-27",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O05_s04.jpg"
+  },
+  {
+   "slug": "t-20261227-5-pengiring-teman-dekat-atau-saudara",
+   "text": "Pengiring pengantin: dipilih dari teman dekat, atau dari saudara sendiri?\n\nTeman dekat: akrab, kompak saat gladi, dan seru difoto, tapi sebagian keluarga bisa merasa terlewat.\nSaudara: keluarga merasa dilibatkan, tapi tidak semua nyaman tampil di depan banyak tamu.\n\nWaktu itu kalian pilih yang mana?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-27",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W16s6.jpg"
+  },
+  {
+   "slug": "t-20261227-6-pesan-tim-dekor-bongkar",
+   "text": "Dekor selesai dipuji tamu, tapi soal bongkar sering baru dibahas setelah acara bubar, lalu keluarga bingung siapa yang menunggu. Kirim pesan ini ke tim dekor H-5 (simpan):\n\n\"Halo kak [nama], untuk hari [tanggal]: tim kami masuk jam [__]. Bongkar mulai setelah [acara selesai/jam __]. Barang keluarga yang dibawa pulang: [daftar]. Penanggung jawab di lokasi: [nama, nomor].\"\n\nTulis barang yang harus ikut pulang, biar tidak ada yang tertinggal.",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-27",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N13_2.jpg"
   }
  ]
 }
