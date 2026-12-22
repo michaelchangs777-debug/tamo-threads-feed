@@ -271,13 +271,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Foto prewed: satu lokasi saja, atau pindah ke beberapa lokasi dalam sehari?"
+  },
+  "t-20261221-2-tamu-duduk-atau-berkeliling": {
+   "id": "17882378280650982",
+   "at": "2026-12-22 16:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhPsVE9EdgP",
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "first": "Tamu resepsi: dapat kursi sendiri di meja, atau bebas berdiri dan berkeliling?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-22 15:07 auto",
+ "last_run": "2026-12-22 16:06 auto",
  "late": {},
  "scored": "2026-12-21",
  "alerts": [
