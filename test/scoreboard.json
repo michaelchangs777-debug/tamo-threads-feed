@@ -438,8 +438,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 62,
-  "measured": "2026-12-23 21:07"
+  "age_h": 68,
+  "measured": "2026-12-24 03:14"
  },
  "t-20261220-1-sangjit-lamaran-digabung-atau-dipisah": {
   "id": "18123810044469518",
@@ -455,8 +455,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 59,
-  "measured": "2026-12-23 21:07"
+  "age_h": 66,
+  "measured": "2026-12-24 03:14"
  },
  "t-20261220-2-gladi-resik-atau-briefing": {
   "id": "18124284313972768",
@@ -472,8 +472,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 57,
-  "measured": "2026-12-23 21:07"
+  "age_h": 63,
+  "measured": "2026-12-24 03:14"
  },
  "t-20261220-3-faq-photoshoot-per-jam": {
   "id": "18394835377230416",
@@ -489,8 +489,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 55,
-  "measured": "2026-12-23 21:07"
+  "age_h": 61,
+  "measured": "2026-12-24 03:14"
  },
  "t-20261220-4-kunci-harga-dua-angka": {
   "id": "18356061262286083",
@@ -506,8 +506,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 52,
-  "measured": "2026-12-23 21:07"
+  "age_h": 58,
+  "measured": "2026-12-24 03:14"
  },
  "t-20261220-5-pesan-tutup-daftar-tamu-tambahan": {
   "id": "18152519638573468",
@@ -523,8 +523,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 50,
-  "measured": "2026-12-23 21:07"
+  "age_h": 56,
+  "measured": "2026-12-24 03:14"
  },
  "v2-20261219-1-undangan-resepsi-saja": {
   "id": "17971837905249352",
@@ -540,8 +540,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 38,
-  "measured": "2026-12-23 21:07"
+  "age_h": 44,
+  "measured": "2026-12-24 03:14"
  },
  "v2-20261219-2-ayah-mengantar-pengantin": {
   "id": "18025975448951364",
@@ -550,15 +550,15 @@
   "concept": "kontrol",
   "hook": "masalah",
   "first": "Ayah yang mengantar pengantin sering melangkah terlalu cepat karena gugup. Padahal jalan m",
-  "views": 94,
+  "views": 95,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 34,
-  "measured": "2026-12-23 21:07"
+  "age_h": 40,
+  "measured": "2026-12-24 03:14"
  },
  "t-20261221-1-prewed-satu-lokasi-atau-banyak": {
   "id": "17983947218918563",
@@ -574,8 +574,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 31,
-  "measured": "2026-12-23 21:07"
+  "age_h": 37,
+  "measured": "2026-12-24 03:14"
  },
  "t-20261221-2-tamu-duduk-atau-berkeliling": {
   "id": "17882378280650982",
@@ -591,8 +591,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 29,
-  "measured": "2026-12-23 21:07"
+  "age_h": 35,
+  "measured": "2026-12-24 03:14"
  },
  "t-20261221-3-faq-rooftop": {
   "id": "18007640489800768",
@@ -608,8 +608,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 26,
-  "measured": "2026-12-23 21:07"
+  "age_h": 32,
+  "measured": "2026-12-24 03:14"
  },
  "t-20261222-1-sambutan-wakil-atau-gantian": {
   "id": "18239917147320063",
@@ -625,7 +625,24 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 14,
-  "measured": "2026-12-23 21:07"
+  "age_h": 20,
+  "measured": "2026-12-24 03:14"
+ },
+ "t-20261222-2-prasmanan-atau-diantar-ke-meja": {
+  "id": "17966844032998873",
+  "at": "2026-12-23 10:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhRn8VxGx3T",
+  "concept": "dua_pilihan",
+  "hook": "pilihan",
+  "first": "Hidangan resepsi: prasmanan, atau diantar ke meja?",
+  "views": 24,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 17,
+  "measured": "2026-12-24 03:14"
  }
 }
