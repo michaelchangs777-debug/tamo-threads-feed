@@ -287,13 +287,21 @@
    "concept": "faq_wa",
    "hook": "pertanyaan",
    "first": "Ada yang tanya lewat chat: atap gedung TAMO bisa dipakai apa?"
+  },
+  "t-20261222-1-sambutan-wakil-atau-gantian": {
+   "id": "18239917147320063",
+   "at": "2026-12-23 07:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhRTWxRoxSK",
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "first": "Sambutan di acara: satu wakil bicara untuk semua, atau orang tua masing-masing maju?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-23 04:22 tick",
+ "last_run": "2026-12-23 07:07 auto",
  "late": {},
  "scored": "2026-12-22",
  "alerts": [
