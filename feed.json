@@ -9339,6 +9339,72 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-27",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N13_2.jpg"
+  },
+  {
+   "slug": "t-20261228-1-mua-ke-rumah-atau-datang-ke-salon",
+   "text": "Rias pengantin di hari-H: MUA datang ke rumah, atau pengantin berangkat ke tempat rias?\n\nMUA ke rumah: bangun dan siap-siap di kamar sendiri, tapi rumah ramai keluarga dan jadwal sering terganggu.\nKe tempat rias: fokus dan tenang, tapi harus berangkat pagi sekali dan membawa semua perlengkapan.\n\nWaktu itu kalian pilih yang mana?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-28",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N07_2.jpg"
+  },
+  {
+   "slug": "t-20261228-2-kunci-harga-siapa-menghubungi-gedung",
+   "text": "Dua keluarga sudah cocok soal konsep, tapi tidak ada yang mau menghubungi gedung duluan karena sungkan. Tunjuk satu orang saja yang bertanya, dan siapkan tiga hal: perkiraan tamu, bulan acara, dan jam survei.\n\nBegitu tanggalnya ada, DP 40% mengunci tanggal dan harga. Kabari kami lewat WA di link bio.\n\nDi keluargamu, siapa yang paling pas ditunjuk?",
+   "v": 4,
+   "concept": "kunci_harga",
+   "hook": "masalah",
+   "cta": "soft",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-28",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TCF_1.jpg"
+  },
+  {
+   "slug": "t-20261228-3-penerima-tamu-keluarga-atau-petugas",
+   "text": "Penerima tamu di pintu masuk: keluarga sendiri, atau petugas khusus?\n\nKeluarga sendiri: kenal wajah tamu dan bisa menyapa hangat, tapi mereka jadi tidak sempat duduk dan menikmati acara.\nPetugas khusus: alurnya rapi dan keluarga bebas bergerak, tapi mereka belum tentu mengenali tamu sepuh.\n\nWaktu itu kalian pilih yang mana?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-28",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W20_1.jpg"
+  },
+  {
+   "slug": "t-20261228-4-pesan-pemegang-tas-pengantin",
+   "text": "Ponsel pengantin berdering terus sepanjang resepsi, dan tidak ada yang tahu telepon mana yang penting. Kirim pesan ini ke sepupu yang dipercaya (simpan):\n\n\"Halo [nama], tolong pegang tas kecil [nama pengantin] dari jam [__]. Isinya ponsel, tisu, dan [__]. Telepon penting dicatat, lalu kabari saat jeda foto.\"\n\nTulis dua nama orang yang boleh langsung diteruskan teleponnya.",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-28",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TCA_2.jpg"
+  },
+  {
+   "slug": "t-20261228-5-rundown-cetak-atau-file-grup",
+   "text": "Rundown acara dibagikan ke keluarga inti: dicetak satu lembar, atau cukup file di grup chat?\n\nDicetak: dibawa dan dilihat sekilas tanpa buka ponsel, tapi kalau jam berubah harus cetak ulang.\nFile di grup: gampang diperbarui, tapi sering tenggelam di antara ratusan chat lain.\n\nDi keluargamu dibagikan lewat yang mana?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-28",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O15_s04.jpg"
+  },
+  {
+   "slug": "t-20261228-6-pesan-terima-kasih-sesudah-acara",
+   "text": "Ucapan terima kasih setelah acara sering terkirim terlambat, atau berupa pesan salinan yang sama untuk semua orang. Kirim pesan ini maksimal H+2 (simpan):\n\n\"Terima kasih, [Om/Tante/nama], sudah datang dan menemani hari kami. Kami senang sekali [satu hal spesifik, misalnya: Om sempat berfoto dengan Opa]. Sampai bertemu lagi di acara keluarga berikutnya.\"\n\nGanti satu kalimat spesifik untuk tiap kelompok tamu.",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-28",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TEA_3.jpg"
   }
  ]
 }
