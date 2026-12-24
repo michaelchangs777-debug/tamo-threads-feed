@@ -327,13 +327,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Lamaran: yang diundang keluarga inti saja, atau seluruh kerabat?"
+  },
+  "t-20261223-2-resepsi-jam-siang-atau-malam": {
+   "id": "18005850912011950",
+   "at": "2026-12-24 16:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhU14loFmRu",
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "first": "Resepsi mulai jam berapa? Dua pilihan yang paling sering dibahas keluarga: siang atau mala"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-24 15:06 auto",
+ "last_run": "2026-12-24 16:06 auto",
  "late": {},
  "scored": "2026-12-23",
  "alerts": [
