@@ -303,13 +303,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Hidangan resepsi: prasmanan, atau diantar ke meja?"
+  },
+  "v2-20261220-1-pesan-wejangan-pakde": {
+   "id": "18656437987065056",
+   "at": "2026-12-24 07:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhT4I_wmamk",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "Meminta Pakde atau Opa memberi wejangan itu bentuk hormat, tapi tanpa batas waktu bisa jad"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-24 04:13 tick",
+ "last_run": "2026-12-24 07:07 auto",
  "late": {},
  "scored": "2026-12-23",
  "alerts": [
