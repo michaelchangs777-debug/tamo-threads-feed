@@ -311,13 +311,21 @@
    "concept": "kontrol",
    "hook": "masalah",
    "first": "Meminta Pakde atau Opa memberi wejangan itu bentuk hormat, tapi tanpa batas waktu bisa jad"
+  },
+  "v2-20261220-2-first-dance-latihan": {
+   "id": "18120071276126087",
+   "at": "2026-12-24 09:22",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhUHr59las7",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "First dance sering dilatih di ruang tamu pakai sandal. Padahal hari-H nanti: gaun panjang,"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-24 09:06 auto",
+ "last_run": "2026-12-24 09:22 tick",
  "late": {},
  "scored": "2026-12-23",
  "alerts": [
