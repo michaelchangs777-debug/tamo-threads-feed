@@ -335,13 +335,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Resepsi mulai jam berapa? Dua pilihan yang paling sering dibahas keluarga: siang atau mala"
+  },
+  "t-20261223-3-faq-sewa-mulai-berapa": {
+   "id": "18063429170810931",
+   "at": "2026-12-24 18:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhVDsDAG28S",
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "first": "Pertanyaan yang sering masuk ke chat kami: \"sewanya mulai berapa?\""
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-24 17:06 auto",
+ "last_run": "2026-12-24 18:07 auto",
  "late": {},
  "scored": "2026-12-23",
  "alerts": [
