@@ -540,8 +540,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 62,
-  "measured": "2026-12-24 21:06"
+  "age_h": 68,
+  "measured": "2026-12-25 03:18"
  },
  "v2-20261219-2-ayah-mengantar-pengantin": {
   "id": "18025975448951364",
@@ -557,8 +557,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 58,
-  "measured": "2026-12-24 21:06"
+  "age_h": 64,
+  "measured": "2026-12-25 03:18"
  },
  "t-20261221-1-prewed-satu-lokasi-atau-banyak": {
   "id": "17983947218918563",
@@ -574,8 +574,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 55,
-  "measured": "2026-12-24 21:06"
+  "age_h": 61,
+  "measured": "2026-12-25 03:18"
  },
  "t-20261221-2-tamu-duduk-atau-berkeliling": {
   "id": "17882378280650982",
@@ -591,8 +591,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 53,
-  "measured": "2026-12-24 21:06"
+  "age_h": 59,
+  "measured": "2026-12-25 03:18"
  },
  "t-20261221-3-faq-rooftop": {
   "id": "18007640489800768",
@@ -608,8 +608,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 50,
-  "measured": "2026-12-24 21:06"
+  "age_h": 56,
+  "measured": "2026-12-25 03:18"
  },
  "t-20261222-1-sambutan-wakil-atau-gantian": {
   "id": "18239917147320063",
@@ -625,8 +625,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 38,
-  "measured": "2026-12-24 21:06"
+  "age_h": 44,
+  "measured": "2026-12-25 03:18"
  },
  "t-20261222-2-prasmanan-atau-diantar-ke-meja": {
   "id": "17966844032998873",
@@ -642,8 +642,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 35,
-  "measured": "2026-12-24 21:06"
+  "age_h": 41,
+  "measured": "2026-12-25 03:18"
  },
  "v2-20261220-1-pesan-wejangan-pakde": {
   "id": "18656437987065056",
@@ -652,14 +652,48 @@
   "concept": "kontrol",
   "hook": "masalah",
   "first": "Meminta Pakde atau Opa memberi wejangan itu bentuk hormat, tapi tanpa batas waktu bisa jad",
-  "views": 289,
+  "views": 291,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 14,
-  "measured": "2026-12-24 21:06"
+  "age_h": 20,
+  "measured": "2026-12-25 03:18"
+ },
+ "v2-20261220-2-first-dance-latihan": {
+  "id": "18120071276126087",
+  "at": "2026-12-24 09:22",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhUHr59las7",
+  "concept": "kontrol",
+  "hook": "masalah",
+  "first": "First dance sering dilatih di ruang tamu pakai sandal. Padahal hari-H nanti: gaun panjang,",
+  "views": 152,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 18,
+  "measured": "2026-12-25 03:18"
+ },
+ "t-20261223-1-lamaran-keluarga-inti-atau-kerabat": {
+  "id": "17922594996265101",
+  "at": "2026-12-24 14:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhUoJZBFjTl",
+  "concept": "dua_pilihan",
+  "hook": "pilihan",
+  "first": "Lamaran: yang diundang keluarga inti saja, atau seluruh kerabat?",
+  "views": 74,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 13,
+  "measured": "2026-12-25 03:18"
  }
 }
