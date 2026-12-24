@@ -9405,6 +9405,94 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-28",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TEA_3.jpg"
+  },
+  {
+   "slug": "t-20261228-7-kue-satu-besar-atau-beberapa-kecil",
+   "text": "Kue pengantin: satu kue tingkat besar untuk dipotong bersama, atau beberapa kue kecil yang bisa diambil tamu sendiri?\n\nSatu kue besar: fotonya megah, tapi tamu harus menunggu giliran dipotong.\nBeberapa kue kecil: tamu langsung kebagian, tapi momen potong kuenya lebih sederhana.\n\nKalian pilih yang mana, dan kenapa?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-28",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O28_s03.jpg"
+  },
+  {
+   "slug": "t-20261229-1-warna-satu-dominan-atau-dua",
+   "text": "Warna acara: satu warna dominan, atau dua warna yang dipadukan?\n\nSatu warna: foto terlihat rapi dan seragam, tapi gampang terasa monoton.\nDua warna: lebih hidup dan ada ruang buat selera dua keluarga, tapi perlu dijaga supaya tidak ramai.\n\nKalian condong ke mana, dan kenapa?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-29",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/E01_s01.jpg"
+  },
+  {
+   "slug": "t-20261229-2-penutup-foto-bersama-atau-bubar",
+   "text": "Penutup acara: tamu pulang sendiri-sendiri, atau ditutup foto bersama?\n\nPulang sendiri: tamu bebas pamit kapan saja, tapi pengantin sering tidak sempat berfoto dengan semuanya.\nFoto bersama: semua kebagian momen penutup, tapi tamu harus menunggu beberapa menit lagi.\n\nDi acara yang pernah kalian datangi, mana yang paling berkesan?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-29",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W19_6.jpg"
+  },
+  {
+   "slug": "t-20261229-3-keluarga-inti-datang-awal-atau-bareng",
+   "text": "Keluarga inti di hari acara: datang satu jam lebih awal, atau tiba bersamaan dengan tamu?\n\nLebih awal: sempat foto keluarga dengan tenang dan cek persiapan, tapi harus bangun dan berangkat lebih pagi.\nBersamaan dengan tamu: lebih santai di rumah, tapi foto dan persiapan jadi terburu-buru.\n\nKeluarga kalian pilih yang mana?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-29",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/LM3.jpg"
+  },
+  {
+   "slug": "t-20261229-4-bahasa-undangan-formal-atau-santai",
+   "text": "Kalimat di undangan: formal baku, atau santai seperti ngobrol?\n\nFormal: terasa hormat untuk keluarga besar dan relasi orang tua, tapi kadang terasa kaku untuk teman sebaya.\nSantai: hangat dan terasa pribadi, tapi sebagian sesepuh mungkin menganggapnya kurang sopan.\n\nKalian pilih yang mana, dan kenapa?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-29",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/IVO_1.jpg"
+  },
+  {
+   "slug": "t-20261229-5-pesan-jam-mulai-sebenarnya",
+   "text": "Tamu sering datang mepet karena jam di undangan dianggap jam karet, lalu kursi depan masih kosong dan keluarga cemas. Kirim pesan ini ke grup keluarga dua hari sebelumnya (simpan):\n\n\"Acara inti mulai pukul [jam] tepat. Mohon sudah duduk 15 menit sebelumnya ya. Terima kasih sudah membantu mengabari tamu masing-masing.\"",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-29",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N16_1.jpg"
+  },
+  {
+   "slug": "t-20261229-6-pesan-pembawa-baki-seserahan",
+   "text": "Saudara yang membawa baki seserahan sering baru tahu urutan jalannya di lokasi, lalu bingung harus berdiri di mana. Kirim pesan ini sehari sebelumnya (simpan):\n\n\"[Nama], kamu bawa baki nomor [angka], jalan setelah [nama]. Kita latihan 5 menit pukul [jam] sebelum acara mulai ya.\"",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-29",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TCC_1.jpg"
+  },
+  {
+   "slug": "t-20261229-7-kunci-harga-rapat-keluarga-tanggal",
+   "text": "Panitia keluarga biasanya kewalahan di minggu-minggu terakhir, karena semua keputusan menumpuk pada seorang kakak atau sepupu: ruangan, jumlah undangan, sampai urusan kursi untuk Opa dan Oma.\n\nSatu keputusan bisa dicoret lebih awal: DP 40% mengunci tanggal dan harga. Detail lewat WA di link bio.\n\nKeputusan apa yang sering menumpuk di keluarga kalian?",
+   "v": 4,
+   "concept": "kunci_harga",
+   "hook": "masalah",
+   "cta": "soft",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-29",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/LM1.jpg"
   }
  ]
 }
