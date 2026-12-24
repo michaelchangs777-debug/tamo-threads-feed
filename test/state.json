@@ -319,13 +319,21 @@
    "concept": "kontrol",
    "hook": "masalah",
    "first": "First dance sering dilatih di ruang tamu pakai sandal. Padahal hari-H nanti: gaun panjang,"
+  },
+  "t-20261223-1-lamaran-keluarga-inti-atau-kerabat": {
+   "id": "17922594996265101",
+   "at": "2026-12-24 14:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhUoJZBFjTl",
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "first": "Lamaran: yang diundang keluarga inti saja, atau seluruh kerabat?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-24 13:07 auto",
+ "last_run": "2026-12-24 14:06 auto",
  "late": {},
  "scored": "2026-12-23",
  "alerts": [
