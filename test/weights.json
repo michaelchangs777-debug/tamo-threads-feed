@@ -1,18 +1,18 @@
 {
  "concepts": {
   "budget": 1,
-  "dua_pilihan": 2,
+  "dua_pilihan": 4,
   "hari_h": 1,
   "vendor": 1,
   "faq_wa": 0,
   "kunci_harga": 1,
   "pesan_salin": 1,
-  "kontrol": 2
+  "kontrol": 4
  },
  "hooks": {
   "insider": 2,
-  "masalah": 2,
-  "pilihan": 0,
+  "masalah": 4,
+  "pilihan": 2,
   "pertanyaan": 0
  },
  "history": [
@@ -79,7 +79,63 @@
      "weight": 0
     }
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "posts": 19,
+   "concept": [
+    {
+     "name": "kontrol",
+     "replies_per_1k": 0.0,
+     "shares_per_1k": 0.0,
+     "views": 1025,
+     "posts": 7,
+     "weight": 4
+    },
+    {
+     "name": "dua_pilihan",
+     "replies_per_1k": 0.0,
+     "shares_per_1k": 0.0,
+     "views": 293,
+     "posts": 8,
+     "weight": 4
+    },
+    {
+     "name": "faq_wa",
+     "replies_per_1k": 0.0,
+     "shares_per_1k": 0.0,
+     "views": 64,
+     "posts": 3,
+     "weight": 0
+    }
+   ],
+   "hook": [
+    {
+     "name": "masalah",
+     "replies_per_1k": 0.0,
+     "shares_per_1k": 0.0,
+     "views": 1025,
+     "posts": 7,
+     "weight": 4
+    },
+    {
+     "name": "pilihan",
+     "replies_per_1k": 0.0,
+     "shares_per_1k": 0.0,
+     "views": 293,
+     "posts": 8,
+     "weight": 2
+    },
+    {
+     "name": "pertanyaan",
+     "replies_per_1k": 0.0,
+     "shares_per_1k": 0.0,
+     "views": 64,
+     "posts": 3,
+     "weight": 0
+    }
+   ]
   }
  ],
- "updated": "2026-12-21"
+ "updated": "2026-12-26"
 }

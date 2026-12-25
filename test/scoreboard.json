@@ -625,8 +625,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 62,
-  "measured": "2026-12-25 21:06"
+  "age_h": 68,
+  "measured": "2026-12-26 03:13"
  },
  "t-20261222-2-prasmanan-atau-diantar-ke-meja": {
   "id": "17966844032998873",
@@ -642,8 +642,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 59,
-  "measured": "2026-12-25 21:06"
+  "age_h": 65,
+  "measured": "2026-12-26 03:13"
  },
  "v2-20261220-1-pesan-wejangan-pakde": {
   "id": "18656437987065056",
@@ -659,8 +659,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 38,
-  "measured": "2026-12-25 21:06"
+  "age_h": 44,
+  "measured": "2026-12-26 03:13"
  },
  "v2-20261220-2-first-dance-latihan": {
   "id": "18120071276126087",
@@ -676,8 +676,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 36,
-  "measured": "2026-12-25 21:06"
+  "age_h": 42,
+  "measured": "2026-12-26 03:13"
  },
  "t-20261223-1-lamaran-keluarga-inti-atau-kerabat": {
   "id": "17922594996265101",
@@ -693,8 +693,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 31,
-  "measured": "2026-12-25 21:06"
+  "age_h": 37,
+  "measured": "2026-12-26 03:13"
  },
  "t-20261223-2-resepsi-jam-siang-atau-malam": {
   "id": "18005850912011950",
@@ -710,8 +710,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 29,
-  "measured": "2026-12-25 21:06"
+  "age_h": 35,
+  "measured": "2026-12-26 03:13"
  },
  "t-20261223-3-faq-sewa-mulai-berapa": {
   "id": "18063429170810931",
@@ -720,15 +720,15 @@
   "concept": "faq_wa",
   "hook": "pertanyaan",
   "first": "Pertanyaan yang sering masuk ke chat kami: \"sewanya mulai berapa?\"",
-  "views": 9,
+  "views": 10,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 27,
-  "measured": "2026-12-25 21:06"
+  "age_h": 33,
+  "measured": "2026-12-26 03:13"
  },
  "v2-20261221-1-pesan-perias-adat": {
   "id": "18031816385876012",
@@ -737,7 +737,41 @@
   "concept": "kontrol",
   "hook": "masalah",
   "first": "Prosesi adat Jawa butuh barang dari perias dan dari keluarga. Yang lupa ditanya, baru keta",
-  "views": 237,
+  "views": 243,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 20,
+  "measured": "2026-12-26 03:13"
+ },
+ "v2-20261221-2-bunga-dada-keluarga-inti": {
+  "id": "18137515345750767",
+  "at": "2026-12-25 09:22",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhWsaUZgFpm",
+  "concept": "kontrol",
+  "hook": "masalah",
+  "first": "Bunga dada keluarga inti sering dipesan jumlahnya saja, tanpa nama. Padahal pagi itu semua",
+  "views": 60,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 18,
+  "measured": "2026-12-26 03:13"
+ },
+ "t-20261224-1-hiburan-band-atau-playlist": {
+  "id": "18161585896530760",
+  "at": "2026-12-25 12:49",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhXEGNyjhjL",
+  "concept": "dua_pilihan",
+  "hook": "pilihan",
+  "first": "Hiburan resepsi: band live, atau playlist yang disiapkan?",
+  "views": 18,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
@@ -745,6 +779,23 @@
   "shares": 0,
   "others": 0,
   "age_h": 14,
-  "measured": "2026-12-25 21:06"
+  "measured": "2026-12-26 03:13"
+ },
+ "t-20261224-2-pelaminan-duduk-atau-keliling": {
+  "id": "18089160929358301",
+  "at": "2026-12-25 14:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhXM8PSkTf6",
+  "concept": "dua_pilihan",
+  "hook": "pilihan",
+  "first": "Pengantin selama resepsi: duduk di pelaminan menunggu salaman, atau turun menyapa tamu per",
+  "views": 16,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 13,
+  "measured": "2026-12-26 03:13"
  }
 }
