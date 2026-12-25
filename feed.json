@@ -9493,6 +9493,83 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-29",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/LM1.jpg"
+  },
+  {
+   "slug": "t-20261230-1-tanggal-cantik-atau-biasa",
+   "text": "Tanggal acara: pilih tanggal favorit yang diincar banyak orang, atau tanggal biasa yang lebih longgar?\n\nTanggal favorit: mudah diingat tamu dan enak buat cerita, tapi biasanya lebih cepat diincar gedung dan vendor lain.\nTanggal biasa: pilihan jam dan vendor cenderung lebih leluasa, tapi tamu perlu diingatkan lebih awal.\n\nKeluarga kalian condong ke mana, dan kenapa?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-30",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/G08_2.jpg"
+  },
+  {
+   "slug": "t-20261230-2-hidangan-lamaran-tuan-rumah-atau-bawa",
+   "text": "Hidangan lamaran di rumah: tuan rumah menyiapkan semuanya, atau tiap keluarga membawa satu hidangan?\n\nTuan rumah menyiapkan: rasa dan penyajian seragam, tapi kerja dan biayanya menumpuk di satu keluarga.\nTiap keluarga membawa: beban terbagi dan meja jadi beragam, tapi perlu daftar supaya tidak ada yang kembar.\n\nKeluarga kalian pilih yang mana?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-30",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/ENG_F.jpg"
+  },
+  {
+   "slug": "t-20261230-3-kado-dibuka-langsung-atau-di-rumah",
+   "text": "Kado dari tamu: dibuka langsung di acara, atau dibawa pulang dan dibuka di rumah?\n\nDibuka di acara: tamu melihat kadonya dihargai, tapi waktu pengantin tersita dan acara bisa molor.\nDibuka di rumah: acara tetap sesuai jadwal dan kado terdata rapi, tapi tamu tidak melihat reaksinya.\n\nKalian pilih yang mana?",
+   "v": 4,
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-30",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N11_2.jpg"
+  },
+  {
+   "slug": "t-20261230-4-pesan-daftar-barang-pengantin-h1",
+   "text": "Tas rias, sepatu cadangan, dan charger pengantin sering terpisah di beberapa mobil, lalu dicari-cari menjelang acara. Kirim pesan ini ke satu saudara H-1 (simpan):\n\n\"[Nama], kamu pegang tas pengantin ya. Isinya: [sepatu cadangan, charger, tisu, peniti, obat pribadi]. Letakkan di mobil [nomor] dan bawa ke ruang rias pukul [jam].\"\n\nSatu tas, satu penanggung jawab: lebih mudah daripada menelepon tiga orang.",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-30",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/PRO_a.jpg"
+  },
+  {
+   "slug": "t-20261230-5-pesan-pelunasan-vendor-h3",
+   "text": "Pelunasan vendor sering menumpuk di hari-H, dan keluarga sibuk mencari siapa yang bawa amplop atau transfer. Kirim pesan ini ke tiap vendor H-3 (simpan):\n\n\"Halo kak [nama], untuk hari [tanggal]: sisa pembayaran [jumlah] kami [transfer tanggal __ / serahkan di lokasi kepada [nama]]. Mohon kirim bukti terima ke [nama, nomor].\"\n\nTunjuk satu orang saja yang memegang urusan bayar, biar pengantin dan orang tua tidak ikut sibuk.",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-30",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N06_1.jpg"
+  },
+  {
+   "slug": "t-20261230-6-kunci-harga-bandingkan-penawaran",
+   "text": "Dua penawaran gedung bisa tampak sama murahnya, padahal rincian di dalamnya berbeda. Tulis di satu lembar sebelum memutuskan: yang sudah termasuk, lama pemakaian ruangan, dan syarat membawa vendor.\n\nDi TAMO bebas bawa dekor dan vendor sendiri. Pricelist lengkap lewat WA di link bio, dan DP 40% mengunci tanggal dan harga.\n\nHal pertama apa yang kamu cek saat membandingkan penawaran?",
+   "v": 4,
+   "concept": "kunci_harga",
+   "hook": "masalah",
+   "cta": "soft",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-30",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N18_3.jpg"
+  },
+  {
+   "slug": "t-20261230-7-kunci-harga-siapa-transfer-dp",
+   "text": "Dua pihak keluarga sepakat berbagi biaya sewa gedung, tapi tidak ada yang tahu siapa yang transfer DP dan siapa yang menyimpan bukti. Sepakati dulu satu orang yang memegang pembayaran, lalu catat porsi tiap pihak di satu lembar.\n\nDP 40% mengunci tanggal dan harga. Info lengkap lewat WA di link bio.\n\nDi keluargamu, biaya gedung biasanya dibagi berdua atau ditanggung satu pihak?",
+   "v": 4,
+   "concept": "kunci_harga",
+   "hook": "masalah",
+   "cta": "soft",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-30",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W19_5.jpg"
   }
  ]
 }
