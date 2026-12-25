@@ -351,13 +351,21 @@
    "concept": "kontrol",
    "hook": "masalah",
    "first": "Prosesi adat Jawa butuh barang dari perias dan dari keluarga. Yang lupa ditanya, baru keta"
+  },
+  "v2-20261221-2-bunga-dada-keluarga-inti": {
+   "id": "18137515345750767",
+   "at": "2026-12-25 09:22",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhWsaUZgFpm",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "Bunga dada keluarga inti sering dipesan jumlahnya saja, tanpa nama. Padahal pagi itu semua"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-25 09:06 auto",
+ "last_run": "2026-12-25 09:22 tick",
  "late": {},
  "scored": "2026-12-24",
  "alerts": [
