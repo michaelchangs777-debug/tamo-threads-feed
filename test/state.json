@@ -359,13 +359,21 @@
    "concept": "kontrol",
    "hook": "masalah",
    "first": "Bunga dada keluarga inti sering dipesan jumlahnya saja, tanpa nama. Padahal pagi itu semua"
+  },
+  "t-20261224-1-hiburan-band-atau-playlist": {
+   "id": "18161585896530760",
+   "at": "2026-12-25 12:49",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhXEGNyjhjL",
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "first": "Hiburan resepsi: band live, atau playlist yang disiapkan?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-25 12:06 auto",
+ "last_run": "2026-12-25 12:49 tick",
  "late": {},
  "scored": "2026-12-24",
  "alerts": [
