@@ -343,13 +343,21 @@
    "concept": "faq_wa",
    "hook": "pertanyaan",
    "first": "Pertanyaan yang sering masuk ke chat kami: \"sewanya mulai berapa?\""
+  },
+  "v2-20261221-1-pesan-perias-adat": {
+   "id": "18031816385876012",
+   "at": "2026-12-25 07:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhWc609oHP1",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "Prosesi adat Jawa butuh barang dari perias dan dari keluarga. Yang lupa ditanya, baru keta"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-25 04:14 tick",
+ "last_run": "2026-12-25 07:06 auto",
  "late": {},
  "scored": "2026-12-24",
  "alerts": [
