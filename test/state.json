@@ -375,13 +375,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Pengantin selama resepsi: duduk di pelaminan menunggu salaman, atau turun menyapa tamu per"
+  },
+  "t-20261224-3-faq-ac-acara-siang": {
+   "id": "18134247514754139",
+   "at": "2026-12-25 17:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhXhj2jnAn4",
+   "concept": "faq_wa",
+   "hook": "pertanyaan",
+   "first": "Chat masuk: \"resepsinya jam 12 siang, tamu nggak kegerahan?\""
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-25 16:06 auto",
+ "last_run": "2026-12-25 17:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
