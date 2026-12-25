@@ -540,8 +540,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 68,
-  "measured": "2026-12-25 03:18"
+  "age_h": 86,
+  "measured": "2026-12-25 21:06"
  },
  "v2-20261219-2-ayah-mengantar-pengantin": {
   "id": "18025975448951364",
@@ -550,15 +550,15 @@
   "concept": "kontrol",
   "hook": "masalah",
   "first": "Ayah yang mengantar pengantin sering melangkah terlalu cepat karena gugup. Padahal jalan m",
-  "views": 95,
+  "views": 96,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 64,
-  "measured": "2026-12-25 03:18"
+  "age_h": 82,
+  "measured": "2026-12-25 21:06"
  },
  "t-20261221-1-prewed-satu-lokasi-atau-banyak": {
   "id": "17983947218918563",
@@ -574,8 +574,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 61,
-  "measured": "2026-12-25 03:18"
+  "age_h": 79,
+  "measured": "2026-12-25 21:06"
  },
  "t-20261221-2-tamu-duduk-atau-berkeliling": {
   "id": "17882378280650982",
@@ -591,8 +591,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 59,
-  "measured": "2026-12-25 03:18"
+  "age_h": 77,
+  "measured": "2026-12-25 21:06"
  },
  "t-20261221-3-faq-rooftop": {
   "id": "18007640489800768",
@@ -608,8 +608,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 56,
-  "measured": "2026-12-25 03:18"
+  "age_h": 74,
+  "measured": "2026-12-25 21:06"
  },
  "t-20261222-1-sambutan-wakil-atau-gantian": {
   "id": "18239917147320063",
@@ -625,8 +625,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 44,
-  "measured": "2026-12-25 03:18"
+  "age_h": 62,
+  "measured": "2026-12-25 21:06"
  },
  "t-20261222-2-prasmanan-atau-diantar-ke-meja": {
   "id": "17966844032998873",
@@ -642,8 +642,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 41,
-  "measured": "2026-12-25 03:18"
+  "age_h": 59,
+  "measured": "2026-12-25 21:06"
  },
  "v2-20261220-1-pesan-wejangan-pakde": {
   "id": "18656437987065056",
@@ -659,8 +659,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 20,
-  "measured": "2026-12-25 03:18"
+  "age_h": 38,
+  "measured": "2026-12-25 21:06"
  },
  "v2-20261220-2-first-dance-latihan": {
   "id": "18120071276126087",
@@ -669,15 +669,15 @@
   "concept": "kontrol",
   "hook": "masalah",
   "first": "First dance sering dilatih di ruang tamu pakai sandal. Padahal hari-H nanti: gaun panjang,",
-  "views": 152,
+  "views": 164,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 18,
-  "measured": "2026-12-25 03:18"
+  "age_h": 36,
+  "measured": "2026-12-25 21:06"
  },
  "t-20261223-1-lamaran-keluarga-inti-atau-kerabat": {
   "id": "17922594996265101",
@@ -686,14 +686,65 @@
   "concept": "dua_pilihan",
   "hook": "pilihan",
   "first": "Lamaran: yang diundang keluarga inti saja, atau seluruh kerabat?",
-  "views": 74,
+  "views": 79,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 13,
-  "measured": "2026-12-25 03:18"
+  "age_h": 31,
+  "measured": "2026-12-25 21:06"
+ },
+ "t-20261223-2-resepsi-jam-siang-atau-malam": {
+  "id": "18005850912011950",
+  "at": "2026-12-24 16:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhU14loFmRu",
+  "concept": "dua_pilihan",
+  "hook": "pilihan",
+  "first": "Resepsi mulai jam berapa? Dua pilihan yang paling sering dibahas keluarga: siang atau mala",
+  "views": 40,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 29,
+  "measured": "2026-12-25 21:06"
+ },
+ "t-20261223-3-faq-sewa-mulai-berapa": {
+  "id": "18063429170810931",
+  "at": "2026-12-24 18:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhVDsDAG28S",
+  "concept": "faq_wa",
+  "hook": "pertanyaan",
+  "first": "Pertanyaan yang sering masuk ke chat kami: \"sewanya mulai berapa?\"",
+  "views": 9,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 27,
+  "measured": "2026-12-25 21:06"
+ },
+ "v2-20261221-1-pesan-perias-adat": {
+  "id": "18031816385876012",
+  "at": "2026-12-25 07:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhWc609oHP1",
+  "concept": "kontrol",
+  "hook": "masalah",
+  "first": "Prosesi adat Jawa butuh barang dari perias dan dari keluarga. Yang lupa ditanya, baru keta",
+  "views": 237,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 14,
+  "measured": "2026-12-25 21:06"
  }
 }

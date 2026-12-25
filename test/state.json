@@ -389,11 +389,11 @@
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-25 20:34 tick",
+ "last_run": "2026-12-25 21:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
- "scored": "2026-12-24",
+ "scored": "2026-12-25",
  "alerts": [
   "2026-12-16 21:07 Queue low: 6/7 posts written for 2026-12-18. The nightly writer may be down.",
   "2026-12-25 15:07 A RISKY comment is unanswered after 75 min: https://www.threads.com/@tamo.venue/post/DhXEUqVFsWH"
