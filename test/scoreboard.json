@@ -659,8 +659,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 62,
-  "measured": "2026-12-26 21:06"
+  "age_h": 67,
+  "measured": "2026-12-27 02:07"
  },
  "v2-20261220-2-first-dance-latihan": {
   "id": "18120071276126087",
@@ -676,8 +676,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 60,
-  "measured": "2026-12-26 21:06"
+  "age_h": 65,
+  "measured": "2026-12-27 02:07"
  },
  "t-20261223-1-lamaran-keluarga-inti-atau-kerabat": {
   "id": "17922594996265101",
@@ -693,8 +693,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 55,
-  "measured": "2026-12-26 21:06"
+  "age_h": 60,
+  "measured": "2026-12-27 02:07"
  },
  "t-20261223-2-resepsi-jam-siang-atau-malam": {
   "id": "18005850912011950",
@@ -710,8 +710,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 53,
-  "measured": "2026-12-26 21:06"
+  "age_h": 58,
+  "measured": "2026-12-27 02:07"
  },
  "t-20261223-3-faq-sewa-mulai-berapa": {
   "id": "18063429170810931",
@@ -727,8 +727,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 51,
-  "measured": "2026-12-26 21:06"
+  "age_h": 56,
+  "measured": "2026-12-27 02:07"
  },
  "v2-20261221-1-pesan-perias-adat": {
   "id": "18031816385876012",
@@ -737,15 +737,15 @@
   "concept": "kontrol",
   "hook": "masalah",
   "first": "Prosesi adat Jawa butuh barang dari perias dan dari keluarga. Yang lupa ditanya, baru keta",
-  "views": 253,
+  "views": 254,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 38,
-  "measured": "2026-12-26 21:06"
+  "age_h": 43,
+  "measured": "2026-12-27 02:07"
  },
  "v2-20261221-2-bunga-dada-keluarga-inti": {
   "id": "18137515345750767",
@@ -761,8 +761,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 36,
-  "measured": "2026-12-26 21:06"
+  "age_h": 41,
+  "measured": "2026-12-27 02:07"
  },
  "t-20261224-1-hiburan-band-atau-playlist": {
   "id": "18161585896530760",
@@ -778,8 +778,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 32,
-  "measured": "2026-12-26 21:06"
+  "age_h": 37,
+  "measured": "2026-12-27 02:07"
  },
  "t-20261224-2-pelaminan-duduk-atau-keliling": {
   "id": "18089160929358301",
@@ -795,8 +795,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 31,
-  "measured": "2026-12-26 21:06"
+  "age_h": 36,
+  "measured": "2026-12-27 02:07"
  },
  "t-20261224-3-faq-ac-acara-siang": {
   "id": "18134247514754139",
@@ -812,8 +812,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 28,
-  "measured": "2026-12-26 21:06"
+  "age_h": 33,
+  "measured": "2026-12-27 02:07"
  },
  "v2-20261222-1-pembagian-masakan-tante": {
   "id": "18659141704022813",
@@ -822,14 +822,65 @@
   "concept": "kontrol",
   "hook": "masalah",
   "first": "Lamaran di rumah umumnya dibantu masakan tante-tante. Tanpa pembagian, yang datang tiga re",
-  "views": 175,
+  "views": 181,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 14,
-  "measured": "2026-12-26 21:06"
+  "age_h": 19,
+  "measured": "2026-12-27 02:07"
+ },
+ "t-20261225-1-anak-kecil-ikut-resepsi": {
+  "id": "18151194250587292",
+  "at": "2026-12-26 10:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhZWSSoDkmC",
+  "concept": "dua_pilihan",
+  "hook": "pilihan",
+  "first": "Anak kecil di resepsi: ikut semua keluarga, atau acara khusus dewasa?",
+  "views": 35,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 16,
+  "measured": "2026-12-27 02:07"
+ },
+ "t-20261225-2-buku-tamu-tulis-atau-qr": {
+  "id": "17999645664074357",
+  "at": "2026-12-26 12:42",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhZoKQTAAYA",
+  "concept": "dua_pilihan",
+  "hook": "pilihan",
+  "first": "Buku tamu: ditulis tangan di meja, atau isi lewat QR di ponsel?",
+  "views": 15,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 13,
+  "measured": "2026-12-27 02:07"
+ },
+ "t-20261225-3-dekor-pelaminan-adat-atau-modern": {
+  "id": "17960848887276415",
+  "at": "2026-12-26 14:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhZxxpPm3UI",
+  "concept": "dua_pilihan",
+  "hook": "pilihan",
+  "first": "Dekor pelaminan: adat lengkap, atau modern minimalis?",
+  "views": 25,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 12,
+  "measured": "2026-12-27 02:07"
  }
 }
