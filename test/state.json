@@ -391,13 +391,21 @@
    "concept": "kontrol",
    "hook": "masalah",
    "first": "Lamaran di rumah umumnya dibantu masakan tante-tante. Tanpa pembagian, yang datang tiga re"
+  },
+  "t-20261225-1-anak-kecil-ikut-resepsi": {
+   "id": "18151194250587292",
+   "at": "2026-12-26 10:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhZWSSoDkmC",
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "first": "Anak kecil di resepsi: ikut semua keluarga, atau acara khusus dewasa?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-26 09:10 tick",
+ "last_run": "2026-12-26 10:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
