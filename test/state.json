@@ -415,13 +415,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Dekor pelaminan: adat lengkap, atau modern minimalis?"
+  },
+  "t-20261225-4-daftar-tamu-dekat-atau-relasi": {
+   "id": "18112328366262627",
+   "at": "2026-12-26 17:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhaGVealSnJ",
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "first": "Daftar tamu: undang yang dekat saja, atau semua relasi orang tua juga?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-26 16:06 auto",
+ "last_run": "2026-12-26 17:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
