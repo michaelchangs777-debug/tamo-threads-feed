@@ -407,13 +407,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Buku tamu: ditulis tangan di meja, atau isi lewat QR di ponsel?"
+  },
+  "t-20261225-3-dekor-pelaminan-adat-atau-modern": {
+   "id": "17960848887276415",
+   "at": "2026-12-26 14:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhZxxpPm3UI",
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "first": "Dekor pelaminan: adat lengkap, atau modern minimalis?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-26 13:06 auto",
+ "last_run": "2026-12-26 14:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
