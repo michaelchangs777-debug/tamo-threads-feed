@@ -9570,6 +9570,83 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-30",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W19_5.jpg"
-  }
+  },
+ {
+  "slug": "t-20261231-1-album-cetak-atau-digital",
+  "text": "Hasil foto pernikahan: dicetak jadi album, atau disimpan digital saja?\n\nAlbum cetak: bisa dibuka bareng orang tua dan opa oma tanpa ponsel, tapi butuh ruang simpan dan biaya tambahan.\nDigital: gampang dibagikan ke keluarga di luar kota, tapi file sering terlupa di folder.\n\nKalian dulu pilih yang mana, dan kenapa?",
+  "v": 4,
+  "concept": "dua_pilihan",
+  "hook": "pilihan",
+  "cta": "none",
+  "topic_tag": "Wedding Threads",
+  "for_date": "2026-12-31",
+  "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/IVO_2.jpg"
+ },
+ {
+  "slug": "t-20261231-2-pesan-mc-nama-sesepuh",
+  "text": "MC sering salah menyebut nama atau gelar sesepuh keluarga, dan yang bersangkutan terlihat canggung di depan banyak tamu. Kirim pesan ini ke MC seminggu sebelumnya (simpan):\n\n\"Halo kak [nama MC], ini daftar nama yang akan disebut di acara: [nama lengkap + sebutan, mis. Opa Hendra]. Cara bacanya: [__]. Mohon dicek, dan kabari kalau ada yang kurang pas.\"\n\nTulis cara baca nama yang jarang didengar, biar MC tidak menebak.",
+  "v": 4,
+  "concept": "kontrol",
+  "hook": "masalah",
+  "cta": "none",
+  "topic_tag": "Wedding Threads",
+  "for_date": "2026-12-31",
+  "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N11_4.jpg"
+ },
+ {
+  "slug": "t-20261231-3-souvenir-pakai-atau-makanan",
+  "text": "Souvenir untuk tamu: barang yang bisa dipakai, atau makanan kecil yang langsung dinikmati?\n\nBarang pakai: awet dan jadi kenangan, tapi sebagian tamu menaruhnya begitu saja di rumah.\nMakanan kecil: cepat habis dan tamu senang, tapi tidak ada yang tersimpan sebagai kenangan.\n\nKalau kalian yang jadi tamu, lebih suka menerima yang mana?",
+  "v": 4,
+  "concept": "dua_pilihan",
+  "hook": "pilihan",
+  "cta": "none",
+  "topic_tag": "Wedding Threads",
+  "for_date": "2026-12-31",
+  "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/PRO_d.jpg"
+ },
+ {
+  "slug": "t-20261231-4-kunci-harga-kertas-pilihan-keluarga",
+  "text": "Rapat keluarga buntu karena usulan beda-beda? Coba bagikan secarik kertas: tiap orang menulis satu pilihan, lalu dibuka bersamaan. Suara yang paling banyak sama jadi bahan keputusan.\n\nSoal gedung, di TAMO: DP 40% mengunci tanggal dan harga. Info lengkapnya WA di link bio.\n\nBiasanya di keluarga kalian, siapa yang paling susah diajak sepakat?",
+  "v": 4,
+  "concept": "kunci_harga",
+  "hook": "masalah",
+  "cta": "soft",
+  "topic_tag": "Wedding Threads",
+  "for_date": "2026-12-31",
+  "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N16_3.jpg"
+ },
+ {
+  "slug": "t-20261231-5-tamu-luar-kota-hotel-atau-rumah-saudara",
+  "text": "Keluarga yang datang dari luar kota: menginap di hotel, atau diinapkan di rumah saudara?\n\nHotel: tamu leluasa dan tuan rumah tidak repot menyiapkan kamar, tapi biayanya perlu dihitung.\nRumah saudara: suasananya akrab dan bisa ngobrol sampai malam, tapi rumah jadi ramai dan antrean kamar mandi panjang.\n\nKeluarga kalian biasanya pilih yang mana?",
+  "v": 4,
+  "concept": "dua_pilihan",
+  "hook": "pilihan",
+  "cta": "none",
+  "topic_tag": "Wedding Threads",
+  "for_date": "2026-12-31",
+  "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/M18_1.jpg"
+ },
+ {
+  "slug": "t-20261231-6-pesan-daftar-foto-keluarga-fotografer",
+  "text": "Sesi foto keluarga sering molor karena fotografer tidak tahu siapa yang harus berfoto dengan siapa, dan tante-om jadi dicari keliling ruangan. Kirim pesan ini ke fotografer H-3 (simpan):\n\n\"Kak [nama], ini urutan foto keluarga: 1) pengantin + orang tua, 2) + saudara kandung, 3) + keluarga besar [pihak]. Koordinator yang memanggil: [nama, nomor].\"\n\nTunjuk satu koordinator yang kenal semua wajah keluarga.",
+  "v": 4,
+  "concept": "kontrol",
+  "hook": "masalah",
+  "cta": "none",
+  "topic_tag": "Wedding Threads",
+  "for_date": "2026-12-31",
+  "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W16P2.jpg"
+ },
+ {
+  "slug": "t-20261231-7-ponsel-tamu-bebas-atau-simpan-saat-prosesi",
+  "text": "Ponsel tamu saat prosesi inti: bebas memotret dan merekam, atau diminta disimpan dulu?\n\nBebas: keluarga yang tidak sempat hadir tetap kebagian momennya, tapi layar ponsel bisa menghalangi pandangan dan fotografer.\nDisimpan dulu: tamu fokus melihat langsung, tapi sebagian tamu merasa tidak boleh mengabadikan momen.\n\nKalian condong ke yang mana, dan kenapa?",
+  "v": 4,
+  "concept": "dua_pilihan",
+  "hook": "pilihan",
+  "cta": "none",
+  "topic_tag": "Wedding Threads",
+  "for_date": "2026-12-31",
+  "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N01_4.jpg"
+ }
  ]
 }
