@@ -399,13 +399,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Anak kecil di resepsi: ikut semua keluarga, atau acara khusus dewasa?"
+  },
+  "t-20261225-2-buku-tamu-tulis-atau-qr": {
+   "id": "17999645664074357",
+   "at": "2026-12-26 12:42",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhZoKQTAAYA",
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "first": "Buku tamu: ditulis tangan di meja, atau isi lewat QR di ponsel?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-26 12:06 auto",
+ "last_run": "2026-12-26 12:42 tick",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
