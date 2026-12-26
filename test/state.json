@@ -383,13 +383,21 @@
    "concept": "faq_wa",
    "hook": "pertanyaan",
    "first": "Chat masuk: \"resepsinya jam 12 siang, tamu nggak kegerahan?\""
+  },
+  "v2-20261222-1-pembagian-masakan-tante": {
+   "id": "18659141704022813",
+   "at": "2026-12-26 07:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhZBruBo0lN",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "Lamaran di rumah umumnya dibantu masakan tante-tante. Tanpa pembagian, yang datang tiga re"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-26 04:14 tick",
+ "last_run": "2026-12-26 07:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
