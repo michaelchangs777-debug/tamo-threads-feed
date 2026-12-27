@@ -23,8 +23,8 @@ STATE, BOARD, WEIGHTS = TEST / "state.json", TEST / "scoreboard.json", TEST / "w
 WIB = timezone(timedelta(hours=7))
 G = "https://graph.threads.com/v1.0"
 ME_NAME = "tamo.venue"
-CONCEPTS = ["budget", "dua_pilihan", "hari_h", "vendor", "faq_wa", "kunci_harga", "pesan_salin"]
-CONTROL = "pesan_salin"  # the proven copyable-message format: the baseline arm, never cut
+CONCEPTS = ["kontrol", "pilih_venue", "budget", "dua_pilihan", "hari_h", "vendor", "faq_wa", "kunci_harga"]
+CONTROL = "kontrol"  # the proven copyable-message format: the baseline arm, never cut
 sys.path.insert(0, str(HERE))
 import reply_gate as RG  # noqa: E402
 
@@ -58,16 +58,26 @@ def save(p, obj):
 def cfg_of(feed):
     c = dict(per_day=7, start="2026-12-16", end="2027-01-15", min_gap_min=75, last_post="21:30", paused=False)
     c.update(feed.get("config", {}).get("test") or {})
+    c["paused"] = bool(c["paused"] or feed.get("config", {}).get("paused"))  # PLAYBOOK section 4 kill switch sets config.paused
     return c
 
 
-def slot_minutes(n):
-    """n posts spread evenly 07:00-21:00 WIB (owner 16 Dec: 7 AM to 9 PM, never in bursts)."""
+# LEADS PLAN (owner approved 27 Dec 2026): when a post passes OFFER_VIEWS, TAMO adds ONE reply under it offering the free template
+# PDF on WhatsApp. At most one offer a day, one per post, never a link, wording rotates so replies are not identical.
+OFFER_VIEWS, OFFER_MAX_AGE_D = 1000, 7
+OFFERS = ["Mau semua template pesan acara dalam satu PDF? WA 'TEMPLATE' di link bio",
+          "Template pesan acara lainnya sudah kami rangkum dalam satu PDF. Chat 'TEMPLATE' lewat WA di link bio ya",
+          "Pesan siap salin dari sebelum lamaran sampai sesudah acara ada di satu PDF. WA 'TEMPLATE' di link bio, nanti kami kirim"]
+
+
+def slot_minutes(n, slots=None):
+    """config.test.slots ("HH:MM" WIB) when set, else n posts spread evenly 07:00-21:00 WIB."""
+    if slots: return sorted(int(x[:2]) * 60 + int(x[3:]) for x in slots)[:n]
     return [420 + round(i * 840 / (n - 1)) for i in range(n)] if n > 1 else [720]
 
 
-def due_count(t, n):
-    return sum(1 for m in slot_minutes(n) if m <= t.hour * 60 + t.minute)
+def due_count(t, n, slots=None):
+    return sum(1 for m in slot_minutes(n, slots) if m <= t.hour * 60 + t.minute)
 
 
 def publish(text, image=None, images=None, reply_to=None, tag=None):
@@ -100,6 +110,7 @@ def pick(queue, posted, recent_first, today):
     """Oldest due entry not yet posted: dated today or yesterday (a missed slot is caught up once, never older backlog)."""
     lo = (date.fromisoformat(today) - timedelta(days=1)).isoformat()
     for e in sorted((e for e in queue if not e.get("guide") and lo <= str(e.get("for_date") or "") <= today), key=lambda e: e["for_date"]):
+        if e.get("concept") == "kunci_harga" and e["for_date"] != today: continue  # "besok naik 10%" must never go out a day late
         if e["slug"] not in posted and first_line(e["text"]) not in recent_first: return e
     return None
 
@@ -109,12 +120,13 @@ def post_step(feed, st, alerts):
     today = t.date().isoformat()
     if c["paused"] or not (c["start"] <= today <= c["end"]): return log("post: test paused or outside its dates")
     mine_today = [p for p in st["posts"].values() if p["at"][:10] == today]
-    due = due_count(t, int(c["per_day"]))
+    due = due_count(t, int(c["per_day"]), c.get("slots"))
     if len(mine_today) >= due: return log(f"post: {len(mine_today)}/{due} due slots done")
     if t.strftime("%H:%M") > c["last_post"]: return log("post: past the last posting time, the missed slot is dropped")
     recent = api(f"{os.environ['THREADS_USER_ID']}/threads", fields="id,timestamp,text", limit=50).get("data", [])
     on_profile = sum(1 for p in recent if ts(p["timestamp"]).date().isoformat() == today)  # Instagram mirror posts count too
-    if on_profile >= int(c["per_day"]): return log(f"post: {on_profile} posts on the profile today, daily cap {c['per_day']} reached")
+    cap = int(c.get("profile_cap") or c["per_day"])  # mirrors and staff posts count here, so the cap must sit above per_day
+    if on_profile >= cap: return log(f"post: {on_profile} posts on the profile today, profile cap {cap} reached")
     if recent:
         gap = (t - ts(recent[0]["timestamp"])).total_seconds() / 60
         if gap < c["min_gap_min"]: return log(f"post: last post {gap:.0f} min ago, waiting (min gap {c['min_gap_min']})")
@@ -132,6 +144,44 @@ def post_step(feed, st, alerts):
             st["fails"] += 1; st["last_error"] = f"{t:%Y-%m-%d %H:%M} {e['slug']}: {x}"[:400]
             log(f"post: FAILED {e['slug']} (fail {st['fails']} in a row): {str(x)[:200]}")
     if st["fails"] >= 2: alerts.append(f"Posting failed {st['fails']} runs in a row. Last error: {st['last_error']}")
+
+
+# ---------------- one WhatsApp offer under a hit ----------------
+def offer_candidates(posts, t):
+    """Live posts young enough for an offer that have none yet, newest first; [] when one already went out today.
+    Types whose own text already says "WA di link bio" never get a second WhatsApp line."""
+    today = t.strftime("%Y-%m-%d")
+    if any(str(p.get("offer_at", ""))[:10] == today for p in posts.values()): return []
+    age = lambda p: (t.replace(tzinfo=None) - datetime.strptime(p["at"], "%Y-%m-%d %H:%M")).total_seconds() / 86400
+    return sorted((s for s, p in posts.items() if not p.get("offer_at") and age(p) <= OFFER_MAX_AGE_D
+                   and p.get("concept") not in ("pilih_venue", "kunci_harga", "faq_wa")), key=lambda s: posts[s]["at"], reverse=True)
+
+
+def offer_step(feed, st):
+    c, t = cfg_of(feed), now()
+    if c["paused"] or not c.get("offer_on_hits") or not (c["start"] <= t.date().isoformat() <= c["end"]): return
+    if not 8 <= t.hour < 21: return
+    best = None
+    for slug in offer_candidates(st["posts"], t):
+        try: v = {x["name"]: x["values"][0]["value"] for x in api(f"{st['posts'][slug]['id']}/insights", metric="views")["data"]}.get("views", 0)
+        except Exception as x: log(f"offer: no views for {slug}: {str(x)[:120]}"); continue  # one deleted post never blocks the rest
+        if v >= OFFER_VIEWS and (best is None or v > best[1]): best = (slug, v)
+    if not best: return log("offer: no new post over the line")
+    p, n = st["posts"][best[0]], sum(1 for x in st["posts"].values() if x.get("offer_at"))
+    convo = api(f"{p['id']}/conversation", fields="id,username,text", limit=100).get("data", [])
+    if any(x.get("username") == ME_NAME and "TEMPLATE" in (x.get("text") or "") for x in convo):  # live check: state can lag a run behind
+        p["offer_at"] = p["at"]; return log(f"offer: {best[0]} already carries one")
+    # stamped BEFORE publishing: a crash after Threads accepted the reply must never send the same offer twice
+    p["offer_at"], p["offer_views"] = t.strftime("%Y-%m-%d %H:%M"), best[1]
+    pid, link, _ = publish(OFFERS[n % len(OFFERS)], reply_to=p["id"])
+    p["offer_link"] = link
+    log(f"offer: added under {best[0]} at {best[1]} views -> {link}")
+
+
+def offer_safe(feed, st, alerts):
+    try: offer_step(feed, st)
+    except Exception as x:
+        log(f"offer: FAILED: {str(x)[:200]}"); alerts.append(f"The WhatsApp offer under a post over {OFFER_VIEWS} views failed: {str(x)[:200]}")  # an offer never blocks posting or the comment watch
 
 
 # ---------------- comment watchdog ----------------
@@ -216,7 +266,7 @@ def score_step(feed, st, alerts):
     c, today = cfg_of(feed), now().date().isoformat()
     day_n = (date.fromisoformat(today) - date.fromisoformat(c["start"])).days
     weights = load(WEIGHTS, {"concepts": {k: 1 for k in CONCEPTS}, "hooks": {}, "history": []})
-    if day_n > 0 and day_n % 5 == 0 and weights.get("updated") != today:
+    if c.get("rerank", True) and day_n > 0 and day_n % 5 == 0 and weights.get("updated") != today:  # leads plan: rerank off, all-zero replies ranked noise
         ch = rank(board, weights, today)
         save(WEIGHTS, weights)
         log(f"score: re-ranked on test day {day_n}: {json.dumps(ch, ensure_ascii=False)[:600]}")
@@ -242,15 +292,23 @@ def summary_step(feed, st, alerts):
     posts_week = [p for p in st["posts"].values() if p["at"][:10] >= lo]
     late = [v for v in st["late"].values() if v[:10] >= lo]
     views = sum(r["views"] for r in rows); others = sum(r.get("others", 0) for r in rows)
+    med = lambda v: sorted(v)[len(v) // 2] if len(v) % 2 else sum(sorted(v)[len(v) // 2 - 1:len(v) // 2 + 1]) / 2
+    groups = {}
+    for r in board.values():
+        if r["at"][:10] >= lo: groups.setdefault(r.get("concept") or "untagged", []).append(r.get("views", 0))
+    offers = [p for p in posts_week if p.get("offer_link")]
     out = [f"# TAMO Threads test, week to {t:%d %b %Y}", "",
            f"Posts: {len(posts_week)} (target {7 * int(cfg_of(feed)['per_day'])}). Views on measured posts: {views}. Replies from people: {others} ({1000 * others / max(1, views):.1f} per 1,000 views).",
            f"Comments that waited over 75 min for a reply: {len(late)}" + (f" ({sum('answered' in v for v in late)} answered later)" if late else ""), "",
+           "JUDGE BY CHATS: Threads chats and booked viewings are on the staff chat log, not here. Views only explain them.",
+           "Median views by type: " + (", ".join(f"{k} {med(v):g} ({len(v)} posts)" for k, v in sorted(groups.items(), key=lambda x: -med(x[1]))) or "none"),
+           f"WhatsApp offers added under posts over {OFFER_VIEWS} views: {len(offers)}", "",
            "Top 3 (replies per view):", *map(line, top), "", "Worst 3:", *map(line, worst), "", "What changed:"]
     for h in changes:
         for dim in ("concept", "hook"):
             for g in h.get(dim, []):
                 out.append(f"- {h['date']} {dim} {g['name']}: {g['replies_per_1k']} replies/1k views over {g['posts']} posts -> weight {g['weight']}")
-    if not changes: out.append("- No re-rank this week (next one every 5 test days).")
+    if not changes: out.append("- Mix is fixed by the leads plan until 31 Jan." if not cfg_of(feed).get("rerank", True) else "- No re-rank this week (next one every 5 test days).")
     (TEST / "summary_latest.md").write_text("\n".join(out) + "\n", encoding="utf-8")
     log("\n".join(out[:4]))
 
@@ -267,12 +325,14 @@ def main(cmd):
             except Exception as x:  # API down, bad JSON, ...: counts as a failed post run
                 st["fails"] += 1; st["last_error"] = f"{now():%Y-%m-%d %H:%M} {x}"[:400]; log(f"post: FAILED: {str(x)[:200]}")
                 if st["fails"] >= 2: alerts.append(f"Posting failed {st['fails']} runs in a row: {st['last_error']}")
+            offer_safe(feed, st, alerts)
             watch_step(feed, st, alerts)
         elif cmd == "auto":  # push-triggered by the hourly Claude comment pass heartbeat (GitHub's own cron never fired, 16 Dec)
             try: post_step(feed, st, alerts)
             except Exception as x:
                 st["fails"] += 1; st["last_error"] = f"{now():%Y-%m-%d %H:%M} {x}"[:400]; log(f"post: FAILED: {str(x)[:200]}")
                 if st["fails"] >= 2: alerts.append(f"Posting failed {st['fails']} runs in a row: {st['last_error']}")
+            offer_safe(feed, st, alerts)
             watch_step(feed, st, alerts)
             t = now()
             if t.hour >= 21 and st.get("scored") != t.date().isoformat(): score_step(feed, st, alerts); st["scored"] = t.date().isoformat()
@@ -300,6 +360,17 @@ def main(cmd):
 def test():
     assert slot_minutes(7) == [420, 560, 700, 840, 980, 1120, 1260]  # 07:00 09:20 11:40 14:00 16:20 18:40 21:00
     at = lambda h, m: datetime(2026, 12, 16, h, m, tzinfo=WIB)
+    three = ["10:00", "13:00", "17:00"]
+    assert slot_minutes(3, three) == [600, 780, 1020] and [due_count(at(h, 5), 3, three) for h in (9, 10, 13, 17, 21)] == [0, 1, 2, 3, 3]
+    ps = {"old": dict(at="2026-12-01 10:00"), "a": dict(at="2026-12-15 10:00"), "b": dict(at="2026-12-16 10:00")}
+    assert offer_candidates(ps, at(12, 0)) == ["b", "a"]                                    # newest first, never older than 7 days
+    assert offer_candidates(dict(ps, a=dict(ps["a"], offer_at="2026-12-15 12:00")), at(12, 0)) == ["b"]   # one offer per post
+    assert offer_candidates(dict(ps, a=dict(ps["a"], offer_at="2026-12-16 09:00")), at(12, 0)) == []      # one offer per day
+    assert offer_candidates(dict(ps, b=dict(ps["b"], concept="pilih_venue")), at(12, 0)) == ["a"]            # never a second WA line
+    lk = [dict(slug="k", text="K", for_date="2026-12-15", concept="kunci_harga"), dict(slug="n", text="N", for_date="2026-12-16")]
+    assert pick(lk, {}, set(), "2026-12-16")["slug"] == "n" and pick(lk, {}, set(), "2026-12-15")["slug"] == "k"   # price lock never a day late
+    assert cfg_of({"config": {"paused": True, "test": {"paused": False}}})["paused"] and not cfg_of({"config": {"test": {}}})["paused"]  # kill switch
+    assert all(not RG.check(o) for o in OFFERS), [RG.check(o) for o in OFFERS]              # every offer passes the reply gate
     assert due_count(at(6, 59), 7) == 0 and due_count(at(7, 0), 7) == 1 and due_count(at(21, 5), 7) == 7
     q = [dict(slug="a", text="A\nx", for_date="2026-12-14"), dict(slug="b", text="B\nx", for_date="2026-12-15"),
          dict(slug="c", text="C\nx", for_date="2026-12-16"), dict(slug="g", text="G", for_date="2026-12-16", guide=True)]
@@ -312,10 +383,10 @@ def test():
     assert not overdue(w(15, 22, 0), w(16, 7, 0)) and overdue(w(15, 22, 0), w(16, 9, 30))
     b = {f"p{i}": dict(at="2026-12-19 10:00", age_h=48, concept=c, hook="h", views=100, others=o, shares=0, reposts=0, quotes=0)
          for i, (c, o) in enumerate([("budget", 3), ("budget", 2), ("budget", 1), ("faq_wa", 0), ("faq_wa", 0), ("faq_wa", 0),
-                                     ("pesan_salin", 0), ("pesan_salin", 0), ("pesan_salin", 0), ("dua_pilihan", 1), ("dua_pilihan", 1), ("dua_pilihan", 0)])}
+                                     ("kontrol", 0), ("kontrol", 0), ("kontrol", 0), ("dua_pilihan", 1), ("dua_pilihan", 1), ("dua_pilihan", 0)])}
     w = {"concepts": {k: 1 for k in CONCEPTS}}
     rank(b, w, "2026-12-21")
-    assert w["concepts"]["budget"] == 2 and w["concepts"]["dua_pilihan"] == 2 and w["concepts"]["faq_wa"] == 0 and w["concepts"]["pesan_salin"] == 1
+    assert w["concepts"]["budget"] == 2 and w["concepts"]["dua_pilihan"] == 2 and w["concepts"]["faq_wa"] == 0 and w["concepts"]["kontrol"] == 1
     print("self-check ok")
 
 

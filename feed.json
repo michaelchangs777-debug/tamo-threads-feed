@@ -9,13 +9,21 @@
   "evening": 0,
   "link_every": 0,
   "test": {
-   "per_day": 7,
+   "per_day": 3,
    "start": "2026-12-16",
-   "end": "2027-01-15",
+   "end": "2027-01-31",
    "min_gap_min": 75,
    "last_post": "21:30",
    "paused": false,
-   "note": "Bulk test (owner 16 Dec): the GitHub Actions bot (bot/bot.py) posts from this queue at 7 spread times 07:00-21:00 WIB; the Claude cloud comment pass answers comments hourly. config.per_day 0 on purpose = the old Vercel poster is off. The nightly writer fills by config.test.per_day."
+   "note": "LEADS PLAN (owner approved 27 Dec 2026, until 31 Jan 2027; PLAYBOOK top section): 3 posts a day at 10:00, 13:00 and 17:00 WIB, 2 proven + 1 venue-choice (price lock until 31 Dec); one WhatsApp template offer under a post over 1,000 views. profile_cap counts Instagram mirrors and staff posts too. config.per_day 0 on purpose = the old Vercel poster is off.",
+   "slots": [
+    "10:00",
+    "13:00",
+    "17:00"
+   ],
+   "profile_cap": 7,
+   "rerank": false,
+   "offer_on_hits": true
   }
  },
  "queue": [
@@ -8387,32 +8395,6 @@
    "concept": "kontrol"
   },
   {
-   "slug": "v2-20261224-2-pengiring-masuk-berpasangan",
-   "text": "Pengiring pengantin sering masuk berbarengan, lalu menumpuk di depan panggung, bingung berdiri di mana. Padahal mereka yang mengawali momen masuk pengantin.\n\nAtur begini:\n• Masuk berpasangan, jarak empat ketukan lagu\n• Pasangan pertama jalan paling pelan\n• Posisi berdiri ditandai, sisi tiap pihak disepakati\n• Sesudah pengantin sampai, pengiring langsung ke kursinya\n• Latihan sekali di lokasi dengan lagu yang sama\n\nPengiring yang tahu posisinya bikin foto panggung rapi.",
-   "v": 4,
-   "pillar": "education",
-   "hook": "masalah",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-27",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N01_2.jpg",
-   "concept": "kontrol"
-  },
-  {
-   "slug": "v2-20261224-3-pesan-jangan-unggah-dulu",
-   "text": "Foto pengantin yang bocor di story sebelum resepsi bikin momen masuk pengantin kehilangan kejutannya. H-1, kirim pesan ini ke grup keluarga (simpan):\n\n\"Halo keluarga, besok kami mohon bantuannya: foto dan video pengantin jangan diunggah ke story maupun medsos sampai pengantin masuk ke resepsi, sekitar jam [__]. Foto kalian sendiri silakan, asal pengantinnya nggak ikut kelihatan. Terima kasih sudah menjaga kejutannya!\"\n\nTunjuk seorang kerabat buat mengingatkan sekali lagi di grup paginya.",
-   "v": 4,
-   "pillar": "education",
-   "hook": "masalah",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-28",
-   "guide": true,
-   "at": 17,
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O26_s03.jpg",
-   "concept": "kontrol"
-  },
-  {
    "slug": "flag-20261218-lamaran-6-peran",
    "text": "Lamaran jarang kacau karena acaranya. Biasanya karena nggak ada yang ditunjuk. Enam peran ini isi namanya seminggu sebelum hari-H (simpan):\n\n• Penyambut di pintu: kenal wajah rombongan pria\n• Pembicara tiap pihak: sudah hafal kalimat jawaban\n• Pemegang cincin: simpan di saku, bukan di tas\n• Penerima nampan: tahu meja mana yang dikosongkan\n• Pengatur foto: memanggil tiap grup ke depan\n• Penjaga waktu: kasih kode ke MC kalau molor\n\nSatu orang, satu peran.",
    "v": 4,
@@ -8428,25 +8410,6 @@
     "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TCC_1.jpg",
     "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/LM3.jpg",
     "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TCC_2.jpg"
-   ],
-   "concept": "kontrol"
-  },
-  {
-   "slug": "flag-20261225-nampan-sangjit",
-   "text": "Nampan sangjit sering jadi drama kecil: ada yang ketinggalan di mobil, ada yang dibalas terlalu banyak. Pegangan sederhananya (simpan):\n\n• Foto tiap nampan di rumah, kirim ke grup pihak pria\n• Hitung ulang di parkiran sebelum masuk\n• Bawa masuk berurutan, satu kerabat satu nampan\n• Pihak wanita siapkan meja kosong dan satu penerima\n• Isi yang dibalas disepakati dua ibu sebelumnya, mengikuti adat keluarga\n\nFoto nampan itu juga bukti kalau ada yang tertukar.",
-   "v": 4,
-   "pillar": "education",
-   "hook": "masalah",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-28",
-   "guide": true,
-   "at": 17,
-   "images": [
-    "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W10_3.jpg",
-    "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W10_2.jpg",
-    "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W19_5.jpg",
-    "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N18_4.jpg"
    ],
    "concept": "kontrol"
   },
@@ -9254,223 +9217,37 @@
   },
   {
    "slug": "t-20261226-5-pesan-perkenalan-dua-keluarga",
-   "text": "Dua keluarga yang belum pernah bertemu sering canggung di lamaran, dan pembicaraan baru mengalir setelah setengah acara. Kirim pesan ini ke orang tua kedua pihak seminggu sebelumnya (simpan):\n\n\"Pak/Bu [nama], ini nomor [nama pihak lain]. Boleh saling menyapa dulu? Biar waktu bertemu nanti sudah terasa akrab.\"",
+   "text": "Dua keluarga yang belum pernah bertemu sering canggung di lamaran, dan pembicaraan baru mengalir setelah setengah acara. Kirim pesan ini ke orang tua masing-masing seminggu sebelumnya (simpan):\n\n\"Pa, Ma, ini nomor [orang tua pasangan]. Boleh saling menyapa dulu? Biar waktu bertemu nanti sudah terasa akrab.\"",
    "v": 4,
    "concept": "kontrol",
    "hook": "masalah",
    "cta": "none",
    "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-26",
+   "for_date": "2026-12-28",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W10_4.jpg"
   },
   {
-   "slug": "t-20261226-6-kunci-harga-bendahara-acara",
-   "text": "Budget resepsi sering berantakan karena angka tersebar di chat tiga orang. Satu lembar cukup: semua pos biaya, siapa membayar apa, serta batas waktunya. Kirim ke Papa dan Mama sebelum Desember habis.\n\nDP 40% di TAMO mengunci tanggal dan harga. WA di link bio ya.\n\nPos biaya apa yang paling sering terlewat di daftar kalian?",
-   "v": 4,
-   "concept": "kunci_harga",
-   "hook": "masalah",
-   "cta": "soft",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-26",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/PRO_c.jpg"
-  },
-  {
-   "slug": "t-20261227-1-bunga-meja-segar-atau-buatan",
-   "text": "Bunga meja: bunga segar, atau bunga buatan yang awet?\n\nSegar: wangi dan terlihat hidup di foto, tapi harus dipesan mendekati hari-H dan layu kalau acaranya panjang.\nBuatan: aman dari jauh hari dan tahan seharian, tapi sebagian orang tua merasa kurang hidup.\n\nKalian dulu pilih yang mana, dan kenapa?",
-   "v": 4,
-   "concept": "dua_pilihan",
-   "hook": "pilihan",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-27",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O05_s02.jpg"
-  },
-  {
-   "slug": "t-20261227-2-pesan-bus-rombongan-luar-kota",
-   "text": "Rombongan keluarga dari luar kota sering sampai lebih awal atau nyasar, lalu panitia sibuk menelepon satu per satu. Kirim pesan ini ke koordinator rombongan H-3 (simpan):\n\n\"Om/Tante [nama], titik jemput [lokasi] jam [__]. Tiba di lokasi acara kira-kira jam [__]. Satu nomor panitia untuk dihubungi: [nama, nomor]. Mohon kabari jumlah orang paling lambat [tanggal].\"\n\nSatu nomor saja, biar tidak ada tiga jawaban berbeda.",
-   "v": 4,
-   "concept": "kontrol",
-   "hook": "masalah",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-27",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N04_4.jpg"
-  },
-  {
-   "slug": "t-20261227-3-foto-pengantin-sebelum-atau-sesudah-resepsi",
-   "text": "Sesi foto pengantin berdua: sebelum resepsi dimulai, atau sesudahnya?\n\nSebelum: riasan masih segar dan belum ada tamu yang menunggu, tapi harus bangun dan siap lebih pagi.\nSesudah: tamu sudah selesai disapa dan suasana lebih santai, tapi riasan dan tenaga sudah terpakai seharian.\n\nWaktu itu kalian ambil foto kapan?",
-   "v": 4,
-   "concept": "dua_pilihan",
-   "hook": "pilihan",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-27",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W17_2.jpg"
-  },
-  {
-   "slug": "t-20261227-4-berangkat-rombongan-atau-sendiri",
-   "text": "Menuju lokasi acara: berangkat bareng satu rombongan, atau datang sendiri-sendiri?\n\nSatu rombongan: tiba serempak dan tidak ada yang nyasar, tapi harus menunggu yang paling lama bersiap.\nSendiri-sendiri: jam berangkat fleksibel, tapi ada yang telat dan baris keluarga tidak lengkap saat foto.\n\nDi keluargamu biasanya yang mana?",
-   "v": 4,
-   "concept": "dua_pilihan",
-   "hook": "pilihan",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-27",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O05_s04.jpg"
-  },
-  {
-   "slug": "t-20261227-5-pengiring-teman-dekat-atau-saudara",
-   "text": "Pengiring pengantin: dipilih dari teman dekat, atau dari saudara sendiri?\n\nTeman dekat: akrab, kompak saat gladi, dan seru difoto, tapi sebagian keluarga bisa merasa terlewat.\nSaudara: keluarga merasa dilibatkan, tapi tidak semua nyaman tampil di depan banyak tamu.\n\nWaktu itu kalian pilih yang mana?",
-   "v": 4,
-   "concept": "dua_pilihan",
-   "hook": "pilihan",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-27",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W16s6.jpg"
-  },
-  {
-   "slug": "t-20261227-6-pesan-tim-dekor-bongkar",
-   "text": "Dekor selesai dipuji tamu, tapi soal bongkar sering baru dibahas setelah acara bubar, lalu keluarga bingung siapa yang menunggu. Kirim pesan ini ke tim dekor H-5 (simpan):\n\n\"Halo kak [nama], untuk hari [tanggal]: tim kami masuk jam [__]. Bongkar mulai setelah [acara selesai/jam __]. Barang keluarga yang dibawa pulang: [daftar]. Penanggung jawab di lokasi: [nama, nomor].\"\n\nTulis barang yang harus ikut pulang, biar tidak ada yang tertinggal.",
-   "v": 4,
-   "concept": "kontrol",
-   "hook": "masalah",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-27",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N13_2.jpg"
-  },
-  {
-   "slug": "t-20261228-1-mua-ke-rumah-atau-datang-ke-salon",
-   "text": "Rias pengantin di hari-H: MUA datang ke rumah, atau pengantin berangkat ke tempat rias?\n\nMUA ke rumah: bangun dan siap-siap di kamar sendiri, tapi rumah ramai keluarga dan jadwal sering terganggu.\nKe tempat rias: fokus dan tenang, tapi harus berangkat pagi sekali dan membawa semua perlengkapan.\n\nWaktu itu kalian pilih yang mana?",
-   "v": 4,
-   "concept": "dua_pilihan",
-   "hook": "pilihan",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-28",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N07_2.jpg"
-  },
-  {
-   "slug": "t-20261228-2-kunci-harga-siapa-menghubungi-gedung",
-   "text": "Dua keluarga sudah cocok soal konsep, tapi tidak ada yang mau menghubungi gedung duluan karena sungkan. Tunjuk satu orang saja yang bertanya, dan siapkan tiga hal: perkiraan tamu, bulan acara, dan jam survei.\n\nBegitu tanggalnya ada, DP 40% mengunci tanggal dan harga. Kabari kami lewat WA di link bio.\n\nDi keluargamu, siapa yang paling pas ditunjuk?",
+   "slug": "t-20261230-6-kunci-harga-bandingkan-penawaran",
+   "text": "Dua penawaran gedung bisa tampak sama murahnya, padahal rincian di dalamnya berbeda. Tulis di satu lembar sebelum memutuskan: yang sudah termasuk, lama pemakaian ruangan, dan syarat membawa vendor.\n\nDi TAMO bebas bawa dekor dan vendor sendiri. Pricelist lengkap lewat WA di link bio, dan DP 40% mengunci tanggal dan harga.\n\nHal pertama apa yang kamu cek saat membandingkan penawaran?",
    "v": 4,
    "concept": "kunci_harga",
    "hook": "masalah",
    "cta": "soft",
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-28",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TCF_1.jpg"
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N18_4.jpg"
   },
   {
-   "slug": "t-20261228-3-penerima-tamu-keluarga-atau-petugas",
-   "text": "Penerima tamu di pintu masuk: keluarga sendiri, atau petugas khusus?\n\nKeluarga sendiri: kenal wajah tamu dan bisa menyapa hangat, tapi mereka jadi tidak sempat duduk dan menikmati acara.\nPetugas khusus: alurnya rapi dan keluarga bebas bergerak, tapi mereka belum tentu mengenali tamu sepuh.\n\nWaktu itu kalian pilih yang mana?",
+   "slug": "v2-20261224-3-pesan-jangan-unggah-dulu",
+   "text": "Foto pengantin yang bocor di story sebelum resepsi bikin momen masuk pengantin kehilangan kejutannya. H-1, kirim pesan ini ke grup keluarga (simpan):\n\n\"Halo keluarga, besok kami mohon bantuannya: foto dan video pengantin jangan diunggah ke story maupun medsos sampai pengantin masuk ke resepsi, sekitar jam [__]. Foto kalian sendiri silakan, asal pengantinnya nggak ikut kelihatan. Terima kasih sudah menjaga kejutannya!\"\n\nTunjuk seorang kerabat buat mengingatkan sekali lagi di grup paginya.",
    "v": 4,
-   "concept": "dua_pilihan",
-   "hook": "pilihan",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-28",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W20_1.jpg"
-  },
-  {
-   "slug": "t-20261228-4-pesan-pemegang-tas-pengantin",
-   "text": "Ponsel pengantin berdering terus sepanjang resepsi, dan tidak ada yang tahu telepon mana yang penting. Kirim pesan ini ke sepupu yang dipercaya (simpan):\n\n\"Halo [nama], tolong pegang tas kecil [nama pengantin] dari jam [__]. Isinya ponsel, tisu, dan [__]. Telepon penting dicatat, lalu kabari saat jeda foto.\"\n\nTulis dua nama orang yang boleh langsung diteruskan teleponnya.",
-   "v": 4,
-   "concept": "kontrol",
+   "pillar": "education",
    "hook": "masalah",
    "cta": "none",
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-28",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TCA_2.jpg"
-  },
-  {
-   "slug": "t-20261228-5-rundown-cetak-atau-file-grup",
-   "text": "Rundown acara dibagikan ke keluarga inti: dicetak satu lembar, atau cukup file di grup chat?\n\nDicetak: dibawa dan dilihat sekilas tanpa buka ponsel, tapi kalau jam berubah harus cetak ulang.\nFile di grup: gampang diperbarui, tapi sering tenggelam di antara ratusan chat lain.\n\nDi keluargamu dibagikan lewat yang mana?",
-   "v": 4,
-   "concept": "dua_pilihan",
-   "hook": "pilihan",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-28",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O15_s04.jpg"
-  },
-  {
-   "slug": "t-20261228-6-pesan-terima-kasih-sesudah-acara",
-   "text": "Ucapan terima kasih setelah acara sering terkirim terlambat, atau berupa pesan salinan yang sama untuk semua orang. Kirim pesan ini maksimal H+2 (simpan):\n\n\"Terima kasih, [Om/Tante/nama], sudah datang dan menemani hari kami. Kami senang sekali [satu hal spesifik, misalnya: Om sempat berfoto dengan Opa]. Sampai bertemu lagi di acara keluarga berikutnya.\"\n\nGanti satu kalimat spesifik untuk tiap kelompok tamu.",
-   "v": 4,
-   "concept": "kontrol",
-   "hook": "masalah",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-28",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TEA_3.jpg"
-  },
-  {
-   "slug": "t-20261228-7-kue-satu-besar-atau-beberapa-kecil",
-   "text": "Kue pengantin: satu kue tingkat besar untuk dipotong bersama, atau beberapa kue kecil yang bisa diambil tamu sendiri?\n\nSatu kue besar: fotonya megah, tapi tamu harus menunggu giliran dipotong.\nBeberapa kue kecil: tamu langsung kebagian, tapi momen potong kuenya lebih sederhana.\n\nKalian pilih yang mana, dan kenapa?",
-   "v": 4,
-   "concept": "dua_pilihan",
-   "hook": "pilihan",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-28",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O28_s03.jpg"
-  },
-  {
-   "slug": "t-20261229-1-warna-satu-dominan-atau-dua",
-   "text": "Warna acara: satu warna dominan, atau dua warna yang dipadukan?\n\nSatu warna: foto terlihat rapi dan seragam, tapi gampang terasa monoton.\nDua warna: lebih hidup dan ada ruang buat selera dua keluarga, tapi perlu dijaga supaya tidak ramai.\n\nKalian condong ke mana, dan kenapa?",
-   "v": 4,
-   "concept": "dua_pilihan",
-   "hook": "pilihan",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-29",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/E01_s01.jpg"
-  },
-  {
-   "slug": "t-20261229-2-penutup-foto-bersama-atau-bubar",
-   "text": "Penutup acara: tamu pulang sendiri-sendiri, atau ditutup foto bersama?\n\nPulang sendiri: tamu bebas pamit kapan saja, tapi pengantin sering tidak sempat berfoto dengan semuanya.\nFoto bersama: semua kebagian momen penutup, tapi tamu harus menunggu beberapa menit lagi.\n\nDi acara yang pernah kalian datangi, mana yang paling berkesan?",
-   "v": 4,
-   "concept": "dua_pilihan",
-   "hook": "pilihan",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-29",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W19_6.jpg"
-  },
-  {
-   "slug": "t-20261229-3-keluarga-inti-datang-awal-atau-bareng",
-   "text": "Keluarga inti di hari acara: datang satu jam lebih awal, atau tiba bersamaan dengan tamu?\n\nLebih awal: sempat foto keluarga dengan tenang dan cek persiapan, tapi harus bangun dan berangkat lebih pagi.\nBersamaan dengan tamu: lebih santai di rumah, tapi foto dan persiapan jadi terburu-buru.\n\nKeluarga kalian pilih yang mana?",
-   "v": 4,
-   "concept": "dua_pilihan",
-   "hook": "pilihan",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-29",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/LM3.jpg"
-  },
-  {
-   "slug": "t-20261229-4-bahasa-undangan-formal-atau-santai",
-   "text": "Kalimat di undangan: formal baku, atau santai seperti ngobrol?\n\nFormal: terasa hormat untuk keluarga besar dan relasi orang tua, tapi kadang terasa kaku untuk teman sebaya.\nSantai: hangat dan terasa pribadi, tapi sebagian sesepuh mungkin menganggapnya kurang sopan.\n\nKalian pilih yang mana, dan kenapa?",
-   "v": 4,
-   "concept": "dua_pilihan",
-   "hook": "pilihan",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-29",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/IVO_1.jpg"
-  },
-  {
-   "slug": "t-20261229-5-pesan-jam-mulai-sebenarnya",
-   "text": "Tamu sering datang mepet karena jam di undangan dianggap jam karet, lalu kursi depan masih kosong dan keluarga cemas. Kirim pesan ini ke grup keluarga dua hari sebelumnya (simpan):\n\n\"Acara inti mulai pukul [jam] tepat. Mohon sudah duduk 15 menit sebelumnya ya. Terima kasih sudah membantu mengabari tamu masing-masing.\"",
-   "v": 4,
-   "concept": "kontrol",
-   "hook": "masalah",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-29",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N16_1.jpg"
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O26_s03.jpg",
+   "concept": "kontrol"
   },
   {
    "slug": "t-20261229-6-pesan-pembawa-baki-seserahan",
@@ -9484,59 +9261,77 @@
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TCC_1.jpg"
   },
   {
-   "slug": "t-20261229-7-kunci-harga-rapat-keluarga-tanggal",
-   "text": "Panitia keluarga biasanya kewalahan di minggu-minggu terakhir, karena semua keputusan menumpuk pada seorang kakak atau sepupu: ruangan, jumlah undangan, sampai urusan kursi untuk Opa dan Oma.\n\nSatu keputusan bisa dicoret lebih awal: DP 40% mengunci tanggal dan harga. Detail lewat WA di link bio.\n\nKeputusan apa yang sering menumpuk di keluarga kalian?",
+   "slug": "t-20261228-2-kunci-harga-siapa-menghubungi-gedung",
+   "text": "Dua keluarga sudah cocok soal konsep, tapi tidak ada yang mau menghubungi gedung duluan karena sungkan. Tunjuk satu orang saja yang bertanya, dan siapkan tiga hal: perkiraan tamu, bulan acara, dan jam survei.\n\nBegitu tanggalnya ada, DP 40% mengunci tanggal dan harga. Kabari kami lewat WA di link bio.\n\nDi keluargamu, siapa yang paling pas ditunjuk?",
    "v": 4,
    "concept": "kunci_harga",
    "hook": "masalah",
    "cta": "soft",
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-29",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/LM1.jpg"
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TCF_1.jpg"
   },
   {
-   "slug": "t-20261230-1-tanggal-cantik-atau-biasa",
-   "text": "Tanggal acara: pilih tanggal favorit yang diincar banyak orang, atau tanggal biasa yang lebih longgar?\n\nTanggal favorit: mudah diingat tamu dan enak buat cerita, tapi biasanya lebih cepat diincar gedung dan vendor lain.\nTanggal biasa: pilihan jam dan vendor cenderung lebih leluasa, tapi tamu perlu diingatkan lebih awal.\n\nKeluarga kalian condong ke mana, dan kenapa?",
+   "slug": "v2-20261224-2-pengiring-masuk-berpasangan",
+   "text": "Pengiring pengantin sering masuk berbarengan, lalu menumpuk di depan panggung, bingung berdiri di mana. Padahal mereka yang mengawali momen masuk pengantin.\n\nAtur begini:\n• Masuk berpasangan, jarak empat ketukan lagu\n• Pasangan pertama jalan paling pelan\n• Posisi berdiri ditandai, sisi tiap pihak disepakati\n• Sesudah pengantin sampai, pengiring langsung ke kursinya\n• Latihan sekali di lokasi dengan lagu yang sama\n\nPengiring yang tahu posisinya bikin foto panggung rapi.",
    "v": 4,
-   "concept": "dua_pilihan",
-   "hook": "pilihan",
+   "pillar": "education",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-29",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N07_2.jpg",
+   "concept": "kontrol"
+  },
+  {
+   "slug": "flag-20261225-nampan-sangjit",
+   "text": "Nampan sangjit sering jadi drama kecil: ada yang ketinggalan di mobil, ada yang dibalas terlalu banyak. Pegangan sederhananya (simpan):\n\n• Foto tiap nampan di rumah, kirim ke grup pihak pria\n• Hitung ulang di parkiran sebelum masuk\n• Bawa masuk berurutan, satu kerabat satu nampan\n• Pihak wanita siapkan meja kosong dan satu penerima\n• Isi yang dibalas disepakati dua ibu sebelumnya, mengikuti adat keluarga\n\nFoto nampan itu juga bukti kalau ada yang tertukar.",
+   "v": 4,
+   "pillar": "education",
+   "hook": "masalah",
    "cta": "none",
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-30",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/G08_2.jpg"
+   "images": [
+    "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O05_s03.jpg",
+    "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/M14_2.jpg",
+    "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W10_2.jpg"
+   ],
+   "concept": "kontrol",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O05_s03.jpg"
   },
   {
-   "slug": "t-20261230-2-hidangan-lamaran-tuan-rumah-atau-bawa",
-   "text": "Hidangan lamaran di rumah: tuan rumah menyiapkan semuanya, atau tiap keluarga membawa satu hidangan?\n\nTuan rumah menyiapkan: rasa dan penyajian seragam, tapi kerja dan biayanya menumpuk di satu keluarga.\nTiap keluarga membawa: beban terbagi dan meja jadi beragam, tapi perlu daftar supaya tidak ada yang kembar.\n\nKeluarga kalian pilih yang mana?",
+   "slug": "t-20261230-7-kunci-harga-siapa-transfer-dp",
+   "text": "Dua pihak keluarga sepakat berbagi biaya sewa gedung, tapi tidak ada yang tahu siapa yang transfer DP dan siapa yang menyimpan bukti. Sepakati dulu satu orang yang memegang pembayaran, lalu catat porsi tiap pihak di satu lembar.\n\nHarga naik 10% mulai 1 Januari, dan DP 40% mengunci tanggal dan harga. Info lengkap lewat WA di link bio.\n\nDi keluargamu, biaya gedung biasanya dibagi berdua atau ditanggung satu pihak?",
    "v": 4,
-   "concept": "dua_pilihan",
-   "hook": "pilihan",
-   "cta": "none",
+   "concept": "kunci_harga",
+   "hook": "masalah",
+   "cta": "soft",
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-30",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/ENG_F.jpg"
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W19_5.jpg"
   },
   {
-   "slug": "t-20261230-3-kado-dibuka-langsung-atau-di-rumah",
-   "text": "Kado dari tamu: dibuka langsung di acara, atau dibawa pulang dan dibuka di rumah?\n\nDibuka di acara: tamu melihat kadonya dihargai, tapi waktu pengantin tersita dan acara bisa molor.\nDibuka di rumah: acara tetap sesuai jadwal dan kado terdata rapi, tapi tamu tidak melihat reaksinya.\n\nKalian pilih yang mana?",
-   "v": 4,
-   "concept": "dua_pilihan",
-   "hook": "pilihan",
-   "cta": "none",
-   "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-30",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N11_2.jpg"
-  },
-  {
-   "slug": "t-20261230-4-pesan-daftar-barang-pengantin-h1",
-   "text": "Tas rias, sepatu cadangan, dan charger pengantin sering terpisah di beberapa mobil, lalu dicari-cari menjelang acara. Kirim pesan ini ke satu saudara H-1 (simpan):\n\n\"[Nama], kamu pegang tas pengantin ya. Isinya: [sepatu cadangan, charger, tisu, peniti, obat pribadi]. Letakkan di mobil [nomor] dan bawa ke ruang rias pukul [jam].\"\n\nSatu tas, satu penanggung jawab: lebih mudah daripada menelepon tiga orang.",
+   "slug": "t-20261231-6-pesan-daftar-foto-keluarga-fotografer",
+   "text": "Sesi foto keluarga sering molor karena fotografer tidak tahu siapa yang harus berfoto dengan siapa, dan tante-om jadi dicari keliling ruangan. Kirim pesan ini ke fotografer H-3 (simpan):\n\n\"Kak [nama], ini urutan foto keluarga: 1) pengantin + orang tua, 2) + saudara kandung, 3) + keluarga besar [pihak]. Koordinator yang memanggil: [nama, nomor].\"\n\nTunjuk satu koordinator yang kenal semua wajah keluarga.",
    "v": 4,
    "concept": "kontrol",
    "hook": "masalah",
    "cta": "none",
    "topic_tag": "Wedding Threads",
    "for_date": "2026-12-30",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/PRO_a.jpg"
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/M18_1.jpg"
+  },
+  {
+   "slug": "p-20261231-hari-terakhir-harga-lama",
+   "text": "Hari ini hari terakhir harga lama di TAMO, besok naik 10%. DP 40% mengunci tanggal dan harga.\n\nTinggal salin, lalu kirim ke WA di link bio:\n\n\"Halo TAMO, saya mau tanya untuk [lamaran/sangjit/nikah], [bulan], sekitar [jumlah] orang. Bisa bantu cek?\"\n\nOrang tua sudah setuju, atau masih dirembuk berdua?",
+   "v": 4,
+   "concept": "kunci_harga",
+   "hook": "masalah",
+   "cta": "soft",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2026-12-31",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O27_s05.jpg"
   },
   {
    "slug": "t-20261230-5-pesan-pelunasan-vendor-h3",
@@ -9546,107 +9341,74 @@
    "hook": "masalah",
    "cta": "none",
    "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-30",
+   "for_date": "2026-12-31",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N06_1.jpg"
   },
   {
-   "slug": "t-20261230-6-kunci-harga-bandingkan-penawaran",
-   "text": "Dua penawaran gedung bisa tampak sama murahnya, padahal rincian di dalamnya berbeda. Tulis di satu lembar sebelum memutuskan: yang sudah termasuk, lama pemakaian ruangan, dan syarat membawa vendor.\n\nDi TAMO bebas bawa dekor dan vendor sendiri. Pricelist lengkap lewat WA di link bio, dan DP 40% mengunci tanggal dan harga.\n\nHal pertama apa yang kamu cek saat membandingkan penawaran?",
+   "slug": "t-20261231-2-pesan-mc-nama-sesepuh",
+   "text": "MC sering salah menyebut nama atau gelar sesepuh keluarga, dan yang bersangkutan terlihat canggung di depan banyak tamu. Kirim pesan ini ke MC seminggu sebelumnya (simpan):\n\n\"Halo kak [nama MC], ini daftar nama yang akan disebut di acara: [nama lengkap + sebutan, mis. Opa Hendra]. Cara bacanya: [__]. Mohon dicek, dan kabari kalau ada yang kurang pas.\"\n\nTulis cara baca nama yang jarang didengar, biar MC tidak menebak.",
    "v": 4,
-   "concept": "kunci_harga",
+   "concept": "kontrol",
    "hook": "masalah",
-   "cta": "soft",
+   "cta": "none",
    "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-30",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N18_3.jpg"
+   "for_date": "2026-12-31",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N11_4.jpg"
   },
   {
-   "slug": "t-20261230-7-kunci-harga-siapa-transfer-dp",
-   "text": "Dua pihak keluarga sepakat berbagi biaya sewa gedung, tapi tidak ada yang tahu siapa yang transfer DP dan siapa yang menyimpan bukti. Sepakati dulu satu orang yang memegang pembayaran, lalu catat porsi tiap pihak di satu lembar.\n\nDP 40% mengunci tanggal dan harga. Info lengkap lewat WA di link bio.\n\nDi keluargamu, biaya gedung biasanya dibagi berdua atau ditanggung satu pihak?",
+   "slug": "t-20261228-4-pesan-pemegang-tas-pengantin",
+   "text": "Ponsel pengantin berdering terus sepanjang resepsi, dan tidak ada yang tahu telepon mana yang penting. Kirim pesan ini ke sepupu yang dipercaya (simpan):\n\n\"Halo [nama], tolong pegang tas kecil [nama pengantin] dari jam [__]. Isinya ponsel, tisu, dan [__]. Telepon penting dicatat, lalu kabari saat jeda foto.\"\n\nTulis juga dua nama yang teleponnya harus langsung disambungkan ke pengantin.",
    "v": 4,
-   "concept": "kunci_harga",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-01",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TCA_2.jpg"
+  },
+  {
+   "slug": "p-20270101-lima-pertanyaan-waktu-survei",
+   "text": "Waktu survei gedung, orang sering menilai dekor acara sebelumnya. Dekor itu dibongkar malamnya juga.\n\nTanyakan lima poin ini di tempat (simpan):\n• Muat berapa kalau semua tamu duduk\n• Boleh bawa vendor sendiri atau tidak\n• Parkirnya cukup untuk berapa mobil\n• Kalau hujan, tamu lewat mana\n• Siapa penanggung jawab saat acara\n\nDi TAMO bebas bawa dekor dan vendor sendiri. Survei dengan janji dulu lewat WA di link bio.\n\nSejauh ini sudah lihat berapa tempat?",
+   "v": 4,
+   "concept": "pilih_venue",
    "hook": "masalah",
    "cta": "soft",
    "topic_tag": "Wedding Threads",
-   "for_date": "2026-12-30",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W19_5.jpg"
+   "for_date": "2027-01-01",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W20_1.jpg"
   },
- {
-  "slug": "t-20261231-1-album-cetak-atau-digital",
-  "text": "Hasil foto pernikahan: dicetak jadi album, atau disimpan digital saja?\n\nAlbum cetak: bisa dibuka bareng orang tua dan opa oma tanpa ponsel, tapi butuh ruang simpan dan biaya tambahan.\nDigital: gampang dibagikan ke keluarga di luar kota, tapi file sering terlupa di folder.\n\nKalian dulu pilih yang mana, dan kenapa?",
-  "v": 4,
-  "concept": "dua_pilihan",
-  "hook": "pilihan",
-  "cta": "none",
-  "topic_tag": "Wedding Threads",
-  "for_date": "2026-12-31",
-  "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/IVO_2.jpg"
- },
- {
-  "slug": "t-20261231-2-pesan-mc-nama-sesepuh",
-  "text": "MC sering salah menyebut nama atau gelar sesepuh keluarga, dan yang bersangkutan terlihat canggung di depan banyak tamu. Kirim pesan ini ke MC seminggu sebelumnya (simpan):\n\n\"Halo kak [nama MC], ini daftar nama yang akan disebut di acara: [nama lengkap + sebutan, mis. Opa Hendra]. Cara bacanya: [__]. Mohon dicek, dan kabari kalau ada yang kurang pas.\"\n\nTulis cara baca nama yang jarang didengar, biar MC tidak menebak.",
-  "v": 4,
-  "concept": "kontrol",
-  "hook": "masalah",
-  "cta": "none",
-  "topic_tag": "Wedding Threads",
-  "for_date": "2026-12-31",
-  "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N11_4.jpg"
- },
- {
-  "slug": "t-20261231-3-souvenir-pakai-atau-makanan",
-  "text": "Souvenir untuk tamu: barang yang bisa dipakai, atau makanan kecil yang langsung dinikmati?\n\nBarang pakai: awet dan jadi kenangan, tapi sebagian tamu menaruhnya begitu saja di rumah.\nMakanan kecil: cepat habis dan tamu senang, tapi tidak ada yang tersimpan sebagai kenangan.\n\nKalau kalian yang jadi tamu, lebih suka menerima yang mana?",
-  "v": 4,
-  "concept": "dua_pilihan",
-  "hook": "pilihan",
-  "cta": "none",
-  "topic_tag": "Wedding Threads",
-  "for_date": "2026-12-31",
-  "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/PRO_d.jpg"
- },
- {
-  "slug": "t-20261231-4-kunci-harga-kertas-pilihan-keluarga",
-  "text": "Rapat keluarga buntu karena usulan beda-beda? Coba bagikan secarik kertas: tiap orang menulis satu pilihan, lalu dibuka bersamaan. Suara yang paling banyak sama jadi bahan keputusan.\n\nSoal gedung, di TAMO: DP 40% mengunci tanggal dan harga. Info lengkapnya WA di link bio.\n\nBiasanya di keluarga kalian, siapa yang paling susah diajak sepakat?",
-  "v": 4,
-  "concept": "kunci_harga",
-  "hook": "masalah",
-  "cta": "soft",
-  "topic_tag": "Wedding Threads",
-  "for_date": "2026-12-31",
-  "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N16_3.jpg"
- },
- {
-  "slug": "t-20261231-5-tamu-luar-kota-hotel-atau-rumah-saudara",
-  "text": "Keluarga yang datang dari luar kota: menginap di hotel, atau diinapkan di rumah saudara?\n\nHotel: tamu leluasa dan tuan rumah tidak repot menyiapkan kamar, tapi biayanya perlu dihitung.\nRumah saudara: suasananya akrab dan bisa ngobrol sampai malam, tapi rumah jadi ramai dan antrean kamar mandi panjang.\n\nKeluarga kalian biasanya pilih yang mana?",
-  "v": 4,
-  "concept": "dua_pilihan",
-  "hook": "pilihan",
-  "cta": "none",
-  "topic_tag": "Wedding Threads",
-  "for_date": "2026-12-31",
-  "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/M18_1.jpg"
- },
- {
-  "slug": "t-20261231-6-pesan-daftar-foto-keluarga-fotografer",
-  "text": "Sesi foto keluarga sering molor karena fotografer tidak tahu siapa yang harus berfoto dengan siapa, dan tante-om jadi dicari keliling ruangan. Kirim pesan ini ke fotografer H-3 (simpan):\n\n\"Kak [nama], ini urutan foto keluarga: 1) pengantin + orang tua, 2) + saudara kandung, 3) + keluarga besar [pihak]. Koordinator yang memanggil: [nama, nomor].\"\n\nTunjuk satu koordinator yang kenal semua wajah keluarga.",
-  "v": 4,
-  "concept": "kontrol",
-  "hook": "masalah",
-  "cta": "none",
-  "topic_tag": "Wedding Threads",
-  "for_date": "2026-12-31",
-  "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W16P2.jpg"
- },
- {
-  "slug": "t-20261231-7-ponsel-tamu-bebas-atau-simpan-saat-prosesi",
-  "text": "Ponsel tamu saat prosesi inti: bebas memotret dan merekam, atau diminta disimpan dulu?\n\nBebas: keluarga yang tidak sempat hadir tetap kebagian momennya, tapi layar ponsel bisa menghalangi pandangan dan fotografer.\nDisimpan dulu: tamu fokus melihat langsung, tapi sebagian tamu merasa tidak boleh mengabadikan momen.\n\nKalian condong ke yang mana, dan kenapa?",
-  "v": 4,
-  "concept": "dua_pilihan",
-  "hook": "pilihan",
-  "cta": "none",
-  "topic_tag": "Wedding Threads",
-  "for_date": "2026-12-31",
-  "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N01_4.jpg"
- }
+  {
+   "slug": "t-20261227-2-pesan-bus-rombongan-luar-kota",
+   "text": "Rombongan keluarga dari luar kota sering sampai lebih awal atau nyasar, lalu panitia sibuk menelepon satu per satu. Kirim pesan ini ke koordinator rombongan H-3 (simpan):\n\n\"Om/Tante [nama], titik jemput [lokasi] jam [__]. Tiba di lokasi acara kira-kira jam [__]. Satu nomor panitia untuk dihubungi: [nama, nomor]. Mohon kabari jumlah orang paling lambat [tanggal].\"\n\nSatu nomor saja, biar tidak ada tiga jawaban berbeda.",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-01",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N04_4.jpg"
+  },
+  {
+   "slug": "p-20270102-hitung-tamu-sebelum-cari-gedung",
+   "text": "Banyak keluarga jatuh cinta sama gedungnya dulu, baru menghitung tamu. Ujungnya daftar undangan yang dipotong.\n\nBalik urutannya. Hitung per kelompok:\n• Keluarga pihak pria\n• Keluarga pihak wanita\n• Relasi orang tua\n• Teman dan rekan kerja\n\nDua orang tua isi sendiri-sendiri dulu, baru digabung.\n\nTAMO muat 50-300 tamu di 3 lantai. Tanya ruang yang pas lewat WA di link bio.\n\nHitungan kalian sementara berapa, dan rencananya bulan apa?",
+   "v": 4,
+   "concept": "pilih_venue",
+   "hook": "masalah",
+   "cta": "soft",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-02",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O05_s05.jpg"
+  },
+  {
+   "slug": "t-20261229-5-pesan-jam-mulai-sebenarnya",
+   "text": "Tamu sering datang mepet karena jam di undangan dianggap jam karet, lalu kursi depan masih kosong dan keluarga cemas. Kirim pesan ini ke grup keluarga dua hari sebelumnya (simpan):\n\n\"Acara inti mulai pukul [jam] tepat. Mohon sudah duduk 15 menit sebelumnya ya. Terima kasih sudah membantu mengabari tamu masing-masing.\"",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-02",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N16_1.jpg"
+  }
  ]
 }

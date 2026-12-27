@@ -1,20 +1,15 @@
 {
  "concepts": {
-  "budget": 1,
-  "dua_pilihan": 4,
-  "hari_h": 1,
-  "vendor": 1,
+  "kontrol": 2,
+  "pilih_venue": 1,
+  "kunci_harga": 0,
+  "dua_pilihan": 0,
   "faq_wa": 0,
-  "kunci_harga": 1,
-  "pesan_salin": 1,
-  "kontrol": 4
+  "budget": 0,
+  "hari_h": 0,
+  "vendor": 0
  },
- "hooks": {
-  "insider": 2,
-  "masalah": 4,
-  "pilihan": 2,
-  "pertanyaan": 0
- },
+ "hooks": {},
  "history": [
   {
    "date": "2026-12-21",
@@ -137,5 +132,6 @@
    ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-26",
+ "note": "LEADS PLAN 27 Dec 2026: fixed mix until 31 Jan 2027 (rerank off): 2 kontrol + 1 pilih_venue a day. The price-lock posts to 31 Dec are already queued."
 }
