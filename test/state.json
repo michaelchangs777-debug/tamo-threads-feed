@@ -455,13 +455,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Dokumentasi: foto saja, atau ditambah video?"
+  },
+  "t-20261226-4-ganti-busana-dua-kali-atau-satu": {
+   "id": "18114171491632859",
+   "at": "2026-12-27 17:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhcrLM1GywG",
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "first": "Busana pengantin: ganti dua kali di tengah acara, atau cukup satu setelan sampai selesai?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-27 16:06 auto",
+ "last_run": "2026-12-27 17:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
