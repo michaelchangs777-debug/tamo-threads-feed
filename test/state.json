@@ -431,13 +431,21 @@
    "concept": "kontrol",
    "hook": "masalah",
    "first": "Prosesi masuk keluarga sering baru diatur lima menit sebelum pintu dibuka. Padahal barisan"
+  },
+  "t-20261226-1-tukar-cincin-terbuka-atau-privat": {
+   "id": "18488863378187965",
+   "at": "2026-12-27 09:49",
+   "permalink": "https://www.threads.com/@tamo.venue/post/Dhb5KRtAC_2",
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "first": "Tukar cincin: di depan semua tamu, atau privat bersama keluarga inti saja?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-27 09:06 auto",
+ "last_run": "2026-12-27 09:49 tick",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
