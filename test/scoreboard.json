@@ -744,8 +744,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 62,
-  "measured": "2026-12-27 21:06"
+  "age_h": 67,
+  "measured": "2026-12-28 02:12"
  },
  "v2-20261221-2-bunga-dada-keluarga-inti": {
   "id": "18137515345750767",
@@ -761,8 +761,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 60,
-  "measured": "2026-12-27 21:06"
+  "age_h": 65,
+  "measured": "2026-12-28 02:12"
  },
  "t-20261224-1-hiburan-band-atau-playlist": {
   "id": "18161585896530760",
@@ -778,8 +778,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 56,
-  "measured": "2026-12-27 21:06"
+  "age_h": 61,
+  "measured": "2026-12-28 02:12"
  },
  "t-20261224-2-pelaminan-duduk-atau-keliling": {
   "id": "18089160929358301",
@@ -795,8 +795,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 55,
-  "measured": "2026-12-27 21:06"
+  "age_h": 60,
+  "measured": "2026-12-28 02:12"
  },
  "t-20261224-3-faq-ac-acara-siang": {
   "id": "18134247514754139",
@@ -812,8 +812,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 52,
-  "measured": "2026-12-27 21:06"
+  "age_h": 57,
+  "measured": "2026-12-28 02:12"
  },
  "v2-20261222-1-pembagian-masakan-tante": {
   "id": "18659141704022813",
@@ -829,8 +829,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 38,
-  "measured": "2026-12-27 21:06"
+  "age_h": 43,
+  "measured": "2026-12-28 02:12"
  },
  "t-20261225-1-anak-kecil-ikut-resepsi": {
   "id": "18151194250587292",
@@ -846,8 +846,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 35,
-  "measured": "2026-12-27 21:06"
+  "age_h": 40,
+  "measured": "2026-12-28 02:12"
  },
  "t-20261225-2-buku-tamu-tulis-atau-qr": {
   "id": "17999645664074357",
@@ -863,8 +863,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 32,
-  "measured": "2026-12-27 21:06"
+  "age_h": 38,
+  "measured": "2026-12-28 02:12"
  },
  "t-20261225-3-dekor-pelaminan-adat-atau-modern": {
   "id": "17960848887276415",
@@ -880,8 +880,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 31,
-  "measured": "2026-12-27 21:06"
+  "age_h": 36,
+  "measured": "2026-12-28 02:12"
  },
  "t-20261225-4-daftar-tamu-dekat-atau-relasi": {
   "id": "18112328366262627",
@@ -897,8 +897,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 28,
-  "measured": "2026-12-27 21:06"
+  "age_h": 33,
+  "measured": "2026-12-28 02:12"
  },
  "v2-20261223-2-prosesi-masuk-keluarga": {
   "id": "18125884399989402",
@@ -914,7 +914,58 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
+  "age_h": 19,
+  "measured": "2026-12-28 02:12"
+ },
+ "t-20261226-1-tukar-cincin-terbuka-atau-privat": {
+  "id": "18488863378187965",
+  "at": "2026-12-27 09:49",
+  "permalink": "https://www.threads.com/@tamo.venue/post/Dhb5KRtAC_2",
+  "concept": "dua_pilihan",
+  "hook": "pilihan",
+  "first": "Tukar cincin: di depan semua tamu, atau privat bersama keluarga inti saja?",
+  "views": 22,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 16,
+  "measured": "2026-12-28 02:12"
+ },
+ "t-20261226-2-undangan-sesepuh-datang-atau-telepon": {
+  "id": "17873947758675344",
+  "at": "2026-12-27 12:32",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhcL0VvJWOf",
+  "concept": "dua_pilihan",
+  "hook": "pilihan",
+  "first": "Mengundang Opa dan Oma: datang langsung membawa undangan, atau cukup lewat telepon dan pes",
+  "views": 19,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
   "age_h": 14,
-  "measured": "2026-12-27 21:06"
+  "measured": "2026-12-28 02:12"
+ },
+ "t-20261226-3-dokumentasi-foto-saja-atau-video": {
+  "id": "18108946178562008",
+  "at": "2026-12-27 14:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhcWm3HlWGg",
+  "concept": "dua_pilihan",
+  "hook": "pilihan",
+  "first": "Dokumentasi: foto saja, atau ditambah video?",
+  "views": 14,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 12,
+  "measured": "2026-12-28 02:12"
  }
 }
