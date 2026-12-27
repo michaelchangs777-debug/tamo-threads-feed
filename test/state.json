@@ -423,13 +423,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Daftar tamu: undang yang dekat saja, atau semua relasi orang tua juga?"
+  },
+  "v2-20261223-2-prosesi-masuk-keluarga": {
+   "id": "18125884399989402",
+   "at": "2026-12-27 07:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/Dhbmf2EETND",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "Prosesi masuk keluarga sering baru diatur lima menit sebelum pintu dibuka. Padahal barisan"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-27 06:30 tick",
+ "last_run": "2026-12-27 07:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
