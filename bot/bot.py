@@ -62,12 +62,15 @@ def cfg_of(feed):
     return c
 
 
-# LEADS PLAN (owner approved 27 Dec 2026): when a post passes OFFER_VIEWS, TAMO adds ONE reply under it offering the free template
-# PDF on WhatsApp. At most one offer a day, one per post, never a link, wording rotates so replies are not identical.
-OFFER_VIEWS, OFFER_MAX_AGE_D = 1000, 7
-OFFERS = ["Mau semua template pesan acara dalam satu PDF? WA 'TEMPLATE' di link bio",
-          "Template pesan acara lainnya sudah kami rangkum dalam satu PDF. Chat 'TEMPLATE' lewat WA di link bio ya",
-          "Pesan siap salin dari sebelum lamaran sampai sesudah acara ada di satu PDF. WA 'TEMPLATE' di link bio, nanti kami kirim"]
+# LEADS PLAN (owner 27 Dec 2026: 300 views, "a text they can copy instead of a pdf"): when a post passes OFFER_VIEWS, TAMO adds ONE
+# reply with a short message to copy into WhatsApp. It carries Ref: TV-TH because pasting over the bio link's ready-made text would
+# lose the code, and TV-TH chats are the score. At most one a day, one per post, never a link, wording rotates.
+OFFER_VIEWS, OFFER_MAX_AGE_D = 300, 7
+OFFER_MARK = "Ref: TV-TH"
+_COPY = '"Halo TAMO, saya mau lihat tempatnya.\nAcara:\nBulan:\nJumlah tamu:\nRef: TV-TH"'
+OFFERS = ["Lagi cari venue di Surabaya? Salin ini, isi, lalu kirim ke WA di link bio:\n\n" + _COPY,
+          "Venue-nya belum ketemu? Boleh lihat TAMO dulu, di Citraland, Surabaya Barat. Salin dan kirim ke WA di link bio:\n\n" + _COPY,
+          "Masih membandingkan gedung di Surabaya? Di TAMO bebas bawa vendor sendiri, tanpa corkage fee. Salin ke WA di link bio:\n\n" + _COPY]
 
 
 def slot_minutes(n, slots=None):
@@ -169,7 +172,7 @@ def offer_step(feed, st):
     if not best: return log("offer: no new post over the line")
     p, n = st["posts"][best[0]], sum(1 for x in st["posts"].values() if x.get("offer_at"))
     convo = api(f"{p['id']}/conversation", fields="id,username,text", limit=100).get("data", [])
-    if any(x.get("username") == ME_NAME and "TEMPLATE" in (x.get("text") or "") for x in convo):  # live check: state can lag a run behind
+    if any(x.get("username") == ME_NAME and any(k in (x.get("text") or "") for k in (OFFER_MARK, "TEMPLATE")) for x in convo):  # live check: state can lag a run behind
         p["offer_at"] = p["at"]; return log(f"offer: {best[0]} already carries one")
     # stamped BEFORE publishing: a crash after Threads accepted the reply must never send the same offer twice
     p["offer_at"], p["offer_views"] = t.strftime("%Y-%m-%d %H:%M"), best[1]
@@ -370,6 +373,7 @@ def test():
     lk = [dict(slug="k", text="K", for_date="2026-12-15", concept="kunci_harga"), dict(slug="n", text="N", for_date="2026-12-16")]
     assert pick(lk, {}, set(), "2026-12-16")["slug"] == "n" and pick(lk, {}, set(), "2026-12-15")["slug"] == "k"   # price lock never a day late
     assert cfg_of({"config": {"paused": True, "test": {"paused": False}}})["paused"] and not cfg_of({"config": {"test": {}}})["paused"]  # kill switch
+    assert OFFER_VIEWS == 300 and all(OFFER_MARK in o and "link bio" in o for o in OFFERS)
     assert all(not RG.check(o) for o in OFFERS), [RG.check(o) for o in OFFERS]              # every offer passes the reply gate
     assert due_count(at(6, 59), 7) == 0 and due_count(at(7, 0), 7) == 1 and due_count(at(21, 5), 7) == 7
     q = [dict(slug="a", text="A\nx", for_date="2026-12-14"), dict(slug="b", text="B\nx", for_date="2026-12-15"),
