@@ -447,13 +447,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Mengundang Opa dan Oma: datang langsung membawa undangan, atau cukup lewat telepon dan pes"
+  },
+  "t-20261226-3-dokumentasi-foto-saja-atau-video": {
+   "id": "18108946178562008",
+   "at": "2026-12-27 14:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhcWm3HlWGg",
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "first": "Dokumentasi: foto saja, atau ditambah video?"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-27 13:06 auto",
+ "last_run": "2026-12-27 14:07 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
