@@ -439,13 +439,21 @@
    "concept": "dua_pilihan",
    "hook": "pilihan",
    "first": "Tukar cincin: di depan semua tamu, atau privat bersama keluarga inti saja?"
+  },
+  "t-20261226-2-undangan-sesepuh-datang-atau-telepon": {
+   "id": "17873947758675344",
+   "at": "2026-12-27 12:32",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhcL0VvJWOf",
+   "concept": "dua_pilihan",
+   "hook": "pilihan",
+   "first": "Mengundang Opa dan Oma: datang langsung membawa undangan, atau cukup lewat telepon dan pes"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-27 12:06 auto",
+ "last_run": "2026-12-27 12:32 tick",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
