@@ -300,7 +300,7 @@ def summary_step(feed, st, alerts):
     out = [f"# TAMO Threads test, week to {t:%d %b %Y}", "",
            f"Posts: {len(posts_week)} (target {7 * int(cfg_of(feed)['per_day'])}). Views on measured posts: {views}. Replies from people: {others} ({1000 * others / max(1, views):.1f} per 1,000 views).",
            f"Comments that waited over 75 min for a reply: {len(late)}" + (f" ({sum('answered' in v for v in late)} answered later)" if late else ""), "",
-           "JUDGE BY CHATS: Threads chats and booked viewings are on the staff chat log, not here. Views only explain them.",
+           "THE SCORE IS TV-TH CHATS: they are on the staff chat log, not here. Views only explain them.",
            "Median views by type: " + (", ".join(f"{k} {med(v):g} ({len(v)} posts)" for k, v in sorted(groups.items(), key=lambda x: -med(x[1]))) or "none"),
            f"WhatsApp offers added under posts over {OFFER_VIEWS} views: {len(offers)}", "",
            "Top 3 (replies per view):", *map(line, top), "", "Worst 3:", *map(line, worst), "", "What changed:"]
