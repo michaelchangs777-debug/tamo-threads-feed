@@ -10,7 +10,8 @@ Only these facts may be claimed. Anything else is unknown: never guess, round or
 - Photoshoot / prewed bisa sewa per jam. Photoshoot: mulai 1 juta.
 - Hall full AC; acara siang tetap adem.
 - Parkir muat 100+ mobil, dengan valet gratis ("gratis" only in "valet gratis").
-- Bebas bawa dekor dan vendor sendiri (say "vendor", never "katering/catering" for this).
+- Sky garden ada di lantai 3.
+- Bebas bawa dekor dan vendor sendiri, tanpa corkage fee untuk vendor apa pun (say "vendor", never "katering/catering" for this).
 - Harga: wedding, lamaran, ulang tahun mulai 12 juta. Acara kantor / corporate mulai 5 juta.
 - Weekday masih banyak tanggal kosong; "acara weekday lebih hemat" (never a number, %, diskon or promo).
 - Survei: bisa lihat langsung setiap hari, dengan janji dulu lewat WA di link bio. Never a time of day.
