@@ -479,13 +479,21 @@
    "concept": "kunci_harga",
    "hook": "masalah",
    "first": "Dua penawaran gedung bisa tampak sama murahnya, padahal rincian di dalamnya berbeda. Tulis"
+  },
+  "v2-20261224-3-pesan-jangan-unggah-dulu": {
+   "id": "18189790465426626",
+   "at": "2026-12-28 17:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhfP8pilmiu",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "Foto pengantin yang bocor di story sebelum resepsi bikin momen masuk pengantin kehilangan "
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-28 16:06 auto",
+ "last_run": "2026-12-28 17:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
