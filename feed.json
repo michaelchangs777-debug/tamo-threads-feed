@@ -9409,6 +9409,17 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2027-01-02",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N16_1.jpg"
+  },
+  {
+   "slug": "t-20270102-3-pesan-info-acara-dipin-grup",
+   "text": "Grup keluarga besar penuh pertanyaan yang sama: \"acaranya jam berapa?\", \"pakai baju warna apa?\", padahal infonya sudah dikirim seminggu lalu dan tenggelam. Tulis satu pesan ini, lalu pin di grup (simpan):\n\n\"INFO ACARA [nama acara]\nHari/tanggal: [__]\nKumpul: pukul [__]\nAcara inti mulai: pukul [__]\nDress code: [warna/kain]\nLokasi: [pin lokasi]\nTanya jawab: ke [nama panitia], bukan ke pengantin\"\n\nKalau ada perubahan, edit pesan yang sama, jangan kirim pesan baru.",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-02",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/LM3.jpg"
   }
  ]
 }
