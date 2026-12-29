@@ -914,8 +914,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 62,
-  "measured": "2026-12-29 21:06"
+  "age_h": 70,
+  "measured": "2026-12-30 04:36"
  },
  "t-20261226-1-tukar-cincin-terbuka-atau-privat": {
   "id": "18488863378187965",
@@ -931,8 +931,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 59,
-  "measured": "2026-12-29 21:06"
+  "age_h": 67,
+  "measured": "2026-12-30 04:36"
  },
  "t-20261226-2-undangan-sesepuh-datang-atau-telepon": {
   "id": "17873947758675344",
@@ -948,8 +948,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 57,
-  "measured": "2026-12-29 21:06"
+  "age_h": 64,
+  "measured": "2026-12-30 04:36"
  },
  "t-20261226-3-dokumentasi-foto-saja-atau-video": {
   "id": "18108946178562008",
@@ -965,8 +965,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 55,
-  "measured": "2026-12-29 21:06"
+  "age_h": 63,
+  "measured": "2026-12-30 04:36"
  },
  "t-20261226-4-ganti-busana-dua-kali-atau-satu": {
   "id": "18114171491632859",
@@ -982,8 +982,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 52,
-  "measured": "2026-12-29 21:06"
+  "age_h": 60,
+  "measured": "2026-12-30 04:36"
  },
  "t-20261226-5-pesan-perkenalan-dua-keluarga": {
   "id": "18254205610313631",
@@ -992,15 +992,15 @@
   "concept": "kontrol",
   "hook": "masalah",
   "first": "Dua keluarga yang belum pernah bertemu sering canggung di lamaran, dan pembicaraan baru me",
-  "views": 181,
+  "views": 182,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 35,
-  "measured": "2026-12-29 21:06"
+  "age_h": 43,
+  "measured": "2026-12-30 04:36"
  },
  "t-20261230-6-kunci-harga-bandingkan-penawaran": {
   "id": "18085721363722240",
@@ -1009,15 +1009,15 @@
   "concept": "kunci_harga",
   "hook": "masalah",
   "first": "Dua penawaran gedung bisa tampak sama murahnya, padahal rincian di dalamnya berbeda. Tulis",
-  "views": 46,
+  "views": 48,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 31,
-  "measured": "2026-12-29 21:06"
+  "age_h": 39,
+  "measured": "2026-12-30 04:36"
  },
  "v2-20261224-3-pesan-jangan-unggah-dulu": {
   "id": "18189790465426626",
@@ -1029,14 +1029,48 @@
   "offer_at": "2026-12-29 17:06",
   "offer_views": 352,
   "offer_link": "https://www.threads.com/@tamo.venue/post/Dhh0v3QlIqo",
-  "views": 458,
+  "views": 476,
   "likes": 0,
   "replies": 1,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 28,
-  "measured": "2026-12-29 21:06"
+  "age_h": 36,
+  "measured": "2026-12-30 04:36"
+ },
+ "t-20261229-6-pesan-pembawa-baki-seserahan": {
+  "id": "18082898630439247",
+  "at": "2026-12-29 10:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhhEqE1FrTz",
+  "concept": "kontrol",
+  "hook": "masalah",
+  "first": "Saudara yang membawa baki seserahan sering baru tahu urutan jalannya di lokasi, lalu bingu",
+  "views": 181,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 19,
+  "measured": "2026-12-30 04:36"
+ },
+ "t-20261228-2-kunci-harga-siapa-menghubungi-gedung": {
+  "id": "18038737091862793",
+  "at": "2026-12-29 14:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhhgLEVlaCe",
+  "concept": "kunci_harga",
+  "hook": "masalah",
+  "first": "Dua keluarga sudah cocok soal konsep, tapi tidak ada yang mau menghubungi gedung duluan ka",
+  "views": 134,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 15,
+  "measured": "2026-12-30 04:36"
  }
 }
