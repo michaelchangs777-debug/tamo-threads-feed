@@ -487,13 +487,21 @@
    "concept": "kontrol",
    "hook": "masalah",
    "first": "Foto pengantin yang bocor di story sebelum resepsi bikin momen masuk pengantin kehilangan "
+  },
+  "t-20261229-6-pesan-pembawa-baki-seserahan": {
+   "id": "18082898630439247",
+   "at": "2026-12-29 10:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhhEqE1FrTz",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "Saudara yang membawa baki seserahan sering baru tahu urutan jalannya di lokasi, lalu bingu"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-29 09:06 auto",
+ "last_run": "2026-12-29 10:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
