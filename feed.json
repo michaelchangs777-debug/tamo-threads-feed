@@ -9420,6 +9420,39 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2027-01-02",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/LM3.jpg"
+  },
+  {
+   "slug": "t-20270103-1-pesan-oleh-oleh-tamu-sepuh",
+   "text": "Bingkisan untuk tamu sepuh sering tertukar karena kotaknya mirip semua, dan Opa pulang membawa milik orang lain. Kirim pesan ini ke sepupu penanggung jawab souvenir, H-2 (simpan):\n\n\"[Nama], tolong tempel stiker nama di tiap bingkisan sesepuh sesuai daftar di [catatan]. Serahkan langsung ke tangan beliau jam [__], bukan ditumpuk di meja penerima tamu.\"",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-03",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/ENG_F.jpg"
+  },
+  {
+   "slug": "p-20270103-catatan-sesudah-survei",
+   "text": "Setelah survei tiga gedung dalam satu hari, ingatan keluarga biasanya campur aduk. Sebelum pulang, kirim pesan ini ke grup keluarga (simpan):\n\n\"Catatan survei [nama gedung]: jumlah tamu yang muat [__], aturan vendor [__], parkir [__], yang kami suka [__], yang masih ditanyakan [__].\"\n\nDi TAMO bebas bawa vendor sendiri, tanpa corkage fee untuk vendor apa pun. Survei bisa setiap hari, janjian lewat WA di link bio.\n\nSejauh ini sudah survei berapa tempat?",
+   "v": 4,
+   "concept": "pilih_venue",
+   "hook": "pesan",
+   "cta": "soft",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-03",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N11_2.jpg"
+  },
+  {
+   "slug": "t-20270103-3-pesan-air-panas-teh-pai",
+   "text": "Air teh untuk teh pai sering sudah dingin saat giliran keluarga terakhir, karena tidak ada yang bertugas mengisi ulang teko. Kirim pesan ini ke satu sepupu, H-3 (simpan):\n\n\"[Nama], kamu pegang teko teh pai. Isi ulang air panas jam [__] dan [__], taruh di [lokasi], dan tanya [nama MC] kapan giliran berikutnya.\"\n\nSatu orang yang bertugas, jangan diserahkan ke \"siapa saja yang lewat\".",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-03",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O05_s01.jpg"
   }
  ]
 }
