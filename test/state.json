@@ -486,7 +486,10 @@
    "permalink": "https://www.threads.com/@tamo.venue/post/DhfP8pilmiu",
    "concept": "kontrol",
    "hook": "masalah",
-   "first": "Foto pengantin yang bocor di story sebelum resepsi bikin momen masuk pengantin kehilangan "
+   "first": "Foto pengantin yang bocor di story sebelum resepsi bikin momen masuk pengantin kehilangan ",
+   "offer_at": "2026-12-29 17:06",
+   "offer_views": 352,
+   "offer_link": "https://www.threads.com/@tamo.venue/post/Dhh0v3QlIqo"
   },
   "t-20261229-6-pesan-pembawa-baki-seserahan": {
    "id": "18082898630439247",
@@ -503,13 +506,21 @@
    "concept": "kunci_harga",
    "hook": "masalah",
    "first": "Dua keluarga sudah cocok soal konsep, tapi tidak ada yang mau menghubungi gedung duluan ka"
+  },
+  "v2-20261224-2-pengiring-masuk-berpasangan": {
+   "id": "18132871552852477",
+   "at": "2026-12-29 17:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/Dhh0uPZFO8X",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "Pengiring pengantin sering masuk berbarengan, lalu menumpuk di depan panggung, bingung ber"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-29 16:06 auto",
+ "last_run": "2026-12-29 17:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
