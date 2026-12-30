@@ -9453,6 +9453,39 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2027-01-03",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O05_s01.jpg"
+  },
+  {
+   "slug": "t-20270104-1-pesan-durasi-sambutan-wakil",
+   "text": "Wakil keluarga yang diminta bersambutan sering bicara terlalu lama, karena batas waktunya tidak pernah disebut. Tamu mulai melirik jam. Kirim pesan ini ke beliau H-7 (simpan):\n\n\"Om, sambutan di acara kita jatahnya 3 menit ya, setelah itu giliran doa. Kalau mau, saya bantu tulis poin-poinnya. Terima kasih sudah mau mewakili keluarga.\"",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-04",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/PRO_d.jpg"
+  },
+  {
+   "slug": "p-20270104-akses-tamu-sepuh-saat-survei",
+   "text": "Survei gedung biasanya berisi ukur ruangan dan foto dekor. Coba juga jalan pelan seperti Opa dan Oma, dari pintu sampai kursi.\n\nCatat tiga rute ini (simpan):\n• Turun dari mobil sampai pintu masuk\n• Meja keluarga inti sampai toilet\n• Meja keluarga inti sampai tempat foto bersama\n\nMau lihat TAMO langsung? Bisa survei setiap hari, janjian dulu lewat WA di link bio.\n\nDi keluarga kalian, berapa sesepuh yang akan datang?",
+   "v": 4,
+   "concept": "pilih_venue",
+   "hook": "masalah",
+   "cta": "soft",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-04",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/E01_s01.jpg"
+  },
+  {
+   "slug": "t-20270104-2-pesan-foto-candid-sepupu",
+   "text": "Foto candid sepupu di acara keluarga sering tersebar di lima ponsel, dan pengantin baru menerimanya berminggu-minggu kemudian. Kirim pesan ini ke grup keluarga H-1 (simpan):\n\n\"Foto dan video dari ponsel kalian, tolong unggah ke folder ini [tautan] paling lambat H+2. Tulis nama kalian di nama file, biar mudah dicari.\"",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-04",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N01_4.jpg"
   }
  ]
 }
