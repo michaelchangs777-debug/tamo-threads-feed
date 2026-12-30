@@ -530,13 +530,21 @@
    "concept": "kunci_harga",
    "hook": "masalah",
    "first": "Dua pihak keluarga sepakat berbagi biaya sewa gedung, tapi tidak ada yang tahu siapa yang "
+  },
+  "t-20261231-6-pesan-daftar-foto-keluarga-fotografer": {
+   "id": "18125604629006526",
+   "at": "2026-12-30 17:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhkZi-fFnvo",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "Sesi foto keluarga sering molor karena fotografer tidak tahu siapa yang harus berfoto deng"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-30 16:06 auto",
+ "last_run": "2026-12-30 17:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
