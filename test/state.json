@@ -522,13 +522,21 @@
    "concept": "kontrol",
    "hook": "masalah",
    "first": "Nampan sangjit sering jadi drama kecil: ada yang ketinggalan di mobil, ada yang dibalas te"
+  },
+  "t-20261230-7-kunci-harga-siapa-transfer-dp": {
+   "id": "18138438853685490",
+   "at": "2026-12-30 14:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhkE6q6Fnvg",
+   "concept": "kunci_harga",
+   "hook": "masalah",
+   "first": "Dua pihak keluarga sepakat berbagi biaya sewa gedung, tapi tidak ada yang tahu siapa yang "
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-30 13:06 auto",
+ "last_run": "2026-12-30 14:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
