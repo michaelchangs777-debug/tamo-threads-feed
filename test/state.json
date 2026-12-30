@@ -514,13 +514,21 @@
    "concept": "kontrol",
    "hook": "masalah",
    "first": "Pengiring pengantin sering masuk berbarengan, lalu menumpuk di depan panggung, bingung ber"
+  },
+  "flag-20261225-nampan-sangjit": {
+   "id": "18240838687322434",
+   "at": "2026-12-30 10:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhjphUjAONi",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "Nampan sangjit sering jadi drama kecil: ada yang ketinggalan di mobil, ada yang dibalas te"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-30 09:06 auto",
+ "last_run": "2026-12-30 10:07 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
