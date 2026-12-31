@@ -546,13 +546,21 @@
    "concept": "kunci_harga",
    "hook": "masalah",
    "first": "Hari ini hari terakhir harga lama di TAMO, besok naik 10%. DP 40% mengunci tanggal dan har"
+  },
+  "t-20261230-5-pesan-pelunasan-vendor-h3": {
+   "id": "17922381480259976",
+   "at": "2026-12-31 14:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhmpwQSDv7H",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "Pelunasan vendor sering menumpuk di hari-H, dan keluarga sibuk mencari siapa yang bawa amp"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-31 13:06 auto",
+ "last_run": "2026-12-31 14:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
