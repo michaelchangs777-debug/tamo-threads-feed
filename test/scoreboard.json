@@ -1046,15 +1046,15 @@
   "concept": "kontrol",
   "hook": "masalah",
   "first": "Saudara yang membawa baki seserahan sering baru tahu urutan jalannya di lokasi, lalu bingu",
-  "views": 186,
+  "views": 187,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 59,
-  "measured": "2026-12-31 21:06"
+  "age_h": 66,
+  "measured": "2027-01-01 04:05"
  },
  "t-20261228-2-kunci-harga-siapa-menghubungi-gedung": {
   "id": "18038737091862793",
@@ -1063,15 +1063,15 @@
   "concept": "kunci_harga",
   "hook": "masalah",
   "first": "Dua keluarga sudah cocok soal konsep, tapi tidak ada yang mau menghubungi gedung duluan ka",
-  "views": 149,
+  "views": 150,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 55,
-  "measured": "2026-12-31 21:06"
+  "age_h": 62,
+  "measured": "2027-01-01 04:05"
  },
  "v2-20261224-2-pengiring-masuk-berpasangan": {
   "id": "18132871552852477",
@@ -1080,15 +1080,15 @@
   "concept": "kontrol",
   "hook": "masalah",
   "first": "Pengiring pengantin sering masuk berbarengan, lalu menumpuk di depan panggung, bingung ber",
-  "views": 138,
+  "views": 139,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 52,
-  "measured": "2026-12-31 21:06"
+  "age_h": 59,
+  "measured": "2027-01-01 04:05"
  },
  "flag-20261225-nampan-sangjit": {
   "id": "18240838687322434",
@@ -1097,15 +1097,15 @@
   "concept": "kontrol",
   "hook": "masalah",
   "first": "Nampan sangjit sering jadi drama kecil: ada yang ketinggalan di mobil, ada yang dibalas te",
-  "views": 275,
+  "views": 276,
   "likes": 1,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 35,
-  "measured": "2026-12-31 21:06"
+  "age_h": 42,
+  "measured": "2027-01-01 04:05"
  },
  "t-20261230-7-kunci-harga-siapa-transfer-dp": {
   "id": "18138438853685490",
@@ -1114,15 +1114,15 @@
   "concept": "kunci_harga",
   "hook": "masalah",
   "first": "Dua pihak keluarga sepakat berbagi biaya sewa gedung, tapi tidak ada yang tahu siapa yang ",
-  "views": 49,
+  "views": 50,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 31,
-  "measured": "2026-12-31 21:06"
+  "age_h": 38,
+  "measured": "2027-01-01 04:05"
  },
  "t-20261231-6-pesan-daftar-foto-keluarga-fotografer": {
   "id": "18125604629006526",
@@ -1131,14 +1131,48 @@
   "concept": "kontrol",
   "hook": "masalah",
   "first": "Sesi foto keluarga sering molor karena fotografer tidak tahu siapa yang harus berfoto deng",
-  "views": 201,
+  "views": 205,
   "likes": 1,
   "replies": 0,
   "reposts": 1,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 28,
-  "measured": "2026-12-31 21:06"
+  "age_h": 35,
+  "measured": "2027-01-01 04:05"
+ },
+ "p-20261231-hari-terakhir-harga-lama": {
+  "id": "18662385085051875",
+  "at": "2026-12-31 10:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhmORu7DCYx",
+  "concept": "kunci_harga",
+  "hook": "masalah",
+  "first": "Hari ini hari terakhir harga lama di TAMO, besok naik 10%. DP 40% mengunci tanggal dan har",
+  "views": 151,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 18,
+  "measured": "2027-01-01 04:05"
+ },
+ "t-20261230-5-pesan-pelunasan-vendor-h3": {
+  "id": "17922381480259976",
+  "at": "2026-12-31 14:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhmpwQSDv7H",
+  "concept": "kontrol",
+  "hook": "masalah",
+  "first": "Pelunasan vendor sering menumpuk di hari-H, dan keluarga sibuk mencari siapa yang bawa amp",
+  "views": 120,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 14,
+  "measured": "2027-01-01 04:05"
  }
 }
