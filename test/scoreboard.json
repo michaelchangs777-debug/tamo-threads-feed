@@ -999,8 +999,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 66,
-  "measured": "2026-12-31 03:55"
+  "age_h": 83,
+  "measured": "2026-12-31 21:06"
  },
  "t-20261230-6-kunci-harga-bandingkan-penawaran": {
   "id": "18085721363722240",
@@ -1016,8 +1016,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 62,
-  "measured": "2026-12-31 03:55"
+  "age_h": 79,
+  "measured": "2026-12-31 21:06"
  },
  "v2-20261224-3-pesan-jangan-unggah-dulu": {
   "id": "18189790465426626",
@@ -1036,8 +1036,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 59,
-  "measured": "2026-12-31 03:55"
+  "age_h": 76,
+  "measured": "2026-12-31 21:06"
  },
  "t-20261229-6-pesan-pembawa-baki-seserahan": {
   "id": "18082898630439247",
@@ -1053,8 +1053,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 42,
-  "measured": "2026-12-31 03:55"
+  "age_h": 59,
+  "measured": "2026-12-31 21:06"
  },
  "t-20261228-2-kunci-harga-siapa-menghubungi-gedung": {
   "id": "18038737091862793",
@@ -1070,8 +1070,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 38,
-  "measured": "2026-12-31 03:55"
+  "age_h": 55,
+  "measured": "2026-12-31 21:06"
  },
  "v2-20261224-2-pengiring-masuk-berpasangan": {
   "id": "18132871552852477",
@@ -1080,15 +1080,15 @@
   "concept": "kontrol",
   "hook": "masalah",
   "first": "Pengiring pengantin sering masuk berbarengan, lalu menumpuk di depan panggung, bingung ber",
-  "views": 135,
+  "views": 138,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 35,
-  "measured": "2026-12-31 03:55"
+  "age_h": 52,
+  "measured": "2026-12-31 21:06"
  },
  "flag-20261225-nampan-sangjit": {
   "id": "18240838687322434",
@@ -1097,15 +1097,15 @@
   "concept": "kontrol",
   "hook": "masalah",
   "first": "Nampan sangjit sering jadi drama kecil: ada yang ketinggalan di mobil, ada yang dibalas te",
-  "views": 260,
+  "views": 275,
   "likes": 1,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 18,
-  "measured": "2026-12-31 03:55"
+  "age_h": 35,
+  "measured": "2026-12-31 21:06"
  },
  "t-20261230-7-kunci-harga-siapa-transfer-dp": {
   "id": "18138438853685490",
@@ -1121,7 +1121,24 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 14,
-  "measured": "2026-12-31 03:55"
+  "age_h": 31,
+  "measured": "2026-12-31 21:06"
+ },
+ "t-20261231-6-pesan-daftar-foto-keluarga-fotografer": {
+  "id": "18125604629006526",
+  "at": "2026-12-30 17:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DhkZi-fFnvo",
+  "concept": "kontrol",
+  "hook": "masalah",
+  "first": "Sesi foto keluarga sering molor karena fotografer tidak tahu siapa yang harus berfoto deng",
+  "views": 201,
+  "likes": 1,
+  "replies": 0,
+  "reposts": 1,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 28,
+  "measured": "2026-12-31 21:06"
  }
 }
