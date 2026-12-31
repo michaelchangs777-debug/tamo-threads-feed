@@ -554,13 +554,21 @@
    "concept": "kontrol",
    "hook": "masalah",
    "first": "Pelunasan vendor sering menumpuk di hari-H, dan keluarga sibuk mencari siapa yang bawa amp"
+  },
+  "t-20261231-2-pesan-mc-nama-sesepuh": {
+   "id": "18363955330174034",
+   "at": "2026-12-31 17:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/Dhm-UjvlXAp",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "MC sering salah menyebut nama atau gelar sesepuh keluarga, dan yang bersangkutan terlihat "
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-31 16:06 auto",
+ "last_run": "2026-12-31 17:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
