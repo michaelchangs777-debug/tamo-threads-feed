@@ -9378,15 +9378,15 @@
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W20_1.jpg"
   },
   {
-   "slug": "t-20261227-2-pesan-bus-rombongan-luar-kota",
-   "text": "Rombongan keluarga dari luar kota sering sampai lebih awal atau nyasar, lalu panitia sibuk menelepon satu per satu. Kirim pesan ini ke koordinator rombongan H-3 (simpan):\n\n\"Om/Tante [nama], titik jemput [lokasi] jam [__]. Tiba di lokasi acara kira-kira jam [__]. Satu nomor panitia untuk dihubungi: [nama, nomor]. Mohon kabari jumlah orang paling lambat [tanggal].\"\n\nSatu nomor saja, biar tidak ada tiga jawaban berbeda.",
+   "slug": "t-20270101-3-pesan-hitung-nampan-sewaan",
+   "text": "Selesai sangjit, nampan sewaan sering tercecer: ada yang terbawa pulang tante, ada yang tertinggal di mobil om. Tagihan gantinya baru datang seminggu kemudian. Kirim pesan ini ke satu sepupu H-1 (simpan):\n\n\"[Nama], tolong pegang urusan nampan. Yang datang [__] buah, foto dulu waktu tiba. Selesai acara hitung lagi, kumpulkan di mobil [nama], lalu kembalikan ke [tempat sewa] paling lambat [tanggal].\"\n\nFoto waktu tiba bikin jumlahnya tidak perlu diperdebatkan.",
    "v": 4,
    "concept": "kontrol",
-   "hook": "masalah",
+   "hook": "pesan",
    "cta": "none",
    "topic_tag": "Wedding Threads",
    "for_date": "2027-01-01",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N04_4.jpg"
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/M14_2.jpg"
   },
   {
    "slug": "p-20270102-hitung-tamu-sebelum-cari-gedung",
@@ -9400,15 +9400,15 @@
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O05_s05.jpg"
   },
   {
-   "slug": "t-20261229-5-pesan-jam-mulai-sebenarnya",
-   "text": "Tamu sering datang mepet karena jam di undangan dianggap jam karet, lalu kursi depan masih kosong dan keluarga cemas. Kirim pesan ini ke grup keluarga dua hari sebelumnya (simpan):\n\n\"Acara inti mulai pukul [jam] tepat. Mohon sudah duduk 15 menit sebelumnya ya. Terima kasih sudah membantu mengabari tamu masing-masing.\"",
+   "slug": "t-20270102-4-pesan-rangkuman-hasil-lamaran",
+   "text": "Sepulang lamaran, dua keluarga sering membawa pulang versi yang berbeda. Yang satu merasa bulannya sudah sepakat, yang lain mengira baru usulan. Malam itu juga, kirim pesan ini ke kedua orang tua (simpan):\n\n\"Terima kasih untuk hari ini. Supaya sama-sama ingat, yang sudah disepakati: [__]. Yang masih dibicarakan: [__]. Kami kabari lagi paling lambat [tanggal]. Kalau ada yang kurang tepat, mohon dikoreksi ya.\"\n\nKirim atas nama kalian berdua, bukan lewat salah satu keluarga.",
    "v": 4,
    "concept": "kontrol",
-   "hook": "masalah",
+   "hook": "pesan",
    "cta": "none",
    "topic_tag": "Wedding Threads",
    "for_date": "2027-01-02",
-   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N16_1.jpg"
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/ENG_1.jpg"
   },
   {
    "slug": "t-20270102-3-pesan-info-acara-dipin-grup",
@@ -9477,6 +9477,39 @@
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/E01_s01.jpg"
   },
   {
+   "slug": "t-20270104-3-pesan-undang-kerabat-teh-pai",
+   "text": "Kerabat sering tidak tahu mereka ditunggu di teh pai, jadi langsung datang ke resepsi. Giliran namanya dipanggil, kursinya kosong. Kirim pesan ini satu per satu, H-10 (simpan):\n\n\"Om/Tante [nama], kami ingin menyuguhkan teh untuk Om/Tante di [lokasi], hari [__] pukul [__]. Mohon hadir 20 menit lebih awal ya. Kalau berhalangan, kabari kami, nanti kami atur waktu sendiri.\"\n\nJapri satu per satu, karena pesan di grup keluarga gampang terlewat.",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "pesan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-04",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/TEA_3.jpg"
+  },
+  {
+   "slug": "t-20261227-2-pesan-bus-rombongan-luar-kota",
+   "text": "Rombongan keluarga dari luar kota sering sampai lebih awal atau nyasar, lalu panitia sibuk menelepon satu per satu. Kirim pesan ini ke koordinator rombongan H-3 (simpan):\n\n\"Om/Tante [nama], titik jemput [lokasi] jam [__]. Tiba di lokasi acara kira-kira jam [__]. Satu nomor panitia untuk dihubungi: [nama, nomor]. Mohon kabari jumlah orang paling lambat [tanggal].\"\n\nSatu nomor saja, biar tidak ada tiga jawaban berbeda.",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-05",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N04_4.jpg"
+  },
+  {
+   "slug": "t-20261229-5-pesan-jam-mulai-sebenarnya",
+   "text": "Tamu sering datang mepet karena jam di undangan dianggap jam karet, lalu kursi depan masih kosong dan keluarga cemas. Kirim pesan ini ke grup keluarga dua hari sebelumnya (simpan):\n\n\"Acara inti mulai pukul [jam] tepat. Mohon sudah duduk 15 menit sebelumnya ya. Terima kasih sudah membantu mengabari tamu masing-masing.\"",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-06",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N16_1.jpg"
+  },
+  {
    "slug": "t-20270104-2-pesan-foto-candid-sepupu",
    "text": "Foto candid sepupu di acara keluarga sering tersebar di lima ponsel, dan pengantin baru menerimanya berminggu-minggu kemudian. Kirim pesan ini ke grup keluarga H-1 (simpan):\n\n\"Foto dan video dari ponsel kalian, tolong unggah ke folder ini [tautan] paling lambat H+2. Tulis nama kalian di nama file, biar mudah dicari.\"",
    "v": 4,
@@ -9484,7 +9517,7 @@
    "hook": "masalah",
    "cta": "none",
    "topic_tag": "Wedding Threads",
-   "for_date": "2027-01-04",
+   "for_date": "2027-01-07",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N01_4.jpg"
   }
  ]
