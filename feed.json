@@ -9519,6 +9519,28 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2027-01-07",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N01_4.jpg"
+  },
+  {
+   "slug": "p-20270105-aturan-vendor-luar-sebelum-dp",
+   "text": "Aturan dekor dan vendor dari luar sering baru ditanyakan setelah DP masuk.\n\nTanyakan tiga hal ini sebelum tanda tangan (simpan):\n• Vendor dari luar boleh, atau wajib dari gedung?\n• Tim dekor boleh masuk jam berapa?\n• Mobil vendor bongkar muat di mana?\n\nDi TAMO, bebas bawa dekor dan vendor sendiri, tanpa corkage fee untuk vendor apa pun. Mau cek tanggal? WA di link bio.\n\nVendor apa yang paling ingin kalian pilih sendiri?",
+   "v": 4,
+   "concept": "pilih_venue",
+   "hook": "daftar",
+   "cta": "soft",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-05",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/PRO_a.jpg"
+  },
+  {
+   "slug": "t-20270105-3-pesan-daftar-isi-seserahan",
+   "text": "Seserahan sering sampai di lokasi tanpa daftar isi, lalu dua keluarga menghitung ulang kotaknya di depan tamu. Kirim pesan ini ke yang menyiapkan seserahan H-2 (simpan):\n\n\"Tolong foto tiap kotak beserta isinya, lalu kirim ke grup. Tempel nomor di tiap kotak. Satu daftar bernomor dibawa ke lokasi, satu lagi dipegang keluarga penerima.\"\n\nSatu daftar, dua salinan, jadi tidak ada yang menebak-nebak.",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "pesan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-05",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W10_2.jpg"
   }
  ]
 }
