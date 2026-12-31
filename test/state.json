@@ -538,13 +538,21 @@
    "concept": "kontrol",
    "hook": "masalah",
    "first": "Sesi foto keluarga sering molor karena fotografer tidak tahu siapa yang harus berfoto deng"
+  },
+  "p-20261231-hari-terakhir-harga-lama": {
+   "id": "18662385085051875",
+   "at": "2026-12-31 10:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhmORu7DCYx",
+   "concept": "kunci_harga",
+   "hook": "masalah",
+   "first": "Hari ini hari terakhir harga lama di TAMO, besok naik 10%. DP 40% mengunci tanggal dan har"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2026-12-31 09:24 tick",
+ "last_run": "2026-12-31 10:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
