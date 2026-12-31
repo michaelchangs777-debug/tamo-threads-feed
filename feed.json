@@ -23,7 +23,21 @@
    ],
    "profile_cap": 7,
    "rerank": false,
-   "offer_on_hits": true
+   "offer_on_hits": true,
+   "debat": {
+    "slots": [
+     "08:00",
+     "12:00",
+     "15:00",
+     "19:00"
+    ],
+    "start": "2027-01-01",
+    "end": "2027-01-05",
+    "paused": false,
+    "profile_cap": 10,
+    "min_gap_min": 55,
+    "note": "Owner 1 Jan 2027: aggressive debate test, 20 posts in 5 days on top of the 3 a day. PLAYBOOK LEADS PLAN point 8. Verdict emailed 6 Jan after 21:00 WIB."
+   }
   }
  },
  "queue": [
@@ -9541,6 +9555,246 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2027-01-05",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/W10_2.jpg"
+  },
+  {
+   "slug": "d-20270101-1-tamu-baju-putih",
+   "text": "Datang ke nikahan pakai baju putih itu tetap salah, kecuali undangannya memang minta putih.\nBisa jadi dia nggak tahu, atau memang itu baju paling rapi yang siap dipakai. Tapi pilihan warna lain masih banyak, dan hari itu putih biar jadi jatah pengantin.\n\nKalau sahabatmu sudah telanjur datang pakai putih, kamu bilang apa ke dia?",
+   "v": 4,
+   "concept": "debat",
+   "style": "etiket",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-01",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d011-tamu-baju-putih.jpg"
+  },
+  {
+   "slug": "d-20270101-2-slot-undangan-terakhir",
+   "text": "Sisa undangan tinggal sepuluh, yang berebut sudah dua kubu.\n\nMama: teman arisan yang selalu datang tiap keluarga kita punya acara.\nPengantin: teman kuliah yang nemenin dari zaman skripsi.\nDua-duanya telanjur dikabari \"ditunggu ya\".\n\nSiapa yang harus ngalah, dan kenapa?",
+   "v": 4,
+   "concept": "debat",
+   "style": "dilema",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-01",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d012-slot-undangan-terakhir.jpg"
+  },
+  {
+   "slug": "d-20270101-3-kain-seragam-pr",
+   "text": "Dikasih kain seragam itu bukan hadiah, tapi PR buat yang nerima.\nNiatnya manis, biar yang dekat merasa dianggap. Tapi habis itu dia yang cari penjahit, bolak-balik fitting, lalu bajunya cuma dipakai sekali. Mending kasih tema warna saja. Yang nggak sepakat boleh bantah.\n\nKain seragam terakhir yang kamu terima nasibnya gimana?",
+   "v": 4,
+   "concept": "debat",
+   "style": "sikap",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-01",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d013-kain-seragam-pr.jpg"
+  },
+  {
+   "slug": "d-20270101-4-kapan-nyusul",
+   "text": "Baru ambil minum di nikahan sepupu, sudah ada yang nanya kapan nyusul.\nYang nanya mungkin cuma cari bahan obrolan, dan sebenarnya sayang. Yang ditanya sudah dengar kalimat itu dari pintu masuk sampai meja es krim.\n\nJawaban andalanmu buat pertanyaan itu apa?",
+   "v": 4,
+   "concept": "debat",
+   "style": "cerita",
+   "hook": "cerita",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-01",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d014-kapan-nyusul.jpg"
+  },
+  {
+   "slug": "d-20270102-1-adik-jaga-buku-tamu",
+   "text": "Adik pengantin harusnya duduk dan makan, bukan jaga meja buku tamu.\nMemang saudara sendiri paling bisa dipercaya. Tapi itu juga hari besar buat dia, dan kakaknya nikah nggak tiap bulan. Kalau menurutmu bantu-bantu itu sudah kewajiban saudara, ayo debat.\n\nWaktu saudaramu nikah, kamu kebagian tugas apa?",
+   "v": 4,
+   "concept": "debat",
+   "style": "sikap",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-02",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d021-adik-jaga-buku-tamu.jpg"
+  },
+  {
+   "slug": "d-20270102-2-salah-nikahan",
+   "text": "Sudah isi buku tamu, sudah antre salaman, baru sadar ini nikahan orang lain.\nMau putar balik malu, mau lanjut salaman juga bingung mau bilang apa. Ada yang langsung kabur, ada yang tetap kasih selamat dulu biar sopan.\n\nKejadian paling malu-maluin yang pernah kamu alami di nikahan apa?",
+   "v": 4,
+   "concept": "debat",
+   "style": "cerita",
+   "hook": "cerita",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-02",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d022-salah-nikahan.jpg"
+  },
+  {
+   "slug": "d-20270102-3-tante-bayar-dekor",
+   "text": "Tante mau bayarin dekor, syaratnya warna harus pilihan Tante.\n\nPengantin: sudah nyimpan referensi warna dari setahun lalu.\nTante: niatnya bantu, dan masa yang bayar nggak boleh ikut milih.\nTim dekor: nunggu jawaban malam ini.\n\nKalau kalian pengantinnya, jawaban ke Tante malam ini apa?",
+   "v": 4,
+   "concept": "debat",
+   "style": "dilema",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-02",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d023-tante-bayar-dekor.jpg"
+  },
+  {
+   "slug": "d-20270102-4-satu-nama-datang-tiga",
+   "text": "Nama di undangan cuma satu, yang datang jangan tiga.\n\nKursi dan porsi dihitung dari nama yang tertulis. Kami paham datang sendirian itu kikuk, apalagi nggak kenal siapa-siapa. Tapi tanya dulu ke pengantin selalu lebih enak daripada kejutan di meja tamu.\n\nKapan bawa teman tanpa bilang masih bisa dimaklumi?",
+   "v": 4,
+   "concept": "debat",
+   "style": "etiket",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-02",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d024-satu-nama-datang-tiga.jpg"
+  },
+  {
+   "slug": "d-20270103-1-adik-nikah-duluan",
+   "text": "Adik sudah siap nikah, kakaknya belum, satu rumah mendadak sungkan.\nMama: tunggu kakakmu dulu, biar sama-sama enak.\nAdik: kami sudah siap, masa harus nunggu tanpa batas waktu.\nKakak: bilangnya nggak apa-apa, tapi jadi lebih pendiam.\n\nKalau kamu kakaknya, kalimat apa yang paling ingin kamu dengar dari keluarga?",
+   "v": 4,
+   "concept": "debat",
+   "style": "dilema",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-03",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d031-adik-nikah-duluan.jpg"
+  },
+  {
+   "slug": "d-20270103-2-bungkus-makanan-resepsi",
+   "text": "Bungkus makanan dari resepsi itu boleh, asal bukan waktu tamu masih antre.\nSayang kalau hidangan enak akhirnya terbuang. Tapi tuan rumah juga deg-degan kalau meja sudah kosong sebelum semua kebagian. Jadi tunggu acara selesai dan izin dulu.\n\nDi keluargamu, siapa yang paling siap bawa wadah dari rumah?",
+   "v": 4,
+   "concept": "debat",
+   "style": "etiket",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-03",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d032-bungkus-makanan-resepsi.jpg"
+  },
+  {
+   "slug": "d-20270103-3-terserah-kalian",
+   "text": "Semua bilang \"terserah kalian\", sampai kalian benar-benar memilih.\n\nPilih warna, dibilang pucat. Pilih lagu, dibilang kurang ramai. Pilih jam, ada yang nggak bisa. Niatnya sayang sih, tapi kepala pengantin yang penuh.\n\nPilihan kalian yang mana yang paling banyak dikomentari keluarga?",
+   "v": 4,
+   "concept": "debat",
+   "style": "cerita",
+   "hook": "cerita",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-03",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d033-terserah-kalian.jpg"
+  },
+  {
+   "slug": "d-20270103-4-isi-seserahan-siapa",
+   "text": "Isi seserahan harusnya dipilih yang menerima, bukan yang bakal melihat.\n\nSkincare yang habis dipakai lebih berguna daripada tas cantik yang cuma keluar pas difoto. Tapi kami paham, buat sebagian keluarga tampilan rapi itu bentuk hormat.\n\nBarang seserahan apa yang ujung-ujungnya nggak pernah kepakai?",
+   "v": 4,
+   "concept": "debat",
+   "style": "sikap",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-03",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d034-isi-seserahan-siapa.jpg"
+  },
+  {
+   "slug": "d-20270104-1-berantem-hal-sepele",
+   "text": "Berantem paling besar sebelum nikah sering dimulai dari hal paling kecil.\n\nFont undangan. Urutan lagu. Siapa yang lupa balas chat vendor. Jam sebelas malam masih debat, besoknya sama-sama lupa awalnya apa.\n\nHal sepele apa yang pernah bikin kalian dan pasangan diam-diaman?",
+   "v": 4,
+   "concept": "debat",
+   "style": "cerita",
+   "hook": "cerita",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-04",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d041-berantem-hal-sepele.jpg"
+  },
+  {
+   "slug": "d-20270104-2-teman-nggak-diundang",
+   "text": "Nggak diundang ke nikahan teman bukan berarti pertemanannya selesai.\nKursinya terbatas, daftar keluarga saja sering sudah panjang. Tapi tahu kabarnya dari story memang nyesek, jadi minimal dikabari duluan. Yang merasa teman dekat wajib diundang, boleh beda pendapat.\n\nKalau kamu yang nggak diundang, apa yang kamu lakukan?",
+   "v": 4,
+   "concept": "debat",
+   "style": "sikap",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-04",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d042-teman-nggak-diundang.jpg"
+  },
+  {
+   "slug": "d-20270104-3-diam-soal-rsvp",
+   "text": "Diam setelah ditanya bisa datang atau nggak itu bukan jawaban netral.\n\nBuat pengantin, diam artinya satu kursi yang dihitung ulang tiap malam. Kami paham jadwal kadang belum pasti, tapi \"belum tahu, aku kabari Jumat\" jauh lebih membantu daripada centang biru.\n\nPaling lama berapa hari wajarnya balas undangan?",
+   "v": 4,
+   "concept": "debat",
+   "style": "etiket",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-04",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d043-diam-soal-rsvp.jpg"
+  },
+  {
+   "slug": "d-20270104-4-sangjit-ringkas-lengkap",
+   "text": "Pengantin minta sangjit diringkas, Oma minta urutannya lengkap.\n\nPengantin: cuti tinggal sedikit, resepsinya saja belum beres.\nOma: sudah nunggu momen ini dari cucunya masih kecil.\nPapa: \"Kalian atur saja,\" lalu pergi bikin kopi.\n\nBagian sangjit mana yang menurut keluarga kalian nggak boleh dipotong?",
+   "v": 4,
+   "concept": "debat",
+   "style": "dilema",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-04",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d044-sangjit-ringkas-lengkap.jpg"
+  },
+  {
+   "slug": "d-20270105-1-makan-lalu-pulang",
+   "text": "Datang, salaman, makan, lalu pulang itu sudah sopan. Nggak perlu ditahan.\nTuan rumah pasti senang kalau tamunya betah sampai akhir. Tapi yang sudah meluangkan waktu dan kasih selamat langsung juga sudah hadir sepenuh hati, walau sebentar.\n\nRekor tercepatmu di resepsi berapa menit?",
+   "v": 4,
+   "concept": "debat",
+   "style": "etiket",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-05",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d051-makan-lalu-pulang.jpg"
+  },
+  {
+   "slug": "d-20270105-2-resepsi-beda-kota",
+   "text": "Dua keluarga beda kota, dua-duanya yakin resepsinya di kota mereka.\nPihak sini: sesepuh kami sudah nggak kuat jalan jauh.\nPihak sana: saudara kami lebih banyak, masa semua yang berangkat.\nPengantin: pengennya cukup sekali, nggak dua kali acara.\n\nKalau harus pilih satu kota, apa yang jadi penentunya di keluarga kalian?",
+   "v": 4,
+   "concept": "debat",
+   "style": "dilema",
+   "hook": "pilihan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-05",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d052-resepsi-beda-kota.jpg"
+  },
+  {
+   "slug": "d-20270105-3-lamaran-mirip-resepsi",
+   "text": "Lamaran boleh secantik apa pun, asal rundown-nya nggak sepanjang resepsi.\n\nMomennya cuma sekali, wajar kalau pengin rapi dan difoto. Tapi kalau calon pengantinnya baru sempat duduk pas acara bubar, berarti ada bagian yang kepanjangan.\n\nBagian lamaran mana yang paling kalian tunggu?",
+   "v": 4,
+   "concept": "debat",
+   "style": "sikap",
+   "hook": "masalah",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-05",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d053-lamaran-mirip-resepsi.jpg"
+  },
+  {
+   "slug": "d-20270105-4-kamar-anak-kosong",
+   "text": "Orang tua sering kuat di pelaminan, tapi nangis waktu lihat kamar anaknya kosong.\nAnaknya merasa cuma pindah rumah dan masih bisa mampir kapan saja. Buat Mama dan Papa, meja makan sudah beda jumlah piringnya.\n\nKalimat apa dari orang tuamu menjelang hari nikah yang masih kamu ingat?",
+   "v": 4,
+   "concept": "debat",
+   "style": "cerita",
+   "hook": "cerita",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-05",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d054-kamar-anak-kosong.jpg"
   }
  ]
 }

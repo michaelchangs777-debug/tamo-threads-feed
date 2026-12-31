@@ -24,6 +24,7 @@ WIB = timezone(timedelta(hours=7))
 G = "https://graph.threads.com/v1.0"
 ME_NAME = "tamo.venue"
 CONCEPTS = ["kontrol", "pilih_venue", "budget", "dua_pilihan", "hari_h", "vendor", "faq_wa", "kunci_harga"]
+DEBATE = "debat"  # owner 1 Jan 2027: debate posts run in their own lane (config.test.debat), on top of the plan's posts
 CONTROL = "kontrol"  # the proven copyable-message format: the baseline arm, never cut
 sys.path.insert(0, str(HERE))
 import reply_gate as RG  # noqa: E402
@@ -109,8 +110,26 @@ def wait(cid):
     raise RuntimeError("container never finished")
 
 
-def pick(queue, posted, recent_first, today):
-    """Oldest due entry not yet posted: dated today or yesterday (a missed slot is caught up once, never older backlog)."""
+def lane_open(c, today):
+    """The debate lane runs only between its own dates; absent config = the bot behaves exactly as before."""
+    d = c.get("debat") or {}
+    return bool(d.get("slots")) and not d.get("paused") and d["start"] <= today <= d["end"]
+
+
+def next_lane(c, posts_today, t):
+    """(is_debate, note) for the lane whose unfilled slot is oldest, or (None, note) when every due slot is filled."""
+    today, mins = t.date().isoformat(), t.hour * 60 + t.minute
+    done = lambda deb: sum(1 for p in posts_today if (p.get("concept") == DEBATE) == deb)
+    lanes = [(False, slot_minutes(int(c["per_day"]), c.get("slots")))]
+    if lane_open(c, today): lanes.append((True, slot_minutes(len(c["debat"]["slots"]), c["debat"]["slots"])))
+    waiting = [(m[done(deb)], deb) for deb, m in lanes if done(deb) < len(m) and m[done(deb)] <= mins]
+    note = ", ".join(f"{'debate' if deb else 'plan'} {done(deb)}/{sum(x <= mins for x in m)}" for deb, m in lanes)
+    return (min(waiting)[1] if waiting else None), note
+
+
+def pick(queue, posted, recent_first, today, debate=False):
+    """Oldest due entry of this lane not yet posted: dated today or yesterday (a missed slot is caught up once, never older backlog)."""
+    queue = [e for e in queue if (e.get("concept") == DEBATE) == debate]
     lo = (date.fromisoformat(today) - timedelta(days=1)).isoformat()
     for e in sorted((e for e in queue if not e.get("guide") and lo <= str(e.get("for_date") or "") <= today), key=lambda e: e["for_date"]):
         if e.get("concept") == "kunci_harga" and e["for_date"] != today: continue  # "besok naik 10%" must never go out a day late
@@ -123,27 +142,35 @@ def post_step(feed, st, alerts):
     today = t.date().isoformat()
     if c["paused"] or not (c["start"] <= today <= c["end"]): return log("post: test paused or outside its dates")
     mine_today = [p for p in st["posts"].values() if p["at"][:10] == today]
-    due = due_count(t, int(c["per_day"]), c.get("slots"))
-    if len(mine_today) >= due: return log(f"post: {len(mine_today)}/{due} due slots done")
+    debate, note = next_lane(c, mine_today, t)
+    if debate is None: return log(f"post: due slots done ({note})")
     if t.strftime("%H:%M") > c["last_post"]: return log("post: past the last posting time, the missed slot is dropped")
     recent = api(f"{os.environ['THREADS_USER_ID']}/threads", fields="id,timestamp,text", limit=50).get("data", [])
     on_profile = sum(1 for p in recent if ts(p["timestamp"]).date().isoformat() == today)  # Instagram mirror posts count too
+    if lane_open(c, today): c.update({k: c["debat"][k] for k in ("profile_cap", "min_gap_min") if k in c["debat"]})  # wider limits end with the lane
     cap = int(c.get("profile_cap") or c["per_day"])  # mirrors and staff posts count here, so the cap must sit above per_day
     if on_profile >= cap: return log(f"post: {on_profile} posts on the profile today, profile cap {cap} reached")
     if recent:
         gap = (t - ts(recent[0]["timestamp"])).total_seconds() / 60
         if gap < c["min_gap_min"]: return log(f"post: last post {gap:.0f} min ago, waiting (min gap {c['min_gap_min']})")
-    e = pick(feed["queue"], st["posts"], {first_line(p.get("text")) for p in recent}, today)
+    bad = [s for s, d in st.get("debate_failed", {}).items() if d == today]  # one broken debate card never blocks the other posts
+    e = None if debate and len(bad) >= 2 else pick(feed["queue"], {**st["posts"], **dict.fromkeys(bad)}, {first_line(p.get("text")) for p in recent}, today, debate)
+    if not e and debate:  # an empty debate lane never blocks the plan's own posts and never emails the owner
+        log(f"post: no debate entry left for {today}")
+        rest = [p for p in mine_today if p.get("concept") != DEBATE]
+        if next_lane(dict(c, debat=None), rest, t)[0] is None: return
+        debate, e = False, pick(feed["queue"], st["posts"], {first_line(p.get("text")) for p in recent}, today)
     if not e:
         st["fails"] += 1; st["last_error"] = f"{t:%Y-%m-%d %H:%M} queue has no entry for {today}"
         log(f"post: FAILED, queue empty for {today} (fail {st['fails']} in a row)")
     else:
         try:
             pid, link, when = publish(e["text"], e.get("image"), e.get("images"), tag=e.get("topic_tag") or (feed["config"].get("topic_tags") or {}).get("default"))
-            st["posts"][e["slug"]] = dict(id=pid, at=t.strftime("%Y-%m-%d %H:%M"), permalink=link, concept=e.get("concept"), hook=e.get("hook"), first=first_line(e["text"])[:90])
+            st["posts"][e["slug"]] = dict(id=pid, at=t.strftime("%Y-%m-%d %H:%M"), permalink=link, concept=e.get("concept"), hook=e.get("hook"), **({"style": e["style"]} if e.get("style") else {}), first=first_line(e["text"])[:90])
             st["fails"], st["last_error"] = 0, ""
             return log(f"post: published {e['slug']} -> {link}")
         except Exception as x:
+            if debate: st.setdefault("debate_failed", {})[e["slug"]] = today
             st["fails"] += 1; st["last_error"] = f"{t:%Y-%m-%d %H:%M} {e['slug']}: {x}"[:400]
             log(f"post: FAILED {e['slug']} (fail {st['fails']} in a row): {str(x)[:200]}")
     if st["fails"] >= 2: alerts.append(f"Posting failed {st['fails']} runs in a row. Last error: {st['last_error']}")
@@ -157,7 +184,7 @@ def offer_candidates(posts, t):
     if any(str(p.get("offer_at", ""))[:10] == today for p in posts.values()): return []
     age = lambda p: (t.replace(tzinfo=None) - datetime.strptime(p["at"], "%Y-%m-%d %H:%M")).total_seconds() / 86400
     return sorted((s for s, p in posts.items() if not p.get("offer_at") and age(p) <= OFFER_MAX_AGE_D
-                   and p.get("concept") not in ("pilih_venue", "kunci_harga", "faq_wa")), key=lambda s: posts[s]["at"], reverse=True)
+                   and p.get("concept") not in ("pilih_venue", "kunci_harga", "faq_wa", DEBATE)), key=lambda s: posts[s]["at"], reverse=True)
 
 
 def offer_step(feed, st):
@@ -204,6 +231,7 @@ def watch_step(feed, st, alerts):
     me, t = os.environ["THREADS_USER_ID"], now()
     posts = [p for p in api(f"{me}/threads", fields="id,timestamp,permalink", limit=40).get("data", []) if (t - ts(p["timestamp"])).days < 3]
     late, seen = 0, 0
+    debate_ids = {x["id"] for x in st["posts"].values() if x.get("concept") == DEBATE}
     for p in posts:
         convo = api(f"{p['id']}/conversation", fields="id,text,username,timestamp,replied_to", limit=100, reverse="false").get("data", [])
         answered = {(c.get("replied_to") or {}).get("id") for c in convo if c.get("username") == ME_NAME}
@@ -217,6 +245,9 @@ def watch_step(feed, st, alerts):
                 continue
             kind, _ = RG.classify(text)
             if kind == "IGNORE" or (c.get("username") in talked and "?" not in text) or cid in st["late"]: continue
+            if p["id"] in debate_ids:  # opinions are the point there: only a question, a lead or a possible complaint is worth an email
+                kind, _ = RG.classify_opinion(text)
+                if kind == "SAFE" and "?" not in text and not re.search(RG.SAFE_Q, text.lower()): continue
             if overdue(ts(c["timestamp"]), t):
                 st["late"][cid] = f"{t:%Y-%m-%d %H:%M} unanswered ({kind})"; late += 1
                 alerts.append(f"A {kind} comment is unanswered after 75 min: {p['permalink']}")
@@ -229,8 +260,10 @@ def measure(st):
     for slug, p in st["posts"].items():
         age_h = (t - datetime.strptime(p["at"], "%Y-%m-%d %H:%M").replace(tzinfo=WIB)).total_seconds() / 3600
         if age_h < 12 or (slug in board and board[slug].get("age_h", 0) >= 72): continue
-        m = {x["name"]: x["values"][0]["value"] for x in api(f"{p['id']}/insights", metric="views,likes,replies,reposts,quotes,shares")["data"]}
-        convo = api(f"{p['id']}/conversation", fields="id,username", limit=100).get("data", [])
+        try:
+            m = {x["name"]: x["values"][0]["value"] for x in api(f"{p['id']}/insights", metric="views,likes,replies,reposts,quotes,shares")["data"]}
+            convo = api(f"{p['id']}/conversation", fields="id,username", limit=100).get("data", [])
+        except Exception as x: log(f"score: {slug} not measured: {str(x)[:120]}"); continue  # a deleted post never kills the scoring
         m["others"] = sum(1 for c in convo if c.get("username") != ME_NAME)  # replies from people, not TAMO's own
         board[slug] = dict(p, **m, age_h=round(age_h), measured=t.strftime("%Y-%m-%d %H:%M"))
     save(BOARD, board)
@@ -264,8 +297,30 @@ def rank(board, weights, today):
     return change
 
 
+def debate_verdict(board, cfg, today):
+    """Owner 1 Jan 2027: pass = median views >= 120 OR >= 3 replies per post from other people, over the lane's posts.
+    None until the day after the lane ends and unless at least 8 posts are 24 h old."""
+    d = cfg.get("debat") or {}
+    if not d.get("end") or today <= d["end"]: return None
+    rows = [r for r in board.values() if r.get("concept") == DEBATE and r["at"][:10] >= d["start"] and r.get("age_h", 0) >= 24]
+    if len(rows) < 8: return dict(passed=None, posts=len(rows))
+    med = lambda v: sorted(v)[len(v) // 2] if len(v) % 2 else sum(sorted(v)[len(v) // 2 - 1:len(v) // 2 + 1]) / 2
+    views, others = med([r.get("views", 0) for r in rows]), sum(r.get("others", 0) for r in rows)
+    plan = [r.get("views", 0) for r in board.values() if r.get("concept") == CONTROL and d["start"] <= r["at"][:10] <= d["end"]]
+    styles = {}
+    for r in rows: styles.setdefault(r.get("style") or "?", []).append(r)
+    return dict(passed=views >= 120 or others / len(rows) >= 3, posts=len(rows), median_views=views, replies=others,
+                how_to_median=med(plan) if plan else None,
+                styles={k: dict(posts=len(v), median_views=med([r.get("views", 0) for r in v]), replies=sum(r.get("others", 0) for r in v)) for k, v in styles.items()})
+
+
 def score_step(feed, st, alerts):
     board = measure(st)
+    v = debate_verdict(board, cfg_of(feed), now().date().isoformat())
+    if v and not st.get("debate_verdict"):
+        st["debate_verdict"] = v
+        if v["passed"] is None: alerts.append(f"Debate test ended early: only {v['posts']} posts measured, so there is no verdict. No more debate posts go out until Michael decides.")
+        else: alerts.append(f"Debate test finished: {'PASSED' if v['passed'] else 'did not pass'}. {v['posts']} posts, median {v['median_views']:g} views (how-to posts {v['how_to_median']}), {v['replies']} replies from people. No more debate posts go out until Michael decides.")
     c, today = cfg_of(feed), now().date().isoformat()
     day_n = (date.fromisoformat(today) - date.fromisoformat(c["start"])).days
     weights = load(WEIGHTS, {"concepts": {k: 1 for k in CONCEPTS}, "hooks": {}, "history": []})
@@ -276,7 +331,7 @@ def score_step(feed, st, alerts):
     # queue watchdog: the cloud writer fills the queue nightly; if it is down, warn while there is still a buffer
     for k in (1, 2):
         d = (date.fromisoformat(today) + timedelta(days=k)).isoformat()
-        n = sum(1 for e in feed["queue"] if e.get("for_date") == d and not e.get("guide"))
+        n = sum(1 for e in feed["queue"] if e.get("for_date") == d and not e.get("guide") and e.get("concept") != DEBATE)
         if d <= c["end"] and n < int(c["per_day"]):
             alerts.append(f"Queue low: {n}/{c['per_day']} posts written for {d}. The nightly writer may be down.")
             break
@@ -370,6 +425,20 @@ def test():
     assert offer_candidates(dict(ps, a=dict(ps["a"], offer_at="2026-12-15 12:00")), at(12, 0)) == ["b"]   # one offer per post
     assert offer_candidates(dict(ps, a=dict(ps["a"], offer_at="2026-12-16 09:00")), at(12, 0)) == []      # one offer per day
     assert offer_candidates(dict(ps, b=dict(ps["b"], concept="pilih_venue")), at(12, 0)) == ["a"]            # never a second WA line
+    # debate lane (owner 1 Jan 2027)
+    cfg = dict(per_day=3, slots=three, debat=dict(slots=["08:00", "12:00", "15:00", "19:00"], start="2026-12-16", end="2026-12-17"))
+    P, D = dict(concept="kontrol"), dict(concept=DEBATE)
+    assert next_lane(cfg, [], at(8, 6))[0] is True and next_lane(cfg, [D], at(9, 6))[0] is None and next_lane(cfg, [D], at(10, 6))[0] is False
+    assert next_lane(cfg, [D, P], at(14, 6))[0] is True and next_lane(cfg, [D, P, D], at(14, 6))[0] is False   # oldest unfilled slot first
+    assert next_lane(dict(cfg, debat=None), [], at(9, 0))[0] is None and next_lane(dict(cfg, debat=None), [], at(10, 0))[0] is False
+    assert not lane_open(cfg, "2026-12-18") and not lane_open(dict(cfg, debat=dict(cfg["debat"], paused=True)), "2026-12-16")
+    mix = [dict(slug="d", text="D", for_date="2026-12-16", concept=DEBATE), dict(slug="p", text="P", for_date="2026-12-16", concept="kontrol")]
+    assert pick(mix, {}, set(), "2026-12-16")["slug"] == "p" and pick(mix, {}, set(), "2026-12-16", True)["slug"] == "d"
+    assert offer_candidates(dict(ps, b=dict(ps["b"], concept=DEBATE)), at(12, 0)) == ["a"]
+    bd = {f"d{i}": dict(at="2026-12-16 10:00", age_h=30, concept=DEBATE, style="sikap", views=50, others=o) for i, o in enumerate([4, 4, 4, 4, 2, 2, 2, 2])}
+    assert debate_verdict(bd, cfg, "2026-12-17") is None and debate_verdict(bd, cfg, "2026-12-18")["passed"]
+    assert debate_verdict({}, cfg, "2026-12-18")["passed"] is None
+    assert not debate_verdict({k: dict(v, others=0) for k, v in bd.items()}, cfg, "2026-12-18")["passed"]
     lk = [dict(slug="k", text="K", for_date="2026-12-15", concept="kunci_harga"), dict(slug="n", text="N", for_date="2026-12-16")]
     assert pick(lk, {}, set(), "2026-12-16")["slug"] == "n" and pick(lk, {}, set(), "2026-12-15")["slug"] == "k"   # price lock never a day late
     assert cfg_of({"config": {"paused": True, "test": {"paused": False}}})["paused"] and not cfg_of({"config": {"test": {}}})["paused"]  # kill switch
