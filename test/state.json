@@ -605,13 +605,21 @@
    "hook": "masalah",
    "style": "sikap",
    "first": "Dikasih kain seragam itu bukan hadiah, tapi PR buat yang nerima."
+  },
+  "t-20270101-3-pesan-hitung-nampan-sewaan": {
+   "id": "18141209473674926",
+   "at": "2027-01-01 17:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhpjJdTlga4",
+   "concept": "kontrol",
+   "hook": "pesan",
+   "first": "Selesai sangjit, nampan sewaan sering tercecer: ada yang terbawa pulang tante, ada yang te"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2027-01-01 16:06 auto",
+ "last_run": "2027-01-01 17:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
