@@ -1053,8 +1053,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 66,
-  "measured": "2027-01-01 04:05"
+  "age_h": 83,
+  "measured": "2027-01-01 21:06"
  },
  "t-20261228-2-kunci-harga-siapa-menghubungi-gedung": {
   "id": "18038737091862793",
@@ -1063,15 +1063,15 @@
   "concept": "kunci_harga",
   "hook": "masalah",
   "first": "Dua keluarga sudah cocok soal konsep, tapi tidak ada yang mau menghubungi gedung duluan ka",
-  "views": 150,
+  "views": 151,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 62,
-  "measured": "2027-01-01 04:05"
+  "age_h": 79,
+  "measured": "2027-01-01 21:06"
  },
  "v2-20261224-2-pengiring-masuk-berpasangan": {
   "id": "18132871552852477",
@@ -1087,8 +1087,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 59,
-  "measured": "2027-01-01 04:05"
+  "age_h": 76,
+  "measured": "2027-01-01 21:06"
  },
  "flag-20261225-nampan-sangjit": {
   "id": "18240838687322434",
@@ -1104,8 +1104,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 42,
-  "measured": "2027-01-01 04:05"
+  "age_h": 59,
+  "measured": "2027-01-01 21:06"
  },
  "t-20261230-7-kunci-harga-siapa-transfer-dp": {
   "id": "18138438853685490",
@@ -1121,8 +1121,8 @@
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 38,
-  "measured": "2027-01-01 04:05"
+  "age_h": 55,
+  "measured": "2027-01-01 21:06"
  },
  "t-20261231-6-pesan-daftar-foto-keluarga-fotografer": {
   "id": "18125604629006526",
@@ -1131,15 +1131,15 @@
   "concept": "kontrol",
   "hook": "masalah",
   "first": "Sesi foto keluarga sering molor karena fotografer tidak tahu siapa yang harus berfoto deng",
-  "views": 205,
+  "views": 214,
   "likes": 1,
   "replies": 0,
   "reposts": 1,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 35,
-  "measured": "2027-01-01 04:05"
+  "age_h": 52,
+  "measured": "2027-01-01 21:06"
  },
  "p-20261231-hari-terakhir-harga-lama": {
   "id": "18662385085051875",
@@ -1165,14 +1165,49 @@
   "concept": "kontrol",
   "hook": "masalah",
   "first": "Pelunasan vendor sering menumpuk di hari-H, dan keluarga sibuk mencari siapa yang bawa amp",
-  "views": 120,
+  "views": 128,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "shares": 0,
   "others": 0,
-  "age_h": 14,
-  "measured": "2027-01-01 04:05"
+  "age_h": 31,
+  "measured": "2027-01-01 21:06"
+ },
+ "t-20261231-2-pesan-mc-nama-sesepuh": {
+  "id": "18363955330174034",
+  "at": "2026-12-31 17:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/Dhm-UjvlXAp",
+  "concept": "kontrol",
+  "hook": "masalah",
+  "first": "MC sering salah menyebut nama atau gelar sesepuh keluarga, dan yang bersangkutan terlihat ",
+  "views": 202,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 28,
+  "measured": "2027-01-01 21:06"
+ },
+ "d-20270101-1-tamu-baju-putih": {
+  "id": "18092682488328458",
+  "at": "2027-01-01 08:06",
+  "permalink": "https://www.threads.com/@tamo.venue/post/DholVhGFusf",
+  "concept": "debat",
+  "hook": "masalah",
+  "style": "etiket",
+  "first": "Datang ke nikahan pakai baju putih itu tetap salah, kecuali undangannya memang minta putih",
+  "views": 34,
+  "likes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "quotes": 0,
+  "shares": 0,
+  "others": 0,
+  "age_h": 13,
+  "measured": "2027-01-01 21:06"
  }
 }
