@@ -579,13 +579,22 @@
    "concept": "kontrol",
    "hook": "masalah",
    "first": "Ponsel pengantin berdering terus sepanjang resepsi, dan tidak ada yang tahu telepon mana y"
+  },
+  "d-20270101-2-slot-undangan-terakhir": {
+   "id": "18027151169793733",
+   "at": "2027-01-01 12:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhpAyGyDnRR",
+   "concept": "debat",
+   "hook": "pilihan",
+   "style": "dilema",
+   "first": "Sisa undangan tinggal sepuluh, yang berebut sudah dua kubu."
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2027-01-01 11:07 auto",
+ "last_run": "2027-01-01 12:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
