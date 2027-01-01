@@ -613,13 +613,22 @@
    "concept": "kontrol",
    "hook": "pesan",
    "first": "Selesai sangjit, nampan sewaan sering tercecer: ada yang terbawa pulang tante, ada yang te"
+  },
+  "d-20270101-4-kapan-nyusul": {
+   "id": "18120509294133551",
+   "at": "2027-01-01 19:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/Dhpw4BSG8s_",
+   "concept": "debat",
+   "hook": "cerita",
+   "style": "cerita",
+   "first": "Baru ambil minum di nikahan sepupu, sudah ada yang nanya kapan nyusul."
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2027-01-01 18:06 auto",
+ "last_run": "2027-01-01 19:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
