@@ -571,13 +571,21 @@
    "hook": "masalah",
    "style": "etiket",
    "first": "Datang ke nikahan pakai baju putih itu tetap salah, kecuali undangannya memang minta putih"
+  },
+  "t-20261228-4-pesan-pemegang-tas-pengantin": {
+   "id": "18032540507927136",
+   "at": "2027-01-01 10:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhozDdMFxMy",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "Ponsel pengantin berdering terus sepanjang resepsi, dan tidak ada yang tahu telepon mana y"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2027-01-01 09:35 tick",
+ "last_run": "2027-01-01 10:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
