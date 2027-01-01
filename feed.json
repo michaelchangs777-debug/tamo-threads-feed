@@ -9795,6 +9795,28 @@
    "topic_tag": "Wedding Threads",
    "for_date": "2027-01-05",
    "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/debat/d054-kamar-anak-kosong.jpg"
+  },
+  {
+   "slug": "p-20270106-tiga-pilihan-hari-sebelum-cek-tanggal",
+   "text": "Tanya tanggal tunggal ke gedung gampang berujung \"belum bisa\", lalu keluarga mulai dari nol.\n\nTanyakan dulu ke kedua orang tua, lalu siapkan tiga pilihan (simpan):\n• Tanggal utama\n• Tanggal cadangan di bulan sama\n• Hari kerja, bila keluarga fleksibel\n\nLalu salin ke WA di link bio:\n\"Halo TAMO, mau cek tanggal. Acara: [lamaran/sangjit/nikah]. Tanggal pilihan: [1], [2], [3]. Tamu: [__]. Ref: TV-TH\"\n\nOrang tua condong memilih bulan berapa?",
+   "v": 4,
+   "concept": "pilih_venue",
+   "hook": "pesan",
+   "cta": "soft",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-06",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/O17_s01.jpg"
+  },
+  {
+   "slug": "t-20270106-pesan-kabar-rombongan-sangjit-tiba",
+   "text": "Rombongan pihak pria sering tiba tanpa kabar, sementara tuan rumah masih menata meja sangjit dan teh belum diseduh. Kirim pesan ini ke koordinator rombongan, H-1 (simpan):\n\n\"Om/Tante [nama], tolong kabari [nama tuan rumah] saat rombongan sudah 20 menit dari lokasi. Nampan masuk setelah tuan rumah membuka pintu. Satu nomor untuk dihubungi: [nama, nomor].\"\n\nCukup satu orang yang memegang kabar ini, jangan dibagi ke semua sepupu.",
+   "v": 4,
+   "concept": "kontrol",
+   "hook": "pesan",
+   "cta": "none",
+   "topic_tag": "Wedding Threads",
+   "for_date": "2027-01-06",
+   "image": "https://raw.githubusercontent.com/michaelchangs777-debug/tamo-threads-feed/main/img/pool/N18_3.jpg"
   }
  ]
 }
