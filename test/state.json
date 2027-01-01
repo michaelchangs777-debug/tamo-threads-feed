@@ -596,13 +596,22 @@
    "concept": "pilih_venue",
    "hook": "masalah",
    "first": "Waktu survei gedung, orang sering menilai dekor acara sebelumnya. Dekor itu dibongkar mala"
+  },
+  "d-20270101-3-kain-seragam-pr": {
+   "id": "17979432411198496",
+   "at": "2027-01-01 15:07",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhpVe1km90j",
+   "concept": "debat",
+   "hook": "masalah",
+   "style": "sikap",
+   "first": "Dikasih kain seragam itu bukan hadiah, tapi PR buat yang nerima."
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2027-01-01 14:07 auto",
+ "last_run": "2027-01-01 15:07 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
