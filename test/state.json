@@ -562,13 +562,22 @@
    "concept": "kontrol",
    "hook": "masalah",
    "first": "MC sering salah menyebut nama atau gelar sesepuh keluarga, dan yang bersangkutan terlihat "
+  },
+  "d-20270101-1-tamu-baju-putih": {
+   "id": "18092682488328458",
+   "at": "2027-01-01 08:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DholVhGFusf",
+   "concept": "debat",
+   "hook": "masalah",
+   "style": "etiket",
+   "first": "Datang ke nikahan pakai baju putih itu tetap salah, kecuali undangannya memang minta putih"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2027-01-01 07:06 auto",
+ "last_run": "2027-01-01 08:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
