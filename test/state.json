@@ -648,13 +648,21 @@
    "hook": "cerita",
    "style": "cerita",
    "first": "Sudah isi buku tamu, sudah antre salaman, baru sadar ini nikahan orang lain."
+  },
+  "t-20270102-4-pesan-rangkuman-hasil-lamaran": {
+   "id": "18133293826882803",
+   "at": "2027-01-02 13:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhrseGDjhvI",
+   "concept": "kontrol",
+   "hook": "pesan",
+   "first": "Sepulang lamaran, dua keluarga sering membawa pulang versi yang berbeda. Yang satu merasa "
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2027-01-02 12:56 tick",
+ "last_run": "2027-01-02 13:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
