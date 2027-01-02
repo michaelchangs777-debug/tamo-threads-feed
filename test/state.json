@@ -622,13 +622,22 @@
    "hook": "cerita",
    "style": "cerita",
    "first": "Baru ambil minum di nikahan sepupu, sudah ada yang nanya kapan nyusul."
+  },
+  "d-20270102-1-adik-jaga-buku-tamu": {
+   "id": "18406855423163402",
+   "at": "2027-01-02 08:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhrKK7NCVe2",
+   "concept": "debat",
+   "hook": "masalah",
+   "style": "sikap",
+   "first": "Adik pengantin harusnya duduk dan makan, bukan jaga meja buku tamu."
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2027-01-02 07:06 auto",
+ "last_run": "2027-01-02 08:07 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
