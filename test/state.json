@@ -665,13 +665,21 @@
    "hook": "pilihan",
    "style": "dilema",
    "first": "Tante mau bayarin dekor, syaratnya warna harus pilihan Tante."
+  },
+  "t-20270102-3-pesan-info-acara-dipin-grup": {
+   "id": "17975881871970121",
+   "at": "2027-01-02 17:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhsH4vNm8tZ",
+   "concept": "kontrol",
+   "hook": "masalah",
+   "first": "Grup keluarga besar penuh pertanyaan yang sama: \"acaranya jam berapa?\", \"pakai baju warna "
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2027-01-02 16:06 auto",
+ "last_run": "2027-01-02 17:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
