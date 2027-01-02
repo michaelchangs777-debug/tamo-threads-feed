@@ -656,13 +656,22 @@
    "concept": "kontrol",
    "hook": "pesan",
    "first": "Sepulang lamaran, dua keluarga sering membawa pulang versi yang berbeda. Yang satu merasa "
+  },
+  "d-20270102-3-tante-bayar-dekor": {
+   "id": "18092387531561757",
+   "at": "2027-01-02 15:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/Dhr6N4CkfDY",
+   "concept": "debat",
+   "hook": "pilihan",
+   "style": "dilema",
+   "first": "Tante mau bayarin dekor, syaratnya warna harus pilihan Tante."
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2027-01-02 14:06 auto",
+ "last_run": "2027-01-02 15:07 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
