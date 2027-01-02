@@ -631,13 +631,21 @@
    "hook": "masalah",
    "style": "sikap",
    "first": "Adik pengantin harusnya duduk dan makan, bukan jaga meja buku tamu."
+  },
+  "p-20270102-hitung-tamu-sebelum-cari-gedung": {
+   "id": "17950233375089460",
+   "at": "2027-01-02 10:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhrX3zkkUXJ",
+   "concept": "pilih_venue",
+   "hook": "masalah",
+   "first": "Banyak keluarga jatuh cinta sama gedungnya dulu, baru menghitung tamu. Ujungnya daftar und"
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2027-01-02 09:37 tick",
+ "last_run": "2027-01-02 10:07 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
