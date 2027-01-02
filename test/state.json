@@ -639,13 +639,22 @@
    "concept": "pilih_venue",
    "hook": "masalah",
    "first": "Banyak keluarga jatuh cinta sama gedungnya dulu, baru menghitung tamu. Ujungnya daftar und"
+  },
+  "d-20270102-2-salah-nikahan": {
+   "id": "18127907434951926",
+   "at": "2027-01-02 12:06",
+   "permalink": "https://www.threads.com/@tamo.venue/post/DhrlmJ4DYxd",
+   "concept": "debat",
+   "hook": "cerita",
+   "style": "cerita",
+   "first": "Sudah isi buku tamu, sudah antre salaman, baru sadar ini nikahan orang lain."
   }
  },
  "replied": {},
  "skipped": {},
  "fails": 0,
  "last_error": "",
- "last_run": "2027-01-02 11:06 auto",
+ "last_run": "2027-01-02 12:06 auto",
  "late": {
   "18683278795016358": "2026-12-25 15:07 unanswered (RISKY)"
  },
